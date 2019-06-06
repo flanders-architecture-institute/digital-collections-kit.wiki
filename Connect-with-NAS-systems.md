@@ -1,5 +1,5 @@
 ## The NAS has a dynamic IP-address
-If a NAS has a dynamic IP-address, you probably won't jump into problems. The NAS gets an IP-address by your DHCP-server and you'll find your NAS by the command (in Windows) "arp-a". See for more information https://www.pcwdld.com/how-to-scan-network-for-ip-addresses
+If a NAS has a dynamic IP-address, you probably won't jump into problems. The NAS gets an IP-address by your DHCP-server and you'll find your NAS by the command combinations (in Windows) "ipconfig", "arp-a", "ping". See for more information https://www.pcwdld.com/how-to-scan-network-for-ip-addresses
 
 ## The NAS has a static IP-address
 You will jump into problems when the NAS has a static IP. The combinations of ipconfig, arp-a and ping just won't work. First job is finding the static IP-address of your NAS. Mostly, you'll the company's software to find the NAS on the network.
@@ -8,8 +8,9 @@ You will jump into problems when the NAS has a static IP. The combinations of ip
 *LaCie: 
 
 When you found your NAS, you won't be able to connect with it before changing it's network configuration. You will need the NAS's admin credentials for this! Always check with the archive creator.
-
 A useful manual I found: https://www.how2shout.com/how-to/connect-synology-nas-directly-to-pc-without-router-external-dhcp.html
+
+**For example: connecting with a Fujitsu NAS**
 
 
 
