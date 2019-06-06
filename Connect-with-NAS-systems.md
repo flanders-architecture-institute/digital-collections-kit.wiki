@@ -7,7 +7,7 @@ You will jump into problems when the NAS has a static IP. The combinations of ip
 *SYNOLOGY: Synology Assistant
 *LaCie: 
 
-When you found your NAS, you won't be able to connect with it before changing it's network configuration. You will need the NAS's admin credentials for this! Always check with the archive creator.
+When you found your NAS, you won't be able to connect with it before changing it's network configuration. That's because the NAS is not on your subnet. You will need the NAS's admin credentials for this! Always check with the archive creator.
 A useful manual I found: https://www.how2shout.com/how-to/connect-synology-nas-directly-to-pc-without-router-external-dhcp.html
 
 **For example: connecting with a Fujitsu NAS**
