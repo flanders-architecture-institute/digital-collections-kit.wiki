@@ -3,9 +3,9 @@ If a NAS has a dynamic IP-address, you probably won't jump into problems. The NA
 
 ## The NAS has a static IP-address
 You will jump into problems when the NAS has a static IP. The combinations of ipconfig, arp-a and ping just won't work. First job is finding the static IP-address of your NAS. Mostly, you'll the company's software to find the NAS on the network.
-*FUJITSU and QNAP: QFinder, https://www.qnap.com/en/utilities/essentials (Fujitsu Finder no longer exists, but QFinder works!!)
-*SYNOLOGY: Synology Assistant
-*LaCie: LaCie Network Assistant (find the package for your product)
+* FUJITSU and QNAP: QFinder, https://www.qnap.com/en/utilities/essentials (Fujitsu Finder no longer exists, but QFinder works!!)
+* SYNOLOGY: Synology Assistant
+* LaCie: LaCie Network Assistant (find the package for your product)
 
 When you found your NAS, you won't be able to connect with it before changing it's network configuration. That's because the NAS is not on your subnet. You will need the NAS's admin credentials for this! Always check with the archive creator.
 A useful manual I found: https://www.how2shout.com/how-to/connect-synology-nas-directly-to-pc-without-router-external-dhcp.html
