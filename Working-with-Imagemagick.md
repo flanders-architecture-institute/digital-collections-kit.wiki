@@ -8,15 +8,25 @@ Werk hiervoor met een FOR /R-loop. Een FOR /R-loop zoekt recursief naar alle bes
 
 # Veelgebruikte Imagemagickscripts
 
-Het is meestal het handigst om te werken met mogrify, dat is gemaakt om meerdere bestanden tegelijk te bewerken. **Let op met mogrify!!** Het kan originele bestanden wijzigen!! Er is geen risico wanneer je een formaat specificeert of een ander path.
+## Bestandsmetadata extraheren
+
+Dit doe je met identify. In plaats van een textfile, wil je de info meestal in een csv, die je kunt inlezen in Excel.
+
+`DO (magick identify "%f" >> log.csv)`
+
+Dit geeft je erg basale informatie. Enorm uitgebreide info over alles wat je maar wil kun je doen door `-verbose` toe te voegen aan je statement. CSV is hier niet meer voor geschikt. Vraag in de plaats een JSON-file. Dit doe je gek genoeg niet meer met identify, maar met convert.
+
+`FOR /R %f IN (*.*) DO (magick convert -verbose "%f" json: >> jsonlog.json)`
 
 ## Converteren naar bv. jpg
 
-`DO (magick mogrify -format jpg -verbose "%f") > log.txt `
+Het is meestal het handigst om te werken met mogrify, dat is gemaakt om meerdere bestanden tegelijk te bewerken. **Let op met mogrify!!** Het kan originele bestanden wijzigen!! Er is geen risico wanneer je een formaat specificeert of een ander path.
+
+`DO (magick mogrify -format jpg -verbose "%f" >> log.txt)`
 
 ## Converteren, resizen en resolutie aanpassen
 
-`DO (magick mogrify -resize 2000x2000 -density 300 -format jpg -verbose "%f") > log.txt`
+`DO (magick mogrify -resize 2000x2000 -density 300 -format jpg -verbose "%f" >> log.txt) `
 
 * `-resize 2000x2000` geeft aan dat de afdrukgrootte van je bestand moet passen binnen een box van 2000 bij 2000 pixels.
 * `-density 300` verandert de resolutie in 300 ppi
@@ -26,4 +36,4 @@ Het is meestal het handigst om te werken met mogrify, dat is gemaakt om meerdere
 
 Wil je dat de resulterende bestanden in een andere folder worden opgeslagen? voeg dan een destinatiepath toe. Deze folder moet al bestaan.
 
-`DO (magick mogrify -path <path/to/destination> -resize 2000x2000 -density 300 -format jpg -verbose "%f") > log.txt`
+`DO (magick mogrify -path <path/to/destination> -resize 2000x2000 -density 300 -format jpg -verbose "%f" >> log.txt) `
