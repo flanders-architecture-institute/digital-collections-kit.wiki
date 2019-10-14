@@ -18,7 +18,7 @@ De windows command line geeft verschillende types van loopen, maar degene die vo
 
 Bv. je wil een Imagemagick commando laten uitvoeren op ieder bestand:
 
-`FOR /R %f IN (*.*) DO (magick mogrify -format <naam formaat> -verbose "%f") >> log.txt`
+`FOR /R %f IN (*.*) DO (magick mogrify -format <naam formaat> -verbose "%f") > log.txt`
 
 _Uitleg bij script:_
 * Ieder bestand in de folder en subfolders wordt opgehaald en in parameter `%f` gestoken. De parameter is steeds % en letter. In batchscripts: %%letter dus `%%f`.
@@ -27,7 +27,7 @@ _Uitleg bij script:_
 
 Levensecht voorbeeld: 
 
-FOR /R %f IN (*.jp2) DO (magick mogrify -format jpg -verbose "%f") > log.txt
+`FOR /R %f IN (*.jp2) DO (magick mogrify -format jpg -verbose "%f") > log.txt`
 
 
 
