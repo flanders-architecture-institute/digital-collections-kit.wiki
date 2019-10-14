@@ -21,13 +21,13 @@ Bv. je wil een Imagemagick commando laten uitvoeren op ieder bestand:
 `FOR /R %f IN (*.*) DO (magick mogrify -format <naam formaat> -verbose "%f") >> log.txt`
 
 _Uitleg bij script:_
-Ieder bestand in de folder en subfolders wordt opgehaald en in parameter `%f` gestoken. De parameter is steeds % en letter. In batchscripts: %%letter dus `%%f`.
-`IN (*.*)` geeft aan dat alle (beeld)bestanden moeten worden geselecteerd. Wil je bv. enkel werken op TIFF's, noteer dan `IN (*.tif)`
-Achter `DO` verschijnt wat je precies wilt doen met het bestand. In dit geval is dit een imagemagick commando met i.p.v. de filename de parameter in aanhalingstekens. Voor de veiligheid plaats je dit tussen haakjes (om geen apart logbestand te creëren per actie bijvoorbeeld)
+* Ieder bestand in de folder en subfolders wordt opgehaald en in parameter `%f` gestoken. De parameter is steeds % en letter. In batchscripts: %%letter dus `%%f`.
+* `IN (*.*)` geeft aan dat alle (beeld)bestanden moeten worden geselecteerd. Wil je bv. enkel werken op TIFF's, noteer dan * `IN (*.tif)`
+* Achter `DO` verschijnt wat je precies wilt doen met het bestand. In dit geval is dit een imagemagick commando met i.p.v. de filename de parameter in aanhalingstekens. Voor de veiligheid plaats je dit tussen haakjes (om geen apart logbestand te creëren per actie bijvoorbeeld)
 
 Levensecht voorbeeld: 
 
-FOR /R %f IN (*.jp2) DO (magick mogrify -format jpg -verbose "%f" >> log.txt
+FOR /R %f IN (*.jp2) DO (magick mogrify -format jpg -verbose "%f") > log.txt
 
 
 
