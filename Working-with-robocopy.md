@@ -5,6 +5,7 @@ De beste info over Robocopy: https://docs.microsoft.com/en-us/windows-server/adm
 
 # Basic robocopy-sjabloon
 In de meeste gevallen zullen volgende opties voor de werking van het VAi volstaan:
+
 `robocopy <source-path> <destination-path> /copy:DAT /e /xc /xn /xo /log:testlog.txt /v /np`
 
 * copy:DAT: Alle data, tijd en attributen worden ongewijzigd mee overgenomen
@@ -14,3 +15,12 @@ In de meeste gevallen zullen volgende opties voor de werking van het VAi volstaa
 * /v: alle files worden mee in de log opgenomen
 * /np: de voortgang wordt niet mee opgenomen. Dit zorgt ervoor dat de grootte van je logfile binnen de perken blijft. 
 
+# Andere sjablonen
+## Jpeg's afzonderen van TIFF-bestanden in een gespiegelde mappenstructuur
+`robocopy <source-path> <destination-path> *.jpg /e /copy:DAT /log:testlog.txt /v /np`
+
+Is een goede optie na bv. IMAGEMAGICK bewerkingen
+
+Een andere optie is om i.p.v. jpeg-bestanden te selecteren om zware tiff-bestanden niet te selecteren. Gebruik in dat geval:
+
+`robocopy <source-path> <destination-path> /xf *.tif /xf *.tiff /e /copy:DAT /log:testlog.txt /v /np`
