@@ -28,7 +28,7 @@ _Uitleg bij script:_
 
 Levensecht voorbeeld: 
 
-`FOR /R %f IN (*.jp2) DO (magick mogrify -format jpg -verbose "%f") > log.txt`
+`FOR /R %f IN (*.jp2) DO (magick mogrify -format jpg -verbose "%f" >> log.txt)`
 
 ## Per directory
 Soms moet je geen commando's geven per file maar per directory. Gebruik daarvoor `FOR /D`.
