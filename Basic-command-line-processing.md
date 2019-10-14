@@ -29,8 +29,6 @@ Levensecht voorbeeld:
 
 `FOR /R %f IN (*.jp2) DO (magick mogrify -format jpg -verbose "%f") > log.txt`
 
-
-
 # Docu & manuals
 * Volledige lijst van commando's voor naslag: https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands
 
