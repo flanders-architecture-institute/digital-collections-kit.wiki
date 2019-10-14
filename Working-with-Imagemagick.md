@@ -14,9 +14,11 @@ Dit doe je met identify. In plaats van een textfile, wil je de info meestal in e
 
 `DO (magick identify "%f" >> log.csv)`
 
-Dit geeft je erg basale informatie. Enorm uitgebreide info over alles wat je maar wil kun je doen door `-verbose` toe te voegen aan je statement. CSV is hier niet meer voor geschikt. Vraag in de plaats een JSON-file. Dit doe je gek genoeg niet meer met identify, maar met convert.
+Dit geeft je erg basale informatie. Enorm uitgebreide info over alles wat je maar wil kun je doen door `-verbose` toe te voegen aan je statement. Dit werkt niet goed met een loop, want het geeft geen gestructureerde informatie.
 
-`FOR /R %f IN (*.*) DO (magick convert -verbose "%f" json: >> jsonlog.json)`
+Wil je gestructureerde informatie met het `-verbose` statement? Dan is CSV hier niet meer voor geschikt. Vraag in de plaats een JSON-file. Dit doe je gek genoeg niet meer met identify, maar met convert.
+
+`FOR /R %f IN (*.*) DO (magick convert -verbose "%f" json: >> jsonlog.json)` ___ Dit werkt nog niet optimaal --WL ___
 
 ## Converteren naar bv. jpg
 
