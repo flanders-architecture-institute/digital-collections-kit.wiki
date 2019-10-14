@@ -14,6 +14,7 @@ Deze handleiding is voornamelijk voor windowsomgevingen. We geven ook de Linuxop
 * Bewaar de output van de terminal in een textfile: `dir > output.txt`
 
 # Looping
+## Per file
 De windows command line geeft verschillende types van loopen, maar degene die voor archivarissen het meest handig is, is de FOR /R loop. FOR geeft aan dat dezelfde opdracht moet worden gedaan voor ieder bestand in een folder. /R geeft aan dat dit ook moet gebeuren voor bestanden in subfolders van de folder (R staat voor recursive).
 
 Bv. je wil een Imagemagick commando laten uitvoeren op ieder bestand:
@@ -28,6 +29,15 @@ _Uitleg bij script:_
 Levensecht voorbeeld: 
 
 `FOR /R %f IN (*.jp2) DO (magick mogrify -format jpg -verbose "%f") > log.txt`
+
+## Per directory
+Soms moet je geen commando's geven per file maar per directory. Gebruik daarvoor `FOR /D`.
+
+Levensecht voorbeeld:
+
+`FOR /D %d IN (*) DO (dir "%d")`
+
+Dit is gewoon een dir-operatie op alle directories in een folder. `IN (*)` is feitelijk overbodig maar moet worden genoteerd. Het betekent gewoon dat alle folders moeten geselecteerd worden.
 
 # Docu & manuals
 * Volledige lijst van commando's voor naslag: https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands
