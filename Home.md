@@ -12,3 +12,6 @@ Function of this repository is no more than being a notebook to support the arch
 # File processing
 1. [[Windows - Working with robocopy|Working with robocopy]]
 1. Ubuntu (and Mac) - Working with Rsync
+
+# Open data
+1. [[Examplequeries Wikidata|Examplequeries Wikidata]]
