@@ -35,7 +35,7 @@ Iedere reproductie in onze digitale collectie moeten we eenduidig kunnen terugbr
 * Alle objectnummers volgen hetzelfde sjabloon met zeven cijfers: b. obj-0002355
 	* Bij foto’s: breng dit met potlood aan op de achterkant van de foto
 	* Bij tekeningen: breng dit met potlood aan op een papieren zuurvrije omslag
-* Om uniciteit te verzekeren heeft iedere werknemer zijn eigen set aan objectnummers. Vraag deze set aan voor je begint te beschrijven. (Zie Collectiebeheer/08_objectbeheer)
+* Om uniciteit te verzekeren heeft iedere werknemer zijn eigen set aan objectnummers. Vraag deze set aan voor je begint te beschrijven. (Zie `Collectiebeheer/08_objectbeheer` op Sharepoint)
 
 ## 3) Minimaal beschrijven
 Volgende velden moeten voor het digitaliseren ALTIJD ingevuld worden in het ABS:
@@ -48,7 +48,7 @@ Volgende velden moeten voor het digitaliseren ALTIJD ingevuld worden in het ABS:
 Heb je weinig tijd, bouw de titel op als volgt: `<Objectnaam>, ref. <objectnummer>`
 
 Heb je voldoende tijd, bouw de titel op als volgt:
-``[Objectnaam] van/over/met... [onderwerp] van/ in het kader van/ ... [object/gebouw/infrastructuur/evenement] te [locatie] door [De maker van het object] (straatnaam huisnummer)`
+`[Objectnaam] van/over/met... [onderwerp] van/ in het kader van/ ... [object/gebouw/infrastructuur/evenement] te [locatie] door [De maker van het object] (straatnaam huisnummer)`
 
 ## 4) Digitaliseren
 Gebruik voor het digitaliseren de algemene Maccomputer. Deze heeft alle nodige programma's voor een goed digitaliseringsproces met de meest recente updates.
