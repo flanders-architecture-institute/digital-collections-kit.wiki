@@ -3,6 +3,9 @@ Function of this repository is no more than being a notebook to support the arch
 # Basic command line
 1. [[Basic command line processing|Basic command line processing]]
 
+# Digitize
+1. [[Digitaliseren tot A3|Digitaliseren tot A3 in het VAi]]
+
 # Data capture
 1. [[Connect with NAS-systems|Connect with NAS-systems]]
 
@@ -16,5 +19,4 @@ Function of this repository is no more than being a notebook to support the arch
 # Open data
 1. [[Examplequeries Wikidata|Examplequeries Wikidata for VAi data]]
 
-# Digitize
-1. [[Digitaliseren tot A3|Digitaliseren tot A3 in het VAi]]
+
