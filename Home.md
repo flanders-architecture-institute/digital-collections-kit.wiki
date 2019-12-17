@@ -15,3 +15,6 @@ Function of this repository is no more than being a notebook to support the arch
 
 # Open data
 1. [[Examplequeries Wikidata|Examplequeries Wikidata]]
+
+# Digitize
+1. [[Digitaliseren tot A3|Digitaliseren tot A3 in het VAi]]
