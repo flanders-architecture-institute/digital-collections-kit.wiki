@@ -45,10 +45,10 @@ Volgende velden moeten voor het digitaliseren ALTIJD ingevuld worden in het ABS:
 * Archief of collectie
 * Container ID
 
-Heb je weinig tijd, bouw de titel op als volgt: '<Objectnaam>, ref. <objectnummer>'
+Heb je weinig tijd, bouw de titel op als volgt: `<Objectnaam>, ref. <objectnummer>`
 
 Heb je voldoende tijd, bouw de titel op als volgt:
-'[Objectnaam] van/over/met... [onderwerp] van/ in het kader van/ ... [object/gebouw/infrastructuur/evenement] te [locatie] door [De maker van het object] (straatnaam huisnummer)'
+`[Objectnaam] van/over/met... [onderwerp] van/ in het kader van/ ... [object/gebouw/infrastructuur/evenement] te [locatie] door [De maker van het object] (straatnaam huisnummer`)
 
 ## 4) Digitaliseren
 Gebruik voor het digitaliseren de algemene Maccomputer. Deze heeft alle nodige programma's voor een goed digitaliseringsproces met de meest recente updates.
