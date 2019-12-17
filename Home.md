@@ -17,6 +17,6 @@ This is the manual repository for operations on the (mainly) digital collections
 1. Ubuntu (and Mac) - Working with Rsync
 
 # Open data
-1. [Examplequeries Wikidata for VAi data](wikidata/examplequeries-for-vai.rq)
+1. [Examplequeries Wikidata for VAi data](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/wikidata/examplequeries-for-vai.rq) (Verwijst naar code in de repository)
 
 
