@@ -67,7 +67,7 @@ Moet je door omstandigheden toch gebruik maken van een andere computer, download
 	* Documentbron: Reflecterende of transparant (witte plaat uitnemen)
 	* PPI: richten op 8000 px (Bij foto's of documenten groter dan A5: standaard max. 300 ppi)
 	* Scanmodus: Standaard of Hoog
-	* Kleurbeheer, Kleurcontrole, Continue automatische * belichting uitzetten
+	* Kleurbeheer, Kleurcontrole: Continue automatische belichting uitzetten
 	* Kleurbeheer, ColorSync, Doel: Adobe RGB
 	* Beeldformaat: TIFF
 	* Bestandsnaam: Geef de juiste bestandsnaam aan de scan. Maak gebruik van de aanduiding "M". [Zie onder](Digitaliseren-tot-A3-in-het-VAi#42-bestandsnaam-scan)
