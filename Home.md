@@ -1,4 +1,4 @@
-Function of this repository is no more than being a notebook to support the archivists in managing digital collections at Flanders Architecture institute. It's just a working repository storing methods that work in our situation (so we can limit our time spent looking for right answers on fora like Stackoverflow or others).
+This is the manual repository for operations on the (mainly) digital collections of VAi. The repository supports internal archival processes of VAi, but everybody is welcome to take a look and use the stuff on your own behalf. Yet be aware that you'll use it on your own risk! Many manuals are specifically for VAi or are only in experimental or unfinished mode.
 
 # Basic command line
 1. [[Basic command line processing|Basic command line processing]]
