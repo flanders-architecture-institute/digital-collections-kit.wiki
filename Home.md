@@ -14,7 +14,7 @@ Function of this repository is no more than being a notebook to support the arch
 1. Ubuntu (and Mac) - Working with Rsync
 
 # Open data
-1. [[Examplequeries Wikidata|Examplequeries Wikidata]]
+1. [[Examplequeries Wikidata|Examplequeries Wikidata for VAi data]]
 
 # Digitize
 1. [[Digitaliseren tot A3|Digitaliseren tot A3 in het VAi]]
