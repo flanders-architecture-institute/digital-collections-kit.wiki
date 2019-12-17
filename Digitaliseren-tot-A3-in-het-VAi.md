@@ -48,7 +48,7 @@ Volgende velden moeten voor het digitaliseren ALTIJD ingevuld worden in het ABS:
 Heb je weinig tijd, bouw de titel op als volgt: `<Objectnaam>, ref. <objectnummer>`
 
 Heb je voldoende tijd, bouw de titel op als volgt:
-`[Objectnaam] van/over/met... [onderwerp] van/ in het kader van/ ... [object/gebouw/infrastructuur/evenement] te [locatie] door [De maker van het object] (straatnaam huisnummer`)
+``[Objectnaam] van/over/met... [onderwerp] van/ in het kader van/ ... [object/gebouw/infrastructuur/evenement] te [locatie] door [De maker van het object] (straatnaam huisnummer)`
 
 ## 4) Digitaliseren
 Gebruik voor het digitaliseren de algemene Maccomputer. Deze heeft alle nodige programma's voor een goed digitaliseringsproces met de meest recente updates.
@@ -61,7 +61,7 @@ Moet je door omstandigheden toch gebruik maken van een andere computer, download
 * Reinig het origineel document zo proper mogelijk
 * Zorg dat de scanner met USB is aangesloten aan de Mac
 * Creëer een tijdelijke folder op de Mac waar je de bestanden opslaat. (__Opgelet!__ Zolang je bestanden enkel op de directory staan, worden deze niet gebackupt! Na het einde van je scanbeurt moeten deze worden verplaatst naar de verwerkingsschijf)
-* Creëer een folder op de NAS-server in de folder vai-verwerking\DIGITIZE. Vraag dit best aan de digitaliseringsverantwoordelijke, zodat de folder juist wordt geplaatst en benoemd. Op het einde van de dag, na je scanbeurt, plaats je de resultaten hiernaar over.
+* Creëer een folder op de NAS-server in de folder `\DIGITIZE`. Vraag dit best aan de digitaliseringsverantwoordelijke, zodat de folder juist wordt geplaatst en benoemd. Op het einde van de dag, na je scanbeurt, plaats je de resultaten hiernaar over.
 * Controleer of de software juist is ingesteld:
 	* Modus: Fotomodus (is de professionele modus op Windows, meer instelmogelijkheid dan documentmodus)
 	* Documentbron: Reflecterende of transparant (witte plaat uitnemen)
@@ -70,7 +70,7 @@ Moet je door omstandigheden toch gebruik maken van een andere computer, download
 	* Kleurbeheer, Kleurcontrole, Continue automatische * belichting uitzetten
 	* Kleurbeheer, ColorSync, Doel: Adobe RGB
 	* Beeldformaat: TIFF
-	* Bestandsnaam: Geef de juiste bestandsnaam aan de scan. Maak gebruik van de aanduiding "M". Zie onder (URL)
+	* Bestandsnaam: Geef de juiste bestandsnaam aan de scan. Maak gebruik van de aanduiding "M". [Zie onder](Digitaliseren-tot-A3-in-het-VAi#42-bestandsnaam-scan)
 	* Map: (tijdelijk) Werkruimte kiezen, bv. op Desktop van de Mac
 	* Geavanceerde instellingen: alles uit laten staan
 	
