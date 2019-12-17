@@ -22,13 +22,12 @@ Verklarende woordenlijst:
 
 # De modelflow
 
-![model flow](images/modelflow.png)
-Format: ![Alt Text](url)
+![Modelflow](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/modelflow_digitize_A3.png)
 
-## Selectie van materiaal
+## 1) Selectie van materiaal
 Selecteer het digitaal materiaal in samenspraak met de collega's. Leg zoveel mogelijk op voorhand de datum vast waarop je de scanner wilt gebruiken en plan dit in met de digitaliseringsverantwoordelijke. Doe dit bv. op de collectiestaf.
 
-## Aanbrengen objectnummers
+## 2) Aanbrengen objectnummers
 Iedere reproductie in onze digitale collectie moeten we eenduidig kunnen terugbrengen tot het origineel. Digitaliseer daarom nooit iets vooraleer je een objectnummer hebt toegevoegd aan het origineel. 
 
 * Het objectnummer is de __onverbreekbare link__ tussen Archiefbeheersysteem (ABS) en object.
@@ -38,7 +37,7 @@ Iedere reproductie in onze digitale collectie moeten we eenduidig kunnen terugbr
 	* Bij tekeningen: breng dit met potlood aan op een papieren zuurvrije omslag
 * Om uniciteit te verzekeren heeft iedere werknemer zijn eigen set aan objectnummers. Vraag deze set aan voor je begint te beschrijven. (Zie Collectiebeheer/08_objectbeheer)
 
-## Minimaal beschrijven
+## 3) Minimaal beschrijven
 Volgende velden moeten voor het digitaliseren ALTIJD ingevuld worden in het ABS:
 * Objectnummer
 * Objectnaam
@@ -51,12 +50,12 @@ Heb je weinig tijd, bouw de titel op als volgt: '<Objectnaam>, ref. <objectnumme
 Heb je voldoende tijd, bouw de titel op als volgt:
 '[Objectnaam] van/over/met... [onderwerp] van/ in het kader van/ ... [object/gebouw/infrastructuur/evenement] te [locatie] door [De maker van het object] (straatnaam huisnummer)'
 
-## Digitaliseren
+## 4) Digitaliseren
 Gebruik voor het digitaliseren de algemene Maccomputer. Deze heeft alle nodige programma's voor een goed digitaliseringsproces met de meest recente updates.
 
 Moet je door omstandigheden toch gebruik maken van een andere computer, download die dan van deze website: https://epson.com/usa
 
-### Vooraf
+### 4.1) Vooraf
 
 * Reinig de plaat van de scanner zo proper mogelijk
 * Reinig het origineel document zo proper mogelijk
@@ -75,7 +74,7 @@ Moet je door omstandigheden toch gebruik maken van een andere computer, download
 	* Map: (tijdelijk) Werkruimte kiezen, bv. op Desktop van de Mac
 	* Geavanceerde instellingen: alles uit laten staan
 	
-### Bestandsnaam scan
+### 4.2) Bestandsnaam scan
 De bestandsnamen van de scans bevatten het objectnummer, het archiefnummer, een oplopend nummer (voor bijvoorbeeld voor of achterkant van een foto, of meerdere pagina's in een boek), de aanduiding M of B en de extensie van de scan.
 
 * Het objectnummer is het nummer dat je hebt toegekend aan het origineel en hebt genoteerd in het ABS, bv. "obj-0002359".
@@ -97,11 +96,11 @@ Bijvoorbeeld:
 Voor de duidelijkheid: De bestanden die je maakt tijdens het digitaliseren krijgen __ALTIJD__ de aanduiding "M" mee!!
 
 
-### Scannen
+### 4.3) Scannen
 * Zet "Thumbnails" uit
 * Als je enkel bepaalde zones van het scanoppervlak wilt scannen, selecteer deze dan. Zorg dat je minstens een rand van een halve centimeter rond het document neemt. Op die manier hebben we steeds een bewijs dat het document in zijn volledigheid ingescand werd.
 
-## Post processing
+## 5) Post processing
 Tijdens het post processen (nabewerken) maak je de reproductiekopie op basis van de master die uit je scanner komt. Nabewerken kan beeld per beeld in Photoshop. Je kunt ook meerdere beelden tegelijk (in batch) bewerken door gebruik te maken van Bridge. Deze handleiding gaat verder in op het gebruik van Bridge:
 
 1. Maak eerst een kopie van je masterbestanden. Klik op "Bewerken" en vervolgens "Dupliceren".
@@ -112,7 +111,7 @@ Tijdens het post processen (nabewerken) maak je de reproductiekopie op basis van
 1. Sla de bewerkte reproductiekopie op. Sla __NOOIT__ op met compressie, ook niet als die lossless is!!
 1. Meer gespecialiseerde beeldbewerking wordt enkel gedaan door onze digitaliseringsverantwoordelijke.
 
-## Naar collectieschijf
+## 6) Naar collectieschijf
 Om alles vlot te laten verlopen is het aan te raden om de scans tijdens het werk op te slaan in een tijdelijke folder op de Mac. Ook het nabewerken gebeurt best in diezelfde folder op de Mac. Het is wel belangrijk dat je een dag werk steeds opslaat in de verwerkingsruimte op de NAS server, in de folder `\DIGITIZE`. Eenmaal op de NAS zorgt de digitaliseringsverantwoordelijke voor:
 * Controle van scankwaliteit, volledigheid en bestandsnaamgeving
 * Het creëren van de raadpleegkopieën in JPEG (Compressie 1:10)
