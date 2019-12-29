@@ -1,1 +1,2 @@
+* Algemene handleiding: https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial
 * Determinatiemethoden voor copyright status: https://www.wikidata.org/wiki/Help:Copyrights/Copyright_determination_method
