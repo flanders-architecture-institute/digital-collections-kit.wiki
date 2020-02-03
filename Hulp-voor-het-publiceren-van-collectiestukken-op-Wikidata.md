@@ -4,8 +4,10 @@
 * Determinatiemethoden voor copyright status: https://www.wikidata.org/wiki/Help:Copyrights/Copyright_determination_method
 
 # Open Refine
-## Werken met records en rows (voor cellen met multiple values)
-### Lege cellen opvullen na een 'split cells with multiple values' actie
+## Kolommen concateneren
+Formule: `value + cells[‘Column’].value`
+
+## Lege cellen opvullen na een 'split cells with multiple values' actie
 Zorg ervoor dat de data worden weergegeven in 'records view'. Maak vervolgens een nieuwe kolom aan, of transformeer de kolom met volgende code:
 `row.record.cells[columnName].value[0]`
 
