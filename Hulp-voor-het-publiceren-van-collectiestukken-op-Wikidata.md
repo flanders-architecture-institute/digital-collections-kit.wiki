@@ -4,6 +4,9 @@
 * Determinatiemethoden voor copyright status: https://www.wikidata.org/wiki/Help:Copyrights/Copyright_determination_method
 
 # Open Refine
+## Strings zoeken en vervangen in cellen
+Bijvoorbeeld, wil je van persistente ODIS-uri's enkel de code? Maak dan een nieuwe kolom aan en transformeer de ODIS-uri's met volgende code: `value.replace("http://www.odis.be/lnk/", "")`
+
 ## Kolommen concateneren
 Formule: `value + cells[‘Column’].value`
 
