@@ -16,6 +16,9 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[Windows - Working with robocopy|Working with robocopy]]
 1. Ubuntu (and Mac) - Working with Rsync
 
+# Archives database automation
+1. [[Making excels ready for upload in ABS|Excels for upload in ABS]]
+
 # Open data
 1. [Examplequeries Wikidata for VAi data](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/wikidata/examplequeries-for-vai.rq) (Verwijst naar code in de repository)
 1. [[Hulp voor het publiceren van collectiestukken op Wikidata|Hulp voor het publiceren van collectiestukken op Wikidata]]
