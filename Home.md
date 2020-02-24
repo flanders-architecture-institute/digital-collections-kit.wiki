@@ -11,6 +11,7 @@ This is the manual repository for operations on the (mainly) digital collections
 
 # Image management
 1. [[Working with Imagemagick|Working with Imagemagick]]
+1. [[Working with Exiftool|Working with Exiftool]]
 
 # File processing
 1. [[Windows - Working with robocopy|Working with robocopy]]
