@@ -11,7 +11,7 @@ When you found your NAS, you won't be able to connect with it before changing it
 A useful manual I found: https://www.how2shout.com/how-to/connect-synology-nas-directly-to-pc-without-router-external-dhcp.html
 
 **For example: connecting with a Fujitsu NAS**
-* Qfinder finds to fujitsu celvin NAS. VAINAS2 is the one we need. We won't be able to connect to this, for we can't reach a NAS on the subnet "10.0.13".
+* Qfinder finds to fujitsu celvin NAS. VAINAS2 is the one we need. We won't be able to connect to this, for we can't reach a NAS on the subnet "xx.x.xx".
 * We'll need to change the configuration of the NAS. Click "Configure". Give the admin credentials of the NAS.
 * Change the network setting from static to dynamic. An IP-address will be automatically generated. You will have to restart your NAS
 * After restart: ping "VAINAS2". You'll find the IP-address
