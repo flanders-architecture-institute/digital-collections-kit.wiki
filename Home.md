@@ -25,4 +25,7 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[Hulp voor het publiceren van collectiestukken op Wikidata|Hulp voor het publiceren van collectiestukken op Wikidata]]
 1. [[Terms that should be added to AAT|Terms that should be added to AAT]]
 
+# Webtechnologie
+1. [[Ubuntu 18.04 machine opzetten in Amazon AWS|Ubuntu 18.04 machine opzetten in Amazon AWS]]
+
 
