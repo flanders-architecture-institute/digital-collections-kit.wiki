@@ -20,6 +20,9 @@ This is the manual repository for operations on the (mainly) digital collections
 # Archives database automation
 1. [[Making excels ready for upload in ABS|Excels for upload in ABS]]
 
+# Automation general
+1. [[The power of Pandas in Python|Pandas in Python]]
+
 # Open data
 1. [Examplequeries Wikidata for VAi data](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/wikidata/examplequeries-for-vai.rq) (Verwijst naar code in de repository)
 1. [[Hulp voor het publiceren van collectiestukken op Wikidata|Hulp voor het publiceren van collectiestukken op Wikidata]]
