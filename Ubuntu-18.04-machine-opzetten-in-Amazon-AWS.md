@@ -1,4 +1,5 @@
-1. Gebruik EC2. Je kunt de free tier (d.w.z. gratis) gebruiken om een instantie op te zetten. Dit gaat vanzelf. Gebruik de default waarden.
+# Basisopzet
+1. Gebruik EC2. Je kunt de free tier (d.w.z. gratis) gebruiken om een instantie op te zetten. Dit gaat quasi vanzelf. Volg de procdure en gebruik de default waarden.
 1. Controleer of de security group goed is afgesteld. Voor inbound verkeer moet er verkeer mogelijk zijn via SSH, poort 22. Tijdens opzet en experimenteerfase kan dit van overal komen: `(0.0.0.0/0)`. Eenmaal in productie kun je best IP-range instellen, zodat enkel computers van een bepaald IP eraan kunnen. Om een webserver te gebruiken moet je ook HTTP-verkeer toelaten, via poort 80. Dit kan van overal komen.
 1. Om connectie te maken met je instantie, heb je een command line venster nodig (dat SSH wordt genoemd).
 1. Voor Ubuntu lukt connecteren via de EC2 SSH (het eenvoudigste) vreemd genoeg niet. Er zijn veel posts op het internet hiervoor, tot op heden onopgelost.
