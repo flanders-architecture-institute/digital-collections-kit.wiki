@@ -1,4 +1,11 @@
-# GIMP en XnView
+# Batch verwerken in XnView stap voor stap
+Zie hieronder voor info over waar je XnView kunt downloaden
+
+## Open XnView
+
+
+# Achtergrondinfo
+## GIMP en XnView
 Bestandsbewerkingen gebeuren bij voorkeur in gespecialiseerde software als Adobe Photoshop en Lightroom. Een alternatieve combo die bovendien gratis is, zijn Gimp en XnView.
 
 * Met GIMP bewerk je één bestand heel precies. Download: https://www.gimp.org/
@@ -6,7 +13,7 @@ Bestandsbewerkingen gebeuren bij voorkeur in gespecialiseerde software als Adobe
 
 Let op!! Hoe specialer en veeleisender de bewerkingen zijn die je moet doen op afbeeldingen, hoe beter het is gebruik te maken van gespecialiseerde software zoals ze wordt geboden door Adobe.
 
-# Het kleurprofiel (of ICC-profiel)
+## Het kleurprofiel (of ICC-profiel)
 
 Kleur kan op verschillende manieren worden gecodeerd. Bij de menselijke taal is dat ook zo: Een alternatieve code voor "rood" is "rouge", "red", "rot", "rosso" "أحمر" en ga zo maar verder. In principe kan ieder merk van fototoestel, scanner (of printer) zijn eigen manier hebben om "rood" te zeggen.
 
@@ -25,6 +32,4 @@ Daarom passen wij de kleurprofielen als volgt toe:
 We hebben het hierboven enkel gehad over RGB-profielen. RGB-profielen zijn profielen voor beeldschermen. Printers gebruiken een heel ander type kleurprofiel (dat meestal armer is in kleurnuances), de CMYK-profielen. Wanneer gedigitaliseerde bestanden moeten worden afgedrukt, is het dus mogelijk dat het kleurprofiel moet worden geconverteerd van ecirgb-v2 naar een CMYK-profiel.
 
 (Geef deze vraag duidelijk mee aan de drukker) 
-
-# Het kleurprofiel in batch converteren van ecirgb-v2
 
