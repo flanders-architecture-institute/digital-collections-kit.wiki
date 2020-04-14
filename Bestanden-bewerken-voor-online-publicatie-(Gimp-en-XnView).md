@@ -1,7 +1,13 @@
 # Batch verwerken in XnView stap voor stap
-Deze pagina gaat ervan uit dat je bestanden uit onze gedigitaliseerde collectie wilt ontsluiten op het web. Meestal hebben we hiervoor al standaard raadpleegbestanden. Dus gebruik deze in de mate van het mogelijke. Deze tool dient voor als je toch moet vertrekken vanuit onze archiefbestanden (de TIFF-bestanden). Omdat het mogelijk is dat je niet beschikt over een programma als Lightroom, geven we een handleiding voor de tool XnView. Deze kun je gratis downloaden. Zie hieronder voor info over waar je XnView kunt downloaden
+Deze pagina gaat ervan uit dat je bestanden uit onze gedigitaliseerde collectie wilt ontsluiten op het web. Meestal hebben we hiervoor al standaard raadpleegbestanden. Dus gebruik deze in de mate van het mogelijke. Deze tool dient voor als je toch moet vertrekken vanuit onze archiefbestanden (de TIFF-bestanden). Omdat het mogelijk is dat je niet beschikt over een programma als Lightroom, geven we een handleiding voor de tool XnView. Deze kun je gratis downloaden. 
+
+(!) XnView volstaat als programma ruimschoots om van archiefkopieën raadpleegkopieën te maken. Gebruik het niet om rechtstreeks bewerkingen te doen in de archiefkopie. Hiervoor is XnView helemaal niet geschikt. Laat dit steeds over aan de archiefverantwoordelijke.
+
+Zie hieronder voor info over waar je XnView kunt downloaden.
 
 ## 1) Open XnView
+... en geef bij `Directory` in naar welke map de bewerkte bestanden moeten worden weggeschreven. Zorg dat die map al bestaat. XnView maakt hem niet voor jou aan.
+
 ## 2) Open de Batch Processing bij Tools
 De Batch Processing tool laat je toe om dezelfde bewerkingen te doen op meerdere bestanden.
 
@@ -16,8 +22,27 @@ Voeg de bestanden toe waarop je de bewerkingen wilt doen
 Bepaal in welk bestandsformaat XnView de bewerkte bestanden moet opslaan. Je bewerkt voor web, dus dit is in 99 % van de gevallen Jpeg.
 * Wil je het originele bestandsformaat behouden, laat dan "Keep source format" ingecheckt.
 
-![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_2.png)
+![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_3.png)
 
+## 5) Geef (eventueel) extra instellingen over het bestandsformaat
+Je kunt nog extra instellen hoe je Jpeg (of een ander bestandsformaat) precies moet worden gevormd. Je kunt de graad van compressie instellen, welke metadata moeten worden meegenomen van het bronbestand enz. Doorgaans volstaat het om de standaard instellingen te laten staan.
+
+![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_4.png)
+
+## 6) Geef aan welke andere bewerkingen moeten gebeuren op het bestand
+Mogelijk wil je enkel TIFF migreren naar JPEG. Dan moet je niets meer instellen. Maar XnView kan ook meer. Deze acties vind je onder de tab `Transformations` (bovenaan).
+
+Niet verplicht, maar wel aanbevolen is om het kleurprofiel te migreren naar sRGB. Op die manier worden de kleuren in elke webbrowser goed weergegeven. Zie hieronder wat een kleurprofiel is en waarom dit een goede praktijk is.
+
+Gebruik de functie `ICC Convert`
+
+![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_5.png)
+
+Mogelijk is het archiefbestand te groot en wil je het kleiner maken.
+
+Gebruik de functie `Resize`. Hou `Keep ratio` aangevinkt. Dan wijzigt er niets aan de verhoudingen van je afbeelding. Via de "procent"-knop kun je instellen hoeveel procent je de afbeelding wilt verkleinen. Of je kunt een vast box aangeven waarbinnen de afbeelding moet passen. _(Meestal gebruik je procent)_
+
+![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_6.png)
 
 # Achtergrondinfo
 ## GIMP en XnView
