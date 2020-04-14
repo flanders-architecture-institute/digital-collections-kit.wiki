@@ -30,6 +30,8 @@ Je kunt nog extra instellen hoe je Jpeg (of een ander bestandsformaat) precies m
 ## 6) Geef aan welke andere bewerkingen moeten gebeuren op het bestand
 Mogelijk wil je enkel TIFF migreren naar JPEG. Dan moet je niets meer instellen. Maar XnView kan ook meer. Deze acties vind je onder de tab `Transformations` (bovenaan).
 
+### Kleur converteren naar sRGB
+
 Niet verplicht, maar wel aanbevolen is om het kleurprofiel te migreren naar sRGB. Op die manier worden de kleuren in elke webbrowser goed weergegeven. Zie hieronder wat een kleurprofiel is en waarom dit een goede praktijk is.
 
 Gebruik de functie `ICC Convert`
@@ -37,6 +39,8 @@ Gebruik de functie `ICC Convert`
 Je hoeft niets verder in te stellen. Zonder instellingen converteert XnView het kleurprofiel standaard naar sRGB.
 
 ![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_5.PNG)
+
+### De afbeelding kleiner maken
 
 Mogelijk is het archiefbestand te groot en wil je het kleiner maken.
 
