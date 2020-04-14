@@ -1,12 +1,22 @@
 # Batch verwerken in XnView stap voor stap
 Deze pagina gaat ervan uit dat je bestanden uit onze gedigitaliseerde collectie wilt ontsluiten op het web. Meestal hebben we hiervoor al standaard raadpleegbestanden. Dus gebruik deze in de mate van het mogelijke. Deze tool dient voor als je toch moet vertrekken vanuit onze archiefbestanden (de TIFF-bestanden). Omdat het mogelijk is dat je niet beschikt over een programma als Lightroom, geven we een handleiding voor de tool XnView. Deze kun je gratis downloaden. Zie hieronder voor info over waar je XnView kunt downloaden
 
-1. **Open XnView**
-1. **Open de Batch Processing bij Tools**
-
+## 1) Open XnView
+## 2) Open de Batch Processing bij Tools
 De Batch Processing tool laat je toe om dezelfde bewerkingen te doen op meerdere bestanden.
 
 ![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_1.png)
+
+## 3) Bestanden toevoegen
+Voeg de bestanden toe waarop je de bewerkingen wilt doen
+
+![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_2.png)
+
+## 4) Bepaal het bestandsformaat
+Bepaal in welk bestandsformaat XnView de bewerkte bestanden moet opslaan. Je bewerkt voor web, dus dit is in 99 % van de gevallen Jpeg.
+* Wil je het originele bestandsformaat behouden, laat dan "Keep source format" ingecheckt.
+
+![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_2.png)
 
 
 # Achtergrondinfo
