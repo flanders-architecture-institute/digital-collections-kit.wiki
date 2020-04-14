@@ -3,7 +3,9 @@ Deze pagina gaat ervan uit dat je bestanden uit onze gedigitaliseerde collectie 
 
 1. **Open XnView**
 1. **Open de Batch Processing bij Tools**
+
 De Batch Processing tool laat je toe om dezelfde bewerkingen te doen op meerdere bestanden.
+
 ![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_1.png)
 
 
