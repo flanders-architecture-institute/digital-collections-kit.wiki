@@ -27,6 +27,7 @@ This is the manual repository for operations on the (mainly) digital collections
 # Open data
 1. [Examplequeries Wikidata for VAi data](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/wikidata/examplequeries-for-vai.rq) (Verwijst naar code in de repository)
 1. [[Hulp voor het publiceren van collectiestukken op Wikidata|Hulp voor het publiceren van collectiestukken op Wikidata]]
+1. [[Hulp voor het publiceren van reproducties op Wikimedia Commons|Hulp voor het publiceren van reproducties op Wikimedia Commons]]
 1. [[Terms that should be added to AAT|Terms that should be added to AAT]]
 
 # Webtechnologie
