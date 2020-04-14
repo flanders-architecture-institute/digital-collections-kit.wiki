@@ -8,7 +8,7 @@ Ga naar de folder met de exiftool.exe (of zet exiftool in je PATH variabele).
 
 gebruik de "-s flag"
 
-`exiftool -s "C:\Users\Wim Lo\Desktop\Jos de Beer\jpgsrgb\obj-0002528_0038-JDB_img-001_B_1.jpg`
+`exiftool -s "C:\Users\Wim Lo\Desktop\Jos de Beer\jpgsrgb\obj-0002528_0038-JDB_img-001_B_1.jpg"`
 
 ## Image metadata rechtstreeks toevoegen of wijzigen via de command line
 
@@ -26,3 +26,6 @@ Per definitie doe je dit met een reeks beelden in een folder.
 Pas de wijzigingen toe in de csv. Laad vervolgens de csv op met volgend commando:
 
 `exiftool -csv=20200414.csv "C:\Users\Wim Lo\Desktop\Jos de Beer\jpgsrgb" `
+
+## Een goede voorbeeldcase
+https://www.projectcest.be/wiki/Publicatie:Upload_van_reproducties_van_kunstwerken_uit_het_Groeningemuseum_op_Wikimedia_Commons
