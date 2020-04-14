@@ -5,7 +5,7 @@ This is the manual repository for operations on the (mainly) digital collections
 
 # Digitize
 1. [[Digitaliseren tot A3|Digitaliseren tot A3 in het VAi]]
-1. [[Bestanden bewerken voor online publicatie|Bestanden bewerken voor online publicatie]]
+1. [[Bestanden bewerken voor online publicatie (met XnView)|Bestanden bewerken voor online publicatie (met XnView)]]
 
 # Data capture
 1. [[Connect with NAS-systems|Connect with NAS-systems]]
