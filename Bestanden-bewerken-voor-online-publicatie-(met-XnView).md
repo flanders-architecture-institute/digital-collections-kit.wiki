@@ -34,6 +34,8 @@ Niet verplicht, maar wel aanbevolen is om het kleurprofiel te migreren naar sRGB
 
 Gebruik de functie `ICC Convert`
 
+Je hoeft niets verder in te stellen. Zonder instellingen converteert XnView het kleurprofiel standaard naar sRGB.
+
 ![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_5.PNG)
 
 Mogelijk is het archiefbestand te groot en wil je het kleiner maken.
