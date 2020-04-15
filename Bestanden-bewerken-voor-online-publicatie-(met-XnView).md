@@ -2,7 +2,7 @@ Deze pagina gaat ervan uit dat je bestanden uit onze gedigitaliseerde collectie 
 
 (!) XnView volstaat als programma ruimschoots om van archiefkopieën raadpleegkopieën te maken. Gebruik het niet om rechtstreeks bewerkingen te doen in de archiefkopie. Hiervoor is XnView helemaal niet geschikt. Laat dit steeds over aan de archiefverantwoordelijke.
 
-Zie hieronder voor info over waar je XnView kunt downloaden.
+Zie [[hieronder|Bestanden bewerken voor online publicatie (met XnView)#gimp-en-xnview]] voor info over waar je XnView kunt downloaden.
 
 ## 1) Open XnView
 
