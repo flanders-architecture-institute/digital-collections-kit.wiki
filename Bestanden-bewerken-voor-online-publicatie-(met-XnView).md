@@ -2,7 +2,7 @@ Deze pagina gaat ervan uit dat je bestanden uit onze gedigitaliseerde collectie 
 
 (!) XnView volstaat als programma ruimschoots om van archiefkopieën raadpleegkopieën te maken. Gebruik het niet om rechtstreeks bewerkingen te doen in de archiefkopie. Hiervoor is XnView helemaal niet geschikt. Laat dit steeds over aan de archiefverantwoordelijke.
 
-Zie [[hieronder|#gimp-en-xnview]] voor info over waar je XnView kunt downloaden.
+Zie [[hieronder|Bestanden bewerken voor online publicatie (met XnView)#gimp-en-xnview]] voor info over waar je XnView kunt downloaden.
 
 ## 1) Open XnView
 
@@ -59,18 +59,31 @@ Let op!! Hoe specialer en veeleisender de bewerkingen zijn die je moet doen op a
 
 ## Het kleurprofiel (of ICC-profiel)
 
-Kleur kan op verschillende manieren worden gecodeerd. Bij de menselijke taal is dat ook zo: Een alternatieve code voor "rood" is "rouge", "red", "rot", "rosso" "أحمر" en ga zo maar verder. In principe kan ieder merk van fototoestel, scanner (of printer) zijn eigen manier hebben om "rood" te zeggen.
+Het menselijke oog kan oneindig veel kleuren bevatten. Een kleurprofiel of kleurruimte komt neer op een soort van 'selectie' van de kleuren in dat gigantische spectrum van kleuren die ons oog kunnen zien + een bepaalde wijze om deze kleuren te coderen. 
 
-Wanneer mensen uit twee verschillende landen elkaar tegengekomen, wordt er overgeschakeld op een gedeelde taal. In ons geval is dat meestal Engels. De universele talen voor kleurprofielen zijn **eci-rgbv2**, **Adobe RGB** en **sRGB**.
+De kleurprofielen die gebruikt worden voor weergave van kleur op een computerscherm zijn bv. RGB. RGB definieert alle kleuren door een combinatie van Red, Green, Blue. CMYK, het kleurprofiel voor printtoepassingen definieert alle kleuren door een combinatie van Cyaan, Magenta, Yellow en Key (zwart).
 
-* sRGB is het meest universeel gekende kleurprofiel. Wanneer je kleur gecodeerd is in sRGB kun je er zeker van zijn dat ieder beeldprogramma, iedere webbrowser... de kleur correct weergeeft. Het nadeel van sRGB is dat de taal niet zo "rijk" is. Op een bepaald ogenblik is er een grens aan de kleurnuances die je kunt uitdrukken. Je kunt het vergelijken met Esperanto.
-* Adobe RGB en eci-rgbv2 zijn ook zeer verspreide kleurprofielen, die bovendien veel rijker zijn dan sRGB. Het is echter mogelijk dat bepaalde browsers of beeldsoftware niet overweg kan met ecirgb-v2.
+Samengevat: Een kleurprofiel bepaalt:
+1. Hoe de kleur wordt gedefinieerd
+1. Het aantal kleuren die worden gedefinieerd.
 
-Een goed voorbeeld van hoe het ene kleurprofiel rijker kan zijn dan het andere wordt weergegeven op deze video: https://www.youtube.com/watch?v=yxzWSR160ok
+Ieder merk van fototoestel, scanner (of printer) kan zijn eigen kleurenprofiel hebben.
 
-Daarom passen wij de kleurprofielen als volgt toe:
-* Adobe RGB of ecirgb-v2 voor onze moederbestanden en archiefkopieën (zoveel mogelijk informatie bewaren). In lijn met Project CEST proberen wij zoveel mogelijk het voorkeursprofiel ecirgb-v2 toe te passen: https://www.projectcest.be/wiki/Richtlijn:Fotocollectie_digitaliseren
-* sRGB voor onze raadpleegkopieën en publicatie op het web. (Een browser verwacht meestal sRGB)
+In ons geval - het digitaliseren van collectiestukken - zijn drie kleurprofielen voornamelijk relevant.
+
+**sRGB**
+sRGB is het meest universeel gekende kleurprofiel. Wanneer je kleur gecodeerd is in sRGB kun je er zeker van zijn dat ieder beeldprogramma, iedere webbrowser... de kleur correct weergeeft. Het nadeel van sRGB is dat het kleurprofiel niet zoveel kleuren kan definiëren. In die zin kun je het een beetje vergelijken met Esperanto. Wanneer je de kleur in een afbeelding opslaat in sRGB, verlies je dus kleurnuances - onherroepelijk!
+
+**Adobe RGB en ecirgb-v2** 
+Adobe RGB en ecirgb-v2 zijn ook zeer wijdverspreide kleurprofielen en zijn bovendien veel rijker zijn dan sRGB. Het is echter mogelijk dat bepaalde browsers of beeldsoftware niet overweg kunnen met deze beeldsoftware.
+
+**Wanneer gebruik je welk kleurprofiel?**
+* Adobe RGB of ecirgb-v2 voor onze moederbestanden en archiefkopieën (zoveel mogelijk informatie bewaren). In lijn met Project CEST proberen wij zoveel mogelijk het voorkeursprofiel **ecirgb-v2** toe te passen: https://www.projectcest.be/wiki/Richtlijn:Fotocollectie_digitaliseren
+* sRGB voor onze raadpleegkopieën en publicatie op het web.
+
+**Verhelderende video's**
+* Een goed voorbeeld van hoe het ene kleurprofiel rijker kan zijn dan het andere wordt weergegeven op deze video: https://youtu.be/yxzWSR160ok
+* Een goede algemene inleiding op kleurprofielen (eerste vier minuten): https://youtu.be/071XzduxEqI
 
 ## CMYK-profielen
 We hebben het hierboven enkel gehad over RGB-profielen. RGB-profielen zijn profielen voor beeldschermen. Printers gebruiken een heel ander type kleurprofiel (dat meestal armer is in kleurnuances), de CMYK-profielen. Wanneer gedigitaliseerde bestanden moeten worden afgedrukt, is het dus mogelijk dat het kleurprofiel moet worden geconverteerd van ecirgb-v2 naar een CMYK-profiel.
