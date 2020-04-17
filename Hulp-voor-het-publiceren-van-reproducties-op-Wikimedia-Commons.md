@@ -20,6 +20,6 @@ Dit kun je met volgende modelquery:
 WHERE { 
   ?object wdt:P361 wd:Q77201056 .
   ?object wdt:P217 ?object_number
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],nl,en". } # If there is Dutch text, give me the Dutch text. If there is no Dutch text, give me the English text
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],nl,en". }
 }`
 
