@@ -23,7 +23,7 @@ Bepaal in welk bestandsformaat XnView de bewerkte bestanden moet opslaan. Je bew
 ![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_3.png)
 
 ## 5) Geef (eventueel) extra instellingen over het bestandsformaat
-Je kunt nog extra instellen hoe je Jpeg (of een ander bestandsformaat) precies moet worden gevormd. Je kunt de graad van compressie instellen, welke metadata moeten worden meegenomen van het bronbestand enz. Doorgaans volstaat het om de standaard instellingen te laten staan.
+Je kunt nog extra instellen hoe je Jpeg (of een ander bestandsformaat) precies moet worden gevormd. Je kunt de graad van compressie instellen, welke metadata moeten worden meegenomen van het bronbestand enz. Doorgaans volstaat het om de standaard instellingen te laten staan. (Hou "Keep ICC Profile" zeker ingecheckt)
 
 ![Batch Processing](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/xnview_batch_processing_4.png)
 
