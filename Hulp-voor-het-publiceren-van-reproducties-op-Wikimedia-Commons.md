@@ -31,3 +31,13 @@ Exporteer vervolgens je resultaten in een CSV.
 * Selecteer volgende metadata
     * Veld 1
     * Veld 2
+
+## Voeg alle data samen in de Pattypan upload lijst
+### path
+Laat dit ongemoeid
+
+### Name en title
+Dit is hetzelfde. De meest eenvoudige manier is om gewoon te noteren `Item from the [] archive/collection, ref. <object_number>`. Je kunt dit eenvoudig doen door te knippen en te plakken in Excel.
+
+### Description
+Dit is onze eigenlijke formele titel. (Veld "title") uit de ABS-export. Neem deze gewoon over. Zorg dat zowel je Pattypan-lijst als ABS-export gesorteerd is op objectnummer.
