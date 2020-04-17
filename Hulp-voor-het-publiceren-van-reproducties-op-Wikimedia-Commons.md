@@ -12,14 +12,18 @@
 
 ## Maak de metadata klaar
 * Gebruik onze exporttool om de nodige metadata uit het ABS te trekken. Vaak kan dit door in je query een combinatie te maken van het archief waartoe het object behoort + het veld dat aangeeft of iets is gedigitaliseerd of niet. (of - nog preciezer - de datum van digitalisering)
-* Doe extra controles op het publiek domeinkarakter van je afbeelding op basis van de vervaardiger en op basis van de datum van creatie. De vervaardiger moet 70 jaar overleden zijn of het object moet dateren van voor 1914. Voldoet het object niet aan deze vereisten, dan kan het object niet op Wikidata worden gepubliceerd. Verwijder de afbeelding uit je werkfolder.
 * Gebruik de queryservice van Wikidata om de Q-nummers van de objecten te vinden.
 
-Dit kun je met volgende modelquery:
-`SELECT ?object ?object_number
+Dit kun je met volgende modelquery (Dit geeft alle objecten van het Engetrimarchief):
+```SELECT ?object ?object_number
 WHERE { 
   ?object wdt:P361 wd:Q77201056 .
   ?object wdt:P217 ?object_number
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],nl,en". }
-}`
+}```
+Exporteer vervolgens je resultaten in een CSV.
 
+## Creëer een uploadlijst in Pattypan
+* Open pattypan.jar
+* Geef de folder in met je klaargemaakte bestanden
+* Selecteer
