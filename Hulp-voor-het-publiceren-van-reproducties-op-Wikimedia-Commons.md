@@ -15,12 +15,14 @@
 * Gebruik de queryservice van Wikidata om de Q-nummers van de objecten te vinden.
 
 Dit kun je met volgende modelquery (Dit geeft alle objecten van het Engetrimarchief):
-```SELECT ?object ?object_number
+```
+SELECT ?object ?object_number
 WHERE { 
   ?object wdt:P361 wd:Q77201056 .
   ?object wdt:P217 ?object_number
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],nl,en". }
-}´´´
+}
+```
 Exporteer vervolgens je resultaten in een CSV.
 
 ## Creëer een uploadlijst in Pattypan
