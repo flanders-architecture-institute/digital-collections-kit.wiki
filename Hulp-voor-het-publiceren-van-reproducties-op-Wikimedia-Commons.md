@@ -20,10 +20,12 @@ WHERE {
   ?object wdt:P361 wd:Q77201056 .
   ?object wdt:P217 ?object_number
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],nl,en". }
-}```
+}´´´
 Exporteer vervolgens je resultaten in een CSV.
 
 ## Creëer een uploadlijst in Pattypan
 * Open pattypan.jar
 * Geef de folder in met je klaargemaakte bestanden
-* Selecteer
+* Selecteer volgende metadata
+    * Veld 1
+    * Veld 2
