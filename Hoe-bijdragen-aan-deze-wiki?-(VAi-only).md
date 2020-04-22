@@ -11,7 +11,9 @@ Alle info: https://www.markdownguide.org/basic-syntax/
 
 # Beelden toevoegen aan pagina's
 
-De wiki heeft een beeldbank. Deze bevindt zich in deze folder: https://github.com/flanders-architecture-institute/digital-collections-kit/tree/master/doc/images 
+De wiki heeft een beeldbank. Deze bevindt zich in deze folder: https://github.com/flanders-architecture-institute/digital-collections-kit/tree/master/doc/images
+
+Maak geen nieuwe folders aan in deze folder!
 
 Aan deze folder kun je beelden toevoegen door ze te uploaden.
 Eens geüpload heeft ieder beeld een URL, bv. https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/modelflow_digitize_A3.png
