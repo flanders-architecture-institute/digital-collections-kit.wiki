@@ -22,7 +22,7 @@ Verklarende woordenlijst:
 
 # De modelflow
 
-![Modelflow](/doc/images/modelflow_digitize_A3.png)
+![Modelflow](doc/images/modelflow_digitize_A3.png)
 
 ## 1) Selectie van materiaal
 Selecteer het digitaal materiaal in samenspraak met de collega's. Leg zoveel mogelijk op voorhand de datum vast waarop je de scanner wilt gebruiken en plan dit in met de digitaliseringsverantwoordelijke. Doe dit bv. op de collectiestaf.
