@@ -7,12 +7,12 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[Digitaliseren tot A3|Digitaliseren tot A3 in het VAi]]
 1. [[Bestanden bewerken voor online publicatie (met XnView)|Bestanden bewerken voor online publicatie (met XnView)]]
 
-# Data capture
-1. [[Connect with NAS-systems|Connect with NAS-systems]]
-
 # Image management
 1. [[Working with Imagemagick|Working with Imagemagick]]
 1. [[Working with Exiftool|Working with Exiftool]]
+
+# Data capture
+1. [[Connect with NAS-systems|Connect with NAS-systems]]
 
 # File processing
 1. [[Windows - Working with robocopy|Working with robocopy]]
@@ -32,5 +32,8 @@ This is the manual repository for operations on the (mainly) digital collections
 
 # Webtechnologie
 1. [[Ubuntu 18.04 machine opzetten in Amazon AWS|Ubuntu 18.04 machine opzetten in Amazon AWS]]
+
+# Wikimanual
+1. [[Hoe bijdragen aan deze wiki? (VAi only)|Hoe bijdragen aan deze wiki? (VAi only)]]
 
 
