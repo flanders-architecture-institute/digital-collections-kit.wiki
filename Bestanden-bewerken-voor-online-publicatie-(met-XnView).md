@@ -1,6 +1,6 @@
 Deze pagina gaat ervan uit dat je bestanden uit onze gedigitaliseerde collectie wilt ontsluiten op het web. Meestal hebben we hiervoor al standaard raadpleegbestanden. Dus gebruik deze in de mate van het mogelijke. Deze tool dient voor als je toch moet vertrekken vanuit onze archiefbestanden (de TIFF-bestanden). Omdat het mogelijk is dat je niet beschikt over een programma als Lightroom, geven we een handleiding voor de tool XnView. Deze kun je gratis downloaden. 
 
-(!) XnView volstaat als programma ruimschoots om van archiefkopieën raadpleegkopieën te maken. Gebruik het niet om rechtstreeks bewerkingen te doen in de archiefkopie. Hiervoor is XnView helemaal niet geschikt. Laat dit steeds over aan de archiefverantwoordelijke.
+(!) XnView volstaat als programma ruimschoots om van archiefkopieën raadpleegkopieën te maken. Gebruik het niet om rechtstreeks bewerkingen te doen in de archiefkopie. Hiervoor is XnView helemaal niet geschikt. **Laat dit steeds over aan de digitaliseringsverantwoordelijke**.
 
 Zie [[hieronder|Bestanden bewerken voor online publicatie (met XnView)#gimp-en-xnview]] voor info over waar je XnView kunt downloaden.
 
