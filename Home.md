@@ -4,7 +4,7 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[Basic command line processing|Basic command line processing]]
 
 # Digitize
-1. [[Digitaliseren tot A3|Digitaliseren tot A3 in het VAi]]
+1. [[Digitaliseren tot A3|Digitaliseren tot A3 in het VAi (objecten)]]
 1. [[Bestanden bewerken voor online publicatie (met XnView)|Bestanden bewerken voor online publicatie (met XnView)]]
 
 # Image management
