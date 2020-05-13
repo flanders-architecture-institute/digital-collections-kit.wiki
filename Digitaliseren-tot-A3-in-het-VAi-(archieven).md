@@ -70,16 +70,16 @@ Moet je door omstandigheden toch gebruik maken van een andere computer, download
 	* Kleurbeheer, Kleurcontrole: Continue automatische belichting uitzetten
 	* Kleurbeheer, ColorSync, Doel: Adobe RGB
 	* Beeldformaat: TIFF
-	* Bestandsnaam: Geef de juiste bestandsnaam aan de scan. Maak gebruik van de aanduiding "M". [Zie onder](Digitaliseren-tot-A3-in-het-VAi#42-bestandsnaam-scan)
+	* Bestandsnaam: Geef de juiste bestandsnaam aan de scan. Maak gebruik van de aanduiding "M". [Zie onder](Editing Digitaliseren tot A3 in het VAi (archieven))
 	* Map: (tijdelijk) Werkruimte kiezen, bv. op Desktop van de Mac
 	* Geavanceerde instellingen: alles uit laten staan
 	
 ### 4.2) Bestandsnaam scan
-De bestandsnamen van de scans bevatten het objectnummer, het archiefnummer, een oplopend nummer (voor bijvoorbeeld voor of achterkant van een foto, of meerdere pagina's in een boek), de aanduiding M of B en de extensie van de scan.
+De bestandsnamen van de scans bevatten het `referentienummer`, eventueel een `containernummer`, een `oplopend nummer`, de aanduiding `r of v`, de aanduiding `M of B` en de extensie van de scan.
 
-* Het objectnummer is het nummer dat je hebt toegekend aan het origineel en hebt genoteerd in het ABS, bv. "obj-0002359".
-* Het archiefnummer is het nummer van het archief of de collectie waartoe het object behoort, bv. "0016-ENG" of "0099-CK".
-* Het volgnummer volgt steeds het stramien "img-001", "img-002", "img-003"... , "img-010" etc. "img" staat voor "image". Ook is het belangrijk dat het nummer steeds drie cijfers heeft. Daarom maken we gebruik van voorloopnullen. Dit zorgt ervoor dat de scans op nummer worden gerangschikt in de Verkenner of Finder.
+* Het referentienummer is het nummer van het archiefbestanddeel dat je hebt beschreven in het ABS. De `/` dien je te vervangen door een `_`, bv. `0006-PS_0227`.
+* Het containernummer is _optioneel_ en dient enkel te worden gebruikt indien echt nodig is of een meerwaarde inhoudt (bv. wanneer er heel veel containers zijn). Dit kan verschillende vormen aannemen, afhankelijk van het archief. Essentie is dat het containernummer voorafgegaan wordt door `con-`. `con` staat voor container.  Gebruik voorloopnullen voor de containernummers zodat ze juist worden gerangschikt. Bv. `con-sd01`, `con-sd02`, ... , `con-sd11`
+* Het oplopend nummer volgt steeds het stramien `img-001`, `img-002`, `img-003`... , `img-010` etc. `img` staat voor "image". Ook is het belangrijk dat het nummer steeds drie cijfers heeft. Daarom maken we gebruik van voorloopnullen. Dit zorgt ervoor dat de scans op nummer worden gerangschikt in de Verkenner of Finder. Gaat het echt om heel veel materiaal, dan kunnen vier cijfers worden gebruikt.
 * "M" staat voor "Master": Het is het beeld zoals het uit de scanner komt, onbewerkt. "B" staat voor "Bewerkt". Doe je na digitalisering aanpassingen aan het beeld, met bv. Photoshop, dan geef je steeds de aanduiding "B" mee.
 * De extensie geeft het bestandsformaat aan. Een tiff is ".tif", een jpeg is ".jpg"
 
@@ -87,11 +87,12 @@ Al deze elementen bind je aan elkaar met een underscore ("_"). __NIET__ met een 
 Uitzondering is de extensie, daar dient het punt als bindteken.
 
 Gebruik dus volgend stramien:
-`<objectnummer>_<archiefnummer>_img-<oplopendNummerMetDrieCijfers>_<M of B>.extensie`
+`<referentienummer>_img-<oplopendNummerMetDrieCijfers>_<M of B>.extensie`
+Bijvoorbeeld:`0006-PS_0227_img-001_M.tif`
 
-Bijvoorbeeld:
-* `obj-0002359_0016-ENG_img-001_M.tif`
-* `obj-0002367_0016-ENG_img-004_B.jpg`
+Of bij containernummer:
+`<referentienummer>_<containernummer>_img-<oplopendNummerMetDrieCijfers>_<M of B>.extensie`
+Bijvoorbeeld: `0197-TOP_0001_con-001_img-012_M.jpg`
 
 Voor de duidelijkheid: De bestanden die je maakt tijdens het digitaliseren krijgen __ALTIJD__ de aanduiding "M" mee!!
 
