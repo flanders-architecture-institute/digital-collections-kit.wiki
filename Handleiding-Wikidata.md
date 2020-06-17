@@ -72,13 +72,14 @@ WHERE {
 ## Koppelingen met andere databases
 Wikidata bevat massa's koppelingen met andere databanken door het verzamelen van externe identifiers.
 
-**Koppelingen naar andere gegevens**
-Query naar alle actoren:
+**Query naar alle actoren:**
 * Werkzaam in het domein architectuur
 * Met hun ODIS-ID
 * Eventueel met een VIAF-ID
 * Eventueel met een Inventaris Onroerend Erfgoed ID
 * Eventueel met een RKD-artists ID
+Doel query:
+* De collectiedatabank verrijken met ID's van andere authority databanken
 
 ```
 SELECT ?actor ?actorLabel ?odis ?foih ?viaf ?rkd
@@ -92,3 +93,20 @@ WHERE {
 }
 ```
 
+**Query naar alle collectieobjecten,**
+* in de collectie VAi
+* Met een productietechniek toegekend
+* Eventueel met het AAT-nummer van die techniek
+* Eventueel met het Iconclass notation van die techniek
+Doel query:
+* De collectiedatabank verrijken met ID's van thesauri 
+```
+SELECT ?object ?objectLabel ?techniek ?techniekLabel ?aat ?iconclass
+WHERE {
+  ?object wdt:P2079 ?techniek .
+  ?object wdt:P195 wd:Q77201544 .
+  OPTIONAL {?techniek wdt:P1014 ?aat .}
+  OPTIONAL {?techniek wdt:P1256 ?iconclass .}
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],nl,en". } # If there is Dutch text, give me the Dutch text. If there is no Dutch text, give me the English text
+}
+```
