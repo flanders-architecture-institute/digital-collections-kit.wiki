@@ -126,6 +126,18 @@ WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],nl,en". } # If there is Dutch text, give me the Dutch text. If there is no Dutch text, give me the English text
 }
 ```
+Een beetje dezelfde vraag, maar dan enkel gefocust op de productietechniek:
+
+```
+SELECT DISTINCT ?techniek ?techniekLabel ?aat ?iconclass
+WHERE {
+  ?techniek wdt:P1014 ?aat .
+  ?object wdt:P2079 ?techniek .
+  ?object wdt:P195 wd:Q77201544 .
+  OPTIONAL {?techniek wdt:P1256  ?iconclass}
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "nl, en". } # If there is Dutch text, give me the Dutch text. If there is no Dutch text, give me the English text
+}
+```
 
 ## Instant vertaling
 De hele wereld werkt mee aan Wikidata. Eenzelfde concept krijgt meerdere taalvarianten.
