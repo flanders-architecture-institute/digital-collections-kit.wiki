@@ -50,8 +50,9 @@ Door data op te laden in Wikidata is het in een latere fase een fluitje van een 
 
 Alle beelden uit de collectie van het Vlaams Architectuurinstituut,
 * Met een bekende vervaardiger
-* Met eventueel een datum
-* Als de vervaardiger bekend is geef mij geboorte- en overlijdensdatum en het ID van ODIS
+* Het type object
+* Geboorte- en overlijdensdatum van de vervaardiger
+* Het ODIS-ID van de vervaardiger
 
 ```
 #defaultView:ImageGrid
@@ -65,7 +66,6 @@ WHERE {
   OPTIONAL {?archcreator wdt:P569 ?geboortedatum .} 
   OPTIONAL {?archcreator wdt:P570 ?overlijdensdatum .} 
   OPTIONAL {?archcreator wdt:P2372 ?odisid .}
-  OPTIONAL {?archcreator wdt:P1764 ?foihid .}
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],nl,en". } # If there is Dutch text, give me the Dutch text. If there is no Dutch text, give me the English text
 }
 ```
