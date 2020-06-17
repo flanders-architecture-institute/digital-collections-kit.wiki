@@ -114,3 +114,14 @@ WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],nl,en". } # If there is Dutch text, give me the Dutch text. If there is no Dutch text, give me the English text
 }
 ```
+
+## Instant vertaling
+De hele wereld werkt mee aan Wikidata. Eenzelfde concept krijgt meerdere taalvarianten.
+
+Liever Frans?: `SERVICE wikibase:label { bd:serviceParam wikibase:language "fr". }`
+
+Liever Italiaans?: `SERVICE wikibase:label { bd:serviceParam wikibase:language "it". }`
+
+Liever Arabisch?: `SERVICE wikibase:label { bd:serviceParam wikibase:language "ar". }`
+
+
