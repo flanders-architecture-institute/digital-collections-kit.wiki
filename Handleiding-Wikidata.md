@@ -1,7 +1,7 @@
 # Voorbeeldqueries
 ## Handige query service voor beheer collectiedata
 
-Copyright status: Alle objecten in onze collectie,
+**Copyright status: Alle objecten in onze collectie,**
 * zonder bekende vervaardiger
 * optioneel met datum
 * optioneel met copyright status toegekend
@@ -21,7 +21,7 @@ WHERE {
 ORDER BY ?starttime
 ```
 
-Copyright status: Alle objecten in onze collectie,
+**Copyright status: Alle objecten in onze collectie,**
 * met een bekende vervaardiger
 * optioneel met datum
 * optioneel met copyright status toegekend
