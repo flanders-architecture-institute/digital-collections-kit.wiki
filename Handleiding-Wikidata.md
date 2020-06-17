@@ -2,7 +2,9 @@
 ## Handige query service voor beheer collectiedata
 Door collectiedata op te laden in Wikidata kan gebruik worden gemaakt van de Wikidata query service om beheersacties te doen op je collectie.
 
-**Copyright status: Alle objecten in onze collectie,**
+### Copyright status verweesde werken
+
+Alle objecten in onze collectie:
 * zonder bekende vervaardiger
 * optioneel met datum
 * optioneel met copyright status toegekend
@@ -23,7 +25,8 @@ WHERE {
 ORDER BY ?starttime
 ```
 
-**Copyright status: Alle objecten in onze collectie,**
+### Copyright status van werken waarvan de auteur bekend is
+Alle objecten in onze collectie,
 * met een bekende vervaardiger
 * optioneel met datum
 * optioneel met copyright status toegekend
@@ -50,7 +53,9 @@ ORDER BY ?starttime
 ## Data klaarzetten om later te koppelen aan beelden
 Door data op te laden in Wikidata is het in een latere fase een fluitje van een cent om deze te koppelen aan afbeeldingen die je oplaadt in Wikimedia Commons
 
-**Alle beelden uit de collectie van het Vlaams Architectuurinstituut,**
+### Collectieobjecten met gekoppelde beelden
+
+Alle beelden uit de collectie van het Vlaams Architectuurinstituut,
 * Met een bekende vervaardiger
 * Het type object
 * Geboorte- en overlijdensdatum van de vervaardiger
@@ -74,7 +79,9 @@ WHERE {
 ## Koppelingen met andere databases
 Wikidata bevat massa's koppelingen met andere databanken door het verzamelen van externe identifiers.
 
-**Query naar alle actoren:**
+### Koppelingen voor actoren
+
+Query naar alle actoren:
 * Werkzaam in het domein architectuur
 * Met hun ODIS-ID
 * Eventueel met een VIAF-ID
@@ -96,7 +103,9 @@ WHERE {
 }
 ```
 
-**Query naar alle collectieobjecten,**
+### Koppelingen voor collectieobjecten
+
+Query naar alle collectieobjecten,
 * in de collectie VAi
 * Met een productietechniek toegekend
 * Geef ook het objecttype
