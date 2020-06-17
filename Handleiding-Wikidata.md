@@ -48,7 +48,7 @@ ORDER BY ?starttime
 ## Data klaarzetten om later te koppelen aan beelden
 Door data op te laden in Wikidata is het in een latere fase een fluitje van een cent om deze te koppelen aan afbeeldingen die je oplaadt in Wikimedia Commons
 
-Alle beelden uit de collectie van het Vlaams Architectuurinstituut,
+**Alle beelden uit de collectie van het Vlaams Architectuurinstituut,**
 * Met een bekende vervaardiger
 * Het type object
 * Geboorte- en overlijdensdatum van de vervaardiger
@@ -69,3 +69,26 @@ WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],nl,en". } # If there is Dutch text, give me the Dutch text. If there is no Dutch text, give me the English text
 }
 ```
+## Koppelingen met andere databases
+Wikidata bevat massa's koppelingen met andere databanken door het verzamelen van externe identifiers.
+
+**Koppelingen naar andere gegevens**
+Query naar alle actoren:
+* Werkzaam in het domein architectuur
+* Met hun ODIS-ID
+* Eventueel met een VIAF-ID
+* Eventueel met een Inventaris Onroerend Erfgoed ID
+* Eventueel met een RKD-artists ID
+
+```
+SELECT ?actor ?actorLabel ?odis ?foih ?viaf ?rkd
+WHERE {
+  ?actor wdt:P2372 ?odis.
+  ?actor wdt:P101 wd:Q12271 .
+  OPTIONAL {?actor wdt:P4206 ?foih .}
+  OPTIONAL {?actor wdt:P214 ?viaf .}
+  OPTIONAL {?actor wdt:P650 ?rkd .}
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],nl,en". } # If there is Dutch text, give me the Dutch text. If there is no Dutch text, give me the English text
+}
+```
+
