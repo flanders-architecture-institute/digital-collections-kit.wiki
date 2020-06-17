@@ -99,15 +99,18 @@ WHERE {
 **Query naar alle collectieobjecten,**
 * in de collectie VAi
 * Met een productietechniek toegekend
+* Geef ook het objecttype
 * Eventueel met het AAT-nummer van die techniek
 * Eventueel met het Iconclass notation van die techniek
 
 Doel query:
 * De collectiedatabank verrijken met ID's van thesauri 
 ```
-SELECT ?object ?objectLabel ?techniek ?techniekLabel ?aat ?iconclass
+SELECT ?object ?objectLabel ?instance ?instanceLabel ?techniek ?techniekLabel ?aat ?iconclass
 WHERE {
+  ?object wdt:P31 ?instance .
   ?object wdt:P2079 ?techniek .
+  ?object wdt:P170 ?archcreator .
   ?object wdt:P195 wd:Q77201544 .
   OPTIONAL {?techniek wdt:P1014 ?aat .}
   OPTIONAL {?techniek wdt:P1256 ?iconclass .}
