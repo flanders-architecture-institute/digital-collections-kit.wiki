@@ -6,6 +6,7 @@ Door collectiedata op te laden in Wikidata kan gebruik worden gemaakt van de Wik
 * zonder bekende vervaardiger
 * optioneel met datum
 * optioneel met copyright status toegekend
+
 Doel query:
 * copyright status controleren van verweesde werken
 
@@ -27,6 +28,7 @@ ORDER BY ?starttime
 * optioneel met datum
 * optioneel met copyright status toegekend
 * optioneel met overlijdensdatum van de vervaardiger
+
 Doel query:
 * copyright status controleren van werken waarvan de auteur bekend is
 
@@ -78,6 +80,7 @@ Wikidata bevat massa's koppelingen met andere databanken door het verzamelen van
 * Eventueel met een VIAF-ID
 * Eventueel met een Inventaris Onroerend Erfgoed ID
 * Eventueel met een RKD-artists ID
+
 Doel query:
 * De collectiedatabank verrijken met ID's van andere authority databanken
 
@@ -98,6 +101,7 @@ WHERE {
 * Met een productietechniek toegekend
 * Eventueel met het AAT-nummer van die techniek
 * Eventueel met het Iconclass notation van die techniek
+
 Doel query:
 * De collectiedatabank verrijken met ID's van thesauri 
 ```
