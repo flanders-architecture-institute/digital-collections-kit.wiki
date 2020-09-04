@@ -26,7 +26,9 @@ Deze relatie linkt objecten met het archiefbestanddeel waartoe ze behoren.
 	},
 }```
 
+
 ### JSON creatie code (Python)
+Onderstaande snippet kan worden gebruikt om de JSON te vormen op basis van een Excel met daarin de objecten opgelijst.
 
 ```import json
 import pandas as pd
