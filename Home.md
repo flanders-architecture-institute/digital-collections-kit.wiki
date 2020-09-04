@@ -21,6 +21,7 @@ This is the manual repository for operations on the (mainly) digital collections
 
 # Archives database automation
 1. [[Making excels ready for upload in ABS|Excels for upload in ABS]]
+1. [[Many to many relationships: uploading|Many to many relationships: uploading]]
 
 # Automation general
 1. [[The power of Pandas in Python|Pandas in Python]]
