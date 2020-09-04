@@ -10,7 +10,8 @@ Deze relatie linkt objecten met het archiefbestanddeel waartoe ze behoren.
 ## Nieuwe relaties leggen
 ### Patroon JSON
 
-```{
+```json
+{
 	"node_id": 1,
         "id": "764",
         "record": {
@@ -24,13 +25,15 @@ Deze relatie linkt objecten met het archiefbestanddeel waartoe ze behoren.
 			"target_id": "5637"
 		}]
 	},
-}```
+}
+```
 
 
 ### JSON creatie code (Python)
 Onderstaande snippet kan worden gebruikt om de JSON te vormen op basis van een Excel met daarin de objecten opgelijst.
 
-```import json
+```python
+import json
 import pandas as pd
 
 print("We gaan uit van volgende locatie: C:\\ABS-API_workspace\\")
@@ -58,6 +61,5 @@ controlcontent = json.dumps(defputlist)
 timestr = time.strftime("%Y%m%d-%Hh%Mm%Ss")
 controlfile = open("C:\\ABS-API_workspace\\" + str(timestr) + "_defputlist.json", "x")
 controlfile.write(controlcontent)
-controlfile.close()```
-
-
+controlfile.close()
+```
