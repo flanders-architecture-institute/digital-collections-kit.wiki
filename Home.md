@@ -24,6 +24,7 @@ This is the manual repository for operations on the (mainly) digital collections
 
 # Automation general
 1. [[The power of Pandas in Python|Pandas in Python]]
+1. [[Handige Regex|Handige regex]]
 
 # Open data
 1. [Examplequeries Wikidata for VAi data](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/wikidata/examplequeries-for-vai.rq) (Verwijst naar code in de repository)
