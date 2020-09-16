@@ -19,3 +19,12 @@ Hierbij:
 * `value[0]` betekent heel eenvoudig dat er bij een error een nulwaarde wordt toegevoegd.
 
 Alle info: http://kb.refinepro.com/2012/03/fill-down-right-and-secure-way.html
+
+## Een kolom toevoegen gebaseerd op een andere kolom, aan de hand van een regex-match
+
+`value.find(regex)[0]`
+
+Een regex in open refine GREL zet je tussen `/()/`
+Bijvoorbeeld, geef mij de waarde tussen twee slashes:
+
+`value.find(/(\/.+\/)/)[0]`
