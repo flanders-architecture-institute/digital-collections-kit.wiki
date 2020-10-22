@@ -18,6 +18,7 @@ This is the manual repository for operations on the (mainly) digital collections
 # File processing
 1. [[Windows - Working with robocopy|Working with robocopy]]
 1. Ubuntu (and Mac) - Working with Rsync
+1. [[Treesize as integrated file-analysis tool|Treesize manual for archivists]]
 
 # Archives database automation
 1. [[Making excels ready for upload in ABS|Excels for upload in ABS]]
