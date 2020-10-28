@@ -25,6 +25,7 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[Many to many relationships: uploading|Many to many relationships: uploading]]
 
 # Automation general
+1. [[Tips for Open Refine|Tips for Open Refine]]
 1. [[The power of Pandas in Python|Pandas in Python]]
 1. [[Handige Regex|Handige regex]]
 
