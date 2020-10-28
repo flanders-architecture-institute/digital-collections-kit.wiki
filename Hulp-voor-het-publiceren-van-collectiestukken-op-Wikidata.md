@@ -30,3 +30,11 @@ Een regex in open refine GREL zet je tussen `/()/`
 Bijvoorbeeld, geef mij de waarde tussen twee slashes:
 
 `value.find(/(\/.+\/)/)[0]`
+
+## Kolom toevoegen met de waarde van een COUNTIF (AANTAL.ALS) operatie
+Gebruik de 'add column based on other column'-knop
+Voeg volgende formule in.
+
+`facetCount(value, "value", "name-of-column-with values")`
+
+Alle info: https://kb.refinepro.com/2011/09/countif-in-google-refine-with.html
