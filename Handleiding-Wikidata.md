@@ -1,3 +1,9 @@
+# Wikidata
+* Algemene handleiding: https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial
+* Algemene handleiding Quick Statements: https://www.wikidata.org/wiki/Help:QuickStatements
+* Determinatiemethoden voor copyright status: https://www.wikidata.org/wiki/Help:Copyrights/Copyright_determination_method
+* Data cleanen: Zie [[Tips for Open Refine|Tips for Open Refine]]
+
 # Voorbeelden van gebruik
 ## Handige query service voor beheer collectiedata
 Door collectiedata op te laden in Wikidata kan gebruik worden gemaakt van de Wikidata query service om beheersacties te doen op je collectie.
