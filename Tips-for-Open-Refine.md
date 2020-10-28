@@ -1,3 +1,4 @@
+# Standard operations
 ## Strings zoeken en vervangen in cellen
 Bijvoorbeeld, wil je van persistente ODIS-uri's enkel de code? Maak dan een nieuwe kolom aan en transformeer de ODIS-uri's met volgende code: `value.replace("http://www.odis.be/lnk/", "")`
 
@@ -35,3 +36,16 @@ Hierbij:
 * Wordt de parameter columnName tussen "" geschreven.
 
 Alle info: https://kb.refinepro.com/2011/09/countif-in-google-refine-with.html
+
+# Cluster operations
+Zie voor alle info de Open Refine docs op https://github.com/OpenRefine/OpenRefine/wiki/Clustering-In-Depth
+
+Uit ondervinding geven metaphone en Cologne (dat zaken controleert aan de hand van de uitspraak van woorden) goede resultaten bij persoonsnamen.
+
+![](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/open_refine_cluster-standard.png)
+
+Gebruik zeker ook altijd de methode Nearest Neighbour. Over het algemeen leverde methode ppm, met als instellingen "radius 2" en "block chars 2" erg goede controlelijsten op. (Je kunt dit nog verder verfijnen, maar dit kost tijd, zie de Open refine docs). 
+
+Zie bv. Vaerwyck Henri. Deze dubbel dook bij Metaphone en Cologne niet op.
+
+![](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/open_refine_cluster-ppm.png)
