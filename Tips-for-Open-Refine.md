@@ -29,6 +29,9 @@ Bijvoorbeeld, geef mij de waarde tussen twee slashes:
 Gebruik de 'add column based on other column'-knop
 Voeg volgende formule in.
 
-`facetCount(value, "value", "name-of-column-with values")`
+`facetCount(value, "value", columnName)`
+
+Hierbij:
+* Wordt de parameter columnName tussen "" geschreven.
 
 Alle info: https://kb.refinepro.com/2011/09/countif-in-google-refine-with.html
