@@ -13,11 +13,17 @@ De tag `img` voeg je altijd toe aan de bestandsnaam. De tag wordt gebruikt om ve
 
 Regels:
 * Komt meteen achter het archiefnummer, tenzij...
-* ... er een `con`-tag aanwezig is. in dat geval komt de img-tag meteen achter de `con`-tag.
+* ... er een `con`-tag aanwezig is. in dat geval komt de `img`-tag meteen achter de `con`-tag.
 
 Voorbeeld:
 
 ## CONDITIONEEL: Paginatag (r/v)
+De tag `r` of `v` wordt toegepast bij 2D-materiaal waarbij zowel de voor- als achterkant wordt gedigitaliseerd. (Bv. een foto met een opschrift op de achterkant):
+* `r` staat voor 'recto', de voorkant van het document 
+* `v` staat voor 'verso', de achterkant van het document
+
+Regels:
+* Komt altijd meteen na de `img`-tag
 
 ## CONDITIONEEL: Tag 'shot'
 De tag `shot` wordt enkel toegepast bij Masterbestanden (zie onder bij Eindtags). Via deze tag wordt een onderscheid gemaakt tussen verschillende opnames die later aaneen worden gestitched tot één reproductie.
