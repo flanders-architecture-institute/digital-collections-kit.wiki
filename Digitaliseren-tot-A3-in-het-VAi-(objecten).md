@@ -77,6 +77,8 @@ Moet je door omstandigheden toch gebruik maken van een andere computer, download
 ### 4.2) Bestandsnaam scan
 De bestandsnamen van de scans bevatten het objectnummer, het archiefnummer, een oplopend nummer (voor bijvoorbeeld voor of achterkant van een foto, of meerdere pagina's in een boek), de aanduiding M of B en de extensie van de scan.
 
+Algemene info over[regels voor bestandsnaamgeving in het VAi](https://github.com/flanders-architecture-institute/digital-collections-kit/wiki/Digitaliseren---Codes-voor-bestandsnamen).
+
 * Het objectnummer is het nummer dat je hebt toegekend aan het origineel en hebt genoteerd in het ABS, bv. "obj-0002359".
 * Het archiefnummer is het nummer van het archief of de collectie waartoe het object behoort, bv. "0016-ENG" of "0099-CK".
 * Het volgnummer volgt steeds het stramien "img-001", "img-002", "img-003"... , "img-010" etc. "img" staat voor "image". Ook is het belangrijk dat het nummer steeds drie cijfers heeft. Daarom maken we gebruik van voorloopnullen. Dit zorgt ervoor dat de scans op nummer worden gerangschikt in de Verkenner of Finder.
