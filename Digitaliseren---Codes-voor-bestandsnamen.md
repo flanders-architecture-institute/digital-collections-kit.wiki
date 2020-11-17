@@ -1,21 +1,37 @@
+# De elementen van de bestandsnaam
+
+Iedere bestandsnaam is steeds een combinatie van verschillende elementen. Deze worden ALTIJD van elkaar gescheiden met een underscore (`_`). Hieronder volgt een overzicht van welke elementen kunnen worden gebruikt, in welke volgorde ze moeten worden gebruikt en welke elementen verplicht zijn en welke niet.
+
+Een bestandsnaam waarbij alle elementen gebruikt zijn, ziet eruit als volgt:
+
+`[Referentienummer]_[con-tag]_[img-tag]_[pagina-tag]_[shot-tag]_[eindtag].[extensie]`
+
+## VERPLICHT: Referentienummer
+Het referentienummer geeft aan welk item de reproductie voorstelt. Op deze manier kunnen wij snel een bestand linken aan een beschrijving in het ABS.
+
+Regels:
+* Is ALTIJD de start van de bestandsnaam
+* Voor **objecten** is het referentienummer steeds een combinatie van objectnummer + `_` + `archiefnummer`
+  * Bv. `obj-0000185_0016-ENG`
+* Voor **archieven** is het referentienummer steeds het referentienummer zoals dit staat in het ABS, waarbij:
+  * `BE/653717/` wegvalt,
+  * De `/` tussen het archiefnummer en het nummer van het archiefbestanddeel wordt veranderd in een `_`,
+  * Bv. `BE/653717/0027-JR/0007` wordt `0027-JR_0007`.
+
 ## OPTIONEEL: Tag 'con'
 De tag `con` voeg je aan de bestandsnaam toe wanneer je naast de verwijzing naar het archiefbestanddeel ook wilt aangeven uit welke container het origineel komt. Dit doe je bij erg grote archiefbestanddelen, waarbij er enkel een nadere ontsluiting is op containerniveau, bv. een diacollectie, waarbij iedere diahouder een container is.
 
 Regels:
-* Komt meteen achter het archiefnummer
+* Komt meteen achter het referentienummer
 * De waarde kan variëren, afhankelijk van de stijl van containernummers. Zorg voor voorloopnullen zodat containers in volgorde worden gesorteerd.
 * Wordt niet gebruikt voor objecten
-
-Voorbeeld:
 
 ## VERPLICHT: Tag 'img'
 De tag `img` voeg je altijd toe aan de bestandsnaam. De tag wordt gebruikt om verschillende reproducties van hetzelfde item aan te geven. (Bv. drie reproducties van dezelfde maquette uit een andere hoek)
 
 Regels:
-* Komt meteen achter het archiefnummer, tenzij...
+* Komt meteen achter het referentienummer, tenzij...
 * ... er een `con`-tag aanwezig is. in dat geval komt de `img`-tag meteen achter de `con`-tag.
-
-Voorbeeld:
 
 ## CONDITIONEEL: Paginatag (r/v)
 De tag `r` of `v` wordt toegepast bij 2D-materiaal waarbij zowel de voor- als achterkant wordt gedigitaliseerd. (Bv. een foto met een opschrift op de achterkant):
