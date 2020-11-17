@@ -77,6 +77,8 @@ Moet je door omstandigheden toch gebruik maken van een andere computer, download
 ### 4.2) Bestandsnaam scan
 De bestandsnamen van de scans bevatten het `referentienummer`, eventueel een `containernummer`, een `oplopend nummer`, de aanduiding `r of v`, de aanduiding `M of B` en de extensie van de scan.
 
+Meer algemene info over de [regels voor bestandsnaamgeving in het VAi](https://github.com/flanders-architecture-institute/digital-collections-kit/wiki/Digitaliseren---Codes-voor-bestandsnamen).
+
 * Het referentienummer is het nummer van het archiefbestanddeel dat je hebt beschreven in het ABS. De `/` dien je te vervangen door een `_`, bv. `0006-PS_0227`.
 * Het containernummer is _optioneel_ en dient enkel te worden gebruikt indien echt nodig is of een meerwaarde inhoudt (bv. wanneer er heel veel containers zijn). Dit kan verschillende vormen aannemen, afhankelijk van het archief. Essentie is dat het containernummer voorafgegaan wordt door `con-`. `con` staat voor container.  Gebruik voorloopnullen voor de containernummers zodat ze juist worden gerangschikt. Bv. `con-sd01`, `con-sd02`, ... , `con-sd11`
 * Het oplopend nummer volgt steeds het stramien `img-001`, `img-002`, `img-003`... , `img-010` etc. `img` staat voor "image". Ook is het belangrijk dat het nummer steeds drie cijfers heeft. Daarom maken we gebruik van voorloopnullen. Dit zorgt ervoor dat de scans op nummer worden gerangschikt in de Verkenner of Finder. Gaat het echt om heel veel materiaal, dan kunnen vier cijfers worden gebruikt.
