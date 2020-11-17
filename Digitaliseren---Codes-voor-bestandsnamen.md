@@ -26,8 +26,16 @@ Regels:
 * De waarde kan variëren, afhankelijk van de stijl van containernummers. Zorg voor voorloopnullen zodat containers in volgorde worden gesorteerd.
 * Wordt niet gebruikt voor objecten
 
+Bijvoorbeeld:
+* `0027-JR_0007_con-001_img-009_B.tif`
+* `0027-JR_0007_con-002_img-001_B.tif`
+
+Ander voorbeeld:
+* `0027-JR_0007_con-sd01_img-009_B.tif`
+* `0027-JR_0007_con-sd02_img-001_B.tif`
+
 ## VERPLICHT: Tag 'img'
-De tag `img` voeg je altijd toe aan de bestandsnaam. De tag wordt gebruikt om verschillende reproducties van hetzelfde item aan te geven. (Bv. drie reproducties van dezelfde maquette uit een andere hoek)
+De tag `img` voeg je altijd toe aan de bestandsnaam. De tag wordt gebruikt om verschillende reproducties van hetzelfde item aan te geven. (Bv. drie reproducties van dezelfde maquette uit een andere hoek, bv. tien foto's van 10 tekeningen in een tekeningenmap).
 
 Regels:
 * Komt meteen achter het referentienummer, tenzij...
@@ -41,6 +49,10 @@ De tag `r` of `v` wordt toegepast bij 2D-materiaal waarbij zowel de voor- als ac
 Regels:
 * Komt altijd meteen na de `img`-tag
 
+Bijvoorbeeld:
+* `0027-JR_0007_img-001_r_B.tif`
+* `0027-JR_0007_img-001_v_B.tif`
+
 ## CONDITIONEEL: Tag 'shot'
 De tag `shot` wordt enkel toegepast bij Masterbestanden (zie onder bij Eindtags). Via deze tag wordt een onderscheid gemaakt tussen verschillende opnames die later aaneen worden gestitched tot één reproductie.
 
@@ -48,7 +60,12 @@ De tag `shot` wordt enkel toegepast bij Masterbestanden (zie onder bij Eindtags)
 
 Regels:
 * Komt altijd meteen voor de eindtag
-* Kan enkel worden gebruikt bij Masterbestanden (met eindtag `M`)  
+* Kan enkel worden gebruikt bij Masterbestanden (met eindtag `M`)
+
+Bijvoorbeeld:
+
+* `obj-0002359_0016-ENG_img-001_shot-001_M.tif`
+* `obj-0002359_0016-ENG_img-001_shot-002_M.tif`
 
 ## VERPLICHT: Eindtags (M/B/W)
 Voor de bestandsnamen van digitale reproducties maakt het VAi gebruik van drie codes:
