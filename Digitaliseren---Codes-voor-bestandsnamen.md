@@ -22,7 +22,7 @@ Voorbeeld:
 ## CONDITIONEEL: Tag 'shot'
 De tag `shot` wordt enkel toegepast bij Masterbestanden (zie onder bij Eindtags). Via deze tag wordt een onderscheid gemaakt tussen verschillende opnames die later aaneen worden gestitched tot één reproductie.
 
-!!!Merk op het verschil met de `img`-tag!!! Een `img`-tag maakt een onderscheid tussen verschillende reproducties. Een `shot`-tag maakt een onderscheid tussen verschillende opnamen die later samen worden gevoegd tot één reproductie. Daarom kan de `shot`-tag enkel gebruikt worden voor Masters.
+**!!!Merk op het verschil met de `img`-tag!!!** Een `img`-tag maakt een onderscheid tussen verschillende reproducties. Een `shot`-tag maakt een onderscheid tussen verschillende opnamen die later samen worden gevoegd tot één reproductie. Daarom kan de `shot`-tag enkel gebruikt worden voor Masters.
 
 Regels:
 * Komt altijd meteen voor de eindtag
