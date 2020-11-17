@@ -12,23 +12,23 @@ Voorbeeld:
 De tag `img` voeg je altijd toe aan de bestandsnaam. De tag wordt gebruikt om verschillende reproducties van hetzelfde item aan te geven. (Bv. drie reproducties van dezelfde maquette uit een andere hoek)
 
 Regels:
-* Komt meteen achter het archiefnummer, tenzij
-* Er een `con`-tag aanwezig is. in dat geval komt de img-tag meteen achter de `con`-tag.
+* Komt meteen achter het archiefnummer, tenzij...
+* ... er een `con`-tag aanwezig is. in dat geval komt de img-tag meteen achter de `con`-tag.
 
 Voorbeeld:
 
+## CONDITIONEEL: Paginatag (r/v)
 
+## CONDITIONEEL: Tag 'shot'
+De tag `shot` wordt enkel toegepast bij Masterbestanden (zie onder bij Eindtags). Via deze tag wordt een onderscheid gemaakt tussen verschillende opnames die later aaneen worden gestitched tot één reproductie.
 
+!!!Merk op het verschil met de `img`-tag!!! Een `img`-tag maakt een onderscheid tussen verschillende reproducties. Een `shot`-tag maakt een onderscheid tussen verschillende opnamen die later samen worden gevoegd tot één reproductie. Daarom kan de `shot`-tag enkel gebruikt worden voor Masters.
 
+Regels:
+* Komt altijd meteen voor de eindtag
+* Kan enkel worden gebruikt bij Masterbestanden (met eindtag `M`)  
 
-
-
-
-
-
-## Beeldtags ('img' en 'shot') 
-
-# VERPLICHT: Eindtags (M/B/W)
+## VERPLICHT: Eindtags (M/B/W)
 Voor de bestandsnamen van digitale reproducties maakt het VAi gebruik van drie codes:
 * `M`: Staat voor Master. Een bestand met M betekent dat het gaat om de beelden zoals ze uit de scanner of het fototoestel komen, zonder bewerking
 * `B`: Staat voor Bewerkt. Een bestand met B betekent dat het beeld is bewerkt (bv. rechtgezet, gecropt etc.)
