@@ -1,6 +1,6 @@
 # De elementen van de bestandsnaam
 
-Iedere bestandsnaam is steeds een combinatie van verschillende elementen. Deze worden ALTIJD van elkaar gescheiden met een underscore (`_`). Hieronder volgt een overzicht van welke elementen kunnen worden gebruikt, in welke volgorde ze moeten worden gebruikt en welke elementen verplicht zijn en welke niet.
+Iedere bestandsnaam is steeds een combinatie van verschillende elementen. Deze worden ALTIJD van elkaar gescheiden met een underscore (`_`), m.u.v. de extensie achteraan. Hieronder volgt een overzicht van welke elementen kunnen worden gebruikt, in welke volgorde ze moeten worden gebruikt en welke elementen verplicht zijn en welke niet.
 
 Een bestandsnaam waarbij alle elementen gebruikt zijn, ziet eruit als volgt:
 
