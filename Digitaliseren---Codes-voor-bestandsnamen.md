@@ -74,7 +74,7 @@ Bijvoorbeeld:
 * `obj-0002359_0016-ENG_img-001_shot-002_M.tif`
 
 ## CONDITIONEEL: Tag 'crop'
-De tag `crop` wordt enkel toegepast bij bewerkte bestanden (zie onder bij Eindtags). Ze is het omgekeerde van de `shot`-tag. Via deze tag wordt een onderscheid gemaakt tussen verschillende bewerkte bestanden die voortkomen uit dezelfde master. Verschillende B's met een `crop`-tag hebben dus één master.
+De tag `crop` wordt enkel toegepast bij bewerkte bestanden (zie onder bij Eindtags). Ze is het omgekeerde van de `shot`-tag. Via deze tag wordt een onderscheid gemaakt tussen verschillende bewerkte bestanden die voortkomen uit dezelfde master, na een cropping operatie. Verschillende B's met een `crop`-tag hebben dus één master.
 
 Het wordt voornamelijk gebruikt bij materiaal als bv. fotoalbums, waarbij de volledige pagina van de foto de master betekent, maar waaruit dan ook nog eens iedere foto apart wordt gecropt. 
 
