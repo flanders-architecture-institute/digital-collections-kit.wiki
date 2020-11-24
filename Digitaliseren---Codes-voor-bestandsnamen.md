@@ -86,8 +86,8 @@ Regels:
 
 Bijvoorbeeld:
 
-* `obj-0002359_0016-ENG_img-001_crop-001_M.tif`
-* `obj-0002359_0016-ENG_img-001_crop-002_M.tif`
+* `obj-0002359_0016-ENG_img-001_crop-001_B.tif`
+* `obj-0002359_0016-ENG_img-001_crop-002_B.tif`
 
 ## VERPLICHT: Eindtags (M/B/W)
 Voor de bestandsnamen van digitale reproducties maakt het VAi gebruik van drie codes:
