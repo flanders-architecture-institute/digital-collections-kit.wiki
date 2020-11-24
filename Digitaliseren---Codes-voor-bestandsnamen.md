@@ -4,7 +4,13 @@ Iedere bestandsnaam is steeds een combinatie van verschillende elementen. Deze w
 
 Een bestandsnaam waarbij alle elementen gebruikt zijn, ziet eruit als volgt:
 
-`[Referentienummer]_[con-tag]_[img-tag]_[pagina-tag]_[shot-tag]_[eindtag].[extensie]`
+_Voor masters:_
+
+`[Referentienummer]_[con-tag]_[img-tag]_[pagina-tag]_[shot-tag]_M.[extensie]`
+
+_Voor afgeleiden:_
+
+`[Referentienummer]_[con-tag]_[img-tag]_[pagina-tag]_[clip-tag]_B.[extensie]`
 
 ## VERPLICHT: Referentienummer
 Het referentienummer geeft aan welk item de reproductie voorstelt. Op deze manier kunnen wij snel een bestand linken aan een beschrijving in het ABS.
