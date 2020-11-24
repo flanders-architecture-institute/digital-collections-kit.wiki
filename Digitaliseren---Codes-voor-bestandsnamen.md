@@ -10,7 +10,7 @@ _Voor masters:_
 
 _Voor afgeleiden:_
 
-`[Referentienummer]_[con-tag]_[img-tag]_[pagina-tag]_[clip-tag]_B.[extensie]`
+`[Referentienummer]_[con-tag]_[img-tag]_[pagina-tag]_[crop-tag]_B.[extensie]`
 
 ## VERPLICHT: Referentienummer
 Het referentienummer geeft aan welk item de reproductie voorstelt. Op deze manier kunnen wij snel een bestand linken aan een beschrijving in het ABS.
@@ -72,6 +72,22 @@ Bijvoorbeeld:
 
 * `obj-0002359_0016-ENG_img-001_shot-001_M.tif`
 * `obj-0002359_0016-ENG_img-001_shot-002_M.tif`
+
+## CONDITIONEEL: Tag 'crop'
+De tag `crop` wordt enkel toegepast bij bewerkte bestanden (zie onder bij Eindtags). Ze is het omgekeerde van de `shot`-tag. Via deze tag wordt een onderscheid gemaakt tussen verschillende bewerkte bestanden die voortkomen uit dezelfde master. Verschillende B's met een `crop`-tag hebben dus één master.
+
+Het wordt voornamelijk gebruikt bij materiaal als bv. fotoalbums, waarbij de volledige pagina van de foto de master betekent, maar waaruit dan ook nog eens iedere foto apart wordt gecropt. 
+
+**!!!Merk op het verschil met de `img`-tag!!!** Een `img`-tag maakt een onderscheid tussen verschillende reproducties. Een `crop`-tag maakt een onderscheid tussen verschillende NIEUWE beelden die worden gemaakt uit een bestaand beeld. Het gaat hier dus altijd om een bewerking en daarom kan de `crop`-tag enkel gebruikt worden voor Bewerkte beelden.
+
+Regels:
+* Komt altijd meteen voor de eindtag
+* Kan enkel worden gebruikt bij bewerkte bestanden (met eindtag `B`)
+
+Bijvoorbeeld:
+
+* `obj-0002359_0016-ENG_img-001_crop-001_M.tif`
+* `obj-0002359_0016-ENG_img-001_crop-002_M.tif`
 
 ## VERPLICHT: Eindtags (M/B/W)
 Voor de bestandsnamen van digitale reproducties maakt het VAi gebruik van drie codes:
