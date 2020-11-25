@@ -7,6 +7,11 @@ https://www.ghisler.ch/wiki/index.php/Multi-rename_tool
 ## Standaard operaties
 To do (of test gewoon uit)
 
+### Een suffix toevoegen
+Voeg het suffix toe aan de bestandsnaam. Bv. een eindtag toevoegen aan bestandsnamen.
+
+![](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/totalcommander_multirename_add-suffix.PNG)
+
 ## Advanced: Multi rename met Regex (regular expressions)
 Goede how to: https://helgeklein.com/blog/2019/03/renaming-multiple-files-with-regular-expressions-in-total-commander/
 
