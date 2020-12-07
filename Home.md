@@ -4,6 +4,7 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[Basic command line processing|Basic command line processing]]
 
 # Digitize
+1. [[Digitaliseren - Bestandsgrootte van Uncompressed Baseline TIFF|Digitaliseren - Bestandsgrootte van Uncompressed Baseline TIF]]
 1. [[Digitaliseren - Codes voor bestandsnamen|Digitaliseren - Codes voor bestandsnamen]]
 1. [[Digitaliseren tot A3 (objecten)|Digitaliseren tot A3 in het VAi (objecten)]]
 1. [[Digitaliseren tot A3 (archiefmateriaal)|Digitaliseren tot A3 in het VAi (archieven)]]
