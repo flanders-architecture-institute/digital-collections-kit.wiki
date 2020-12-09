@@ -2,6 +2,7 @@ Deze pagina geeft enkele richtingen aan om de grootte van gedigitaliseerde besta
 
 # Aantal pixels per papierformaat en per resolutie.
 Bron: https://www.papersizes.org/a-sizes-in-pixels.htm
+
 Pixelgrootte kan zelf worden berekend op https://pixelcalculator.com/en
 
 | Size | 150 PPI      | 300 PPI       | 450 PPI       | 600 PPI         |
