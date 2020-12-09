@@ -19,7 +19,7 @@ Bron: https://www.papersizes.org/a-sizes-in-pixels.htm
 | A9   | 219 x 307    | 437 x 614     |               | 874   x 1228    |
 | A10  | 154 x 219    | 307 x 437     |               | 614   x 874     |
 
-(Het product van deze waarden is het aantal megapixels)
+(Het product van deze waarden gedeeld door 1000 is het aantal megapixels)
 
 # Bestandsgrootte voor Uncompressed IBM Baseline TIFF v6.0
 Kan met online tools berekend worden aan de hand van het aantal pixels. 
