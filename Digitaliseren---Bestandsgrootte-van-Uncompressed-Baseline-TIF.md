@@ -12,14 +12,14 @@ Bron: https://www.papersizes.org/a-sizes-in-pixels.htm
 | A2   | 2480 x 3508  | 4960 x 7016   |               | 9933   x 14043  |
 | A3   | 1754 x 2480  | 3508 x 4960   |               | 7016   x 9933   |
 | A4   | 1240 x 1754  | 2480 x 3508   | 3721.5 x 5260 | 4960   x 7016   |
-| A5   | 874 x 1240   | 1748 x 2480   |               | 3508   x 4960   |
+| A5   | 874 x 1240   | 1748 x 2480   | 2622 x 3720   | 3508   x 4960   |
 | A6   | 620 x 874    | 1240 x 1748   |               | 2480   x 3508   |
 | A7   | 437 x 620    | 874 x 1240    |               | 1748   x 2480   |
 | A8   | 307 x 437    | 614 x 874     |               | 1228   x 1748   |
 | A9   | 219 x 307    | 437 x 614     |               | 874   x 1228    |
 | A10  | 154 x 219    | 307 x 437     |               | 614   x 874     |
 
-(Het product van deze waarden gedeeld door 1000 is het aantal megapixels)
+(Het product van deze waarden gedeeld door 1 miljoen is het aantal megapixels)
 
 # Bestandsgrootte voor Uncompressed IBM Baseline TIFF v6.0
 Kan met online tools berekend worden aan de hand van het aantal pixels. 
