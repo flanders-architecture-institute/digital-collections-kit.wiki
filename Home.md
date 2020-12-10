@@ -16,6 +16,7 @@ This is the manual repository for operations on the (mainly) digital collections
 
 # Data capture
 1. [[Connect with NAS-systems|Connect with NAS-systems]]
+1. [[Digitale dragers capteren met FTK Imager|Digitale dragers capteren met FTK Imager]]
 
 # File processing
 1. [[Windows - Working with robocopy|Working with robocopy]]
