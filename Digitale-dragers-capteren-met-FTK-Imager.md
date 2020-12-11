@@ -28,6 +28,6 @@ Via File > Export Disk Image wordt het 'Create Image' dialoogvenster geopend.
 
 ![FTK Image export disk image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-disk-image.png)
 
-
+![FTK Image create image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window.png)
 
 
