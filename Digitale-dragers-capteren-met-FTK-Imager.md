@@ -36,4 +36,10 @@ In het 'Create Image' dialoogvenster klikken we op 'Add' en kennen we een Image 
 
 ![FTK Image export disk image destination](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-disk-image-destination.png)
 
+Klik op 'voltooien' om terug te gaan naar het 'Create Image' dialoogvenster.
+
 ![FTK Image select image destination en voltooien](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_select-image-destination-en-voltooien.png)
+
+Alles staat nu klaar voor de creatie van het ISO-bestand. Klik op 'Start' om te captatie te laten beginnen. 
+
+![FTK Image create image window ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ready.png)
