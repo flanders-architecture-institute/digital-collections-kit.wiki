@@ -51,3 +51,7 @@ Men kan de voortgang van de captatie volgen zoals hieronder afgebeeld.
 Bij een succesvolle afloop verschijnt een nieuw dialoogvenster. Die mag je sluiten. In het 'Creating Image' dialoogvenster kan je op 'Image Summary ...' klikken om het captatierapport te raadplegen. Daarna mag je dit dialoogvenster ook sluiten.
 
 ![FTK_Imager_create image window ripping ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ripping-ready.png)
+
+De volgende acties (hashen en exporteren van de individuele bestanden) worden niet meer vanuit de optische schijf maar rechtstreeks vanuit het zonet gecapteerd ISO-bestand uitgevoerd. Dit gaat aanzienlijk sneller. Eerst wordt de huidige 'Evidence Tree' opgekuist. Selecteer de letter die overeenkomt met het station waarin onze schijf zich bevindt. Ga dan naar File > Remove Evidence Item.
+
+![FTK_Imager_remove evidence item](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_remove-evidence-item.png)
