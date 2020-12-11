@@ -43,3 +43,6 @@ Klik op 'voltooien' om terug te gaan naar het 'Create Image' dialoogvenster.
 Alles staat nu klaar voor de creatie van het ISO-bestand. Klik op 'Start' om te captatie te laten beginnen. 
 
 ![FTK Image create image window ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ready.png)
+
+Men kan de voortgang van de captatie volgen zoals hieronder afgebeeld. Bij een succesvolle afloop verschijnt een nieuw dialoogvenster. Die mag je sluiten samen met het 'Creating Image' dialoogvenster.
+
