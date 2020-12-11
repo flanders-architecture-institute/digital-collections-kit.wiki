@@ -32,6 +32,6 @@ Hieronder het 'Create Image' dialoogvenster. Zorg dat dat alle drie opties aange
 
 ![FTK Image create image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window.png)
 
-In het 'Create Image' dialoogvenster klikken we op 'Add' en vervolgens op 'Browse' zoals hieronder afgebeeld. Kies '01_diskImages' als uiteindelijke bestemming van het ISO-bestand en klik dan op 'OK'. FTK Imager zal naast het ISO-bestand nog enkele extra bestanden toevoegen die refereren naar de creatie van het ISO-bestand.
+In het 'Create Image' dialoogvenster klikken we op 'Add' en kennen we een Image Filename toe aan het te creëren ISO-bestand volgens het nnnn-LLL_0001 stramien. nnnn-LLL stelt de identificatiecode voor die gebruikt wordt in het archief. Vervolgens klikken we op 'Browse' zoals hieronder afgebeeld. Kies de map '01_diskImages' als uiteindelijke bestemming van het ISO-bestand en klik dan op 'OK'. FTK Imager zal naast het ISO-bestand nog enkele extra bestanden toevoegen die refereren naar de creatie van het ISO-bestand.
 
 ![FTK Image export disk image destination](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-disk-image-destination.png)
