@@ -22,6 +22,8 @@ Na verloop van tijd zou het onderstaand scherm zichtbaar moeten zijn.
 
 ![FTK Image folded evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_evidence-tree-folded.png)
 
+We gaan nu eerst de inhoud van de schijf integraal als één enkel ISO-bestand capteren. Dit gebeurt via File > Export Disk Image.
 
+![FTK Image export disk image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-disk-image.png)
 
 
