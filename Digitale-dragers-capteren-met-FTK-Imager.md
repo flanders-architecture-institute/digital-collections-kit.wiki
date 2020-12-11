@@ -8,6 +8,8 @@ FTK Imager is gratis te downloaden via de downloadpagina van AccessData: https:/
 
 We gaan eerst de volledige schijf capteren naar een ISO-bestand. Eerst moet een 'Evidence Item' toegevoegd worden via File > Add Evidence Item.
 
+![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_add-evidence-item.png)
+
 
 
 
