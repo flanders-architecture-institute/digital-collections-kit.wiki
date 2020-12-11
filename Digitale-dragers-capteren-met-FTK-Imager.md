@@ -44,5 +44,10 @@ Alles staat nu klaar voor de creatie van het ISO-bestand. Klik op 'Start' om te 
 
 ![FTK Image create image window ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ready.png)
 
-Men kan de voortgang van de captatie volgen zoals hieronder afgebeeld. Bij een succesvolle afloop verschijnt een nieuw dialoogvenster. Die mag je sluiten samen met het 'Creating Image' dialoogvenster.
+Men kan de voortgang van de captatie volgen zoals hieronder afgebeeld.
 
+![FTK Image create image window ripping](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ripping.png)
+
+Bij een succesvolle afloop verschijnt een nieuw dialoogvenster. Die mag je sluiten. In het 'Creating Image' dialoogvenster kan je op 'Image Summary ...' klikken om het captatierapport te raadplegen. Daarna mag je dit dialoogvenster ook sluiten.
+
+![FTK_Imager_create image window ripping ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ripping-ready.png)
