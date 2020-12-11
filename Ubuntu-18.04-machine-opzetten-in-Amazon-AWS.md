@@ -6,3 +6,8 @@
 1. Je moet een SSH-client op je computer gebruiken. Degene die het meest wordt gebruikt is Putty. Putty moet het wachtwoord hebben zodat de Linux instantie Putty toelaat. Dit doe je op basis van het key-pair dat je hebt ingegeven tijdens het opzetten van de instantie. De manier waarop je het AWS key-pair omzet naar een Putty-key-pair en vervolgens via Putty kunt connecteren met de instantie staat beschreven op https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html
 
 Deze pagina geeft vervolgens aan hoe je een webserver kunt installeren op je EC2 Ubuntu: https://www.youtube.com/watch?v=JY9nyXWDZ8Q
+
+# Beheer
+Op 2020-12-11 werd gemerkt dat de server niet meer bereikbaar was. In dat geval volstond het om:
+* Een systeem upgrade uit te voeren via sudo apt-get upgrade
+* Het systeem te rebooten via de beheersconsole (Het is mogelijk om via de beheersconsole een automatisch reboot interval in te stellen. Niet gedaan).
