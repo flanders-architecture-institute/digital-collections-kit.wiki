@@ -2,7 +2,9 @@
 
 Om het publiek op duurzame wijze toegang te verlenen tot de inhoud van digitale gegevensdragers, dus zonder het nadeel van bijvoorbeeld mechanische slijtage, is het aangewezen de inhoud van deze gegevensdragers te kopiëren naar een publiek toegankelijke server. Het gaat hier concreet over gegevensdragers van het schrijfbare (CD-R/DVD+-R) en herschrijfbare soort (CD-RW/DVD+-RW). Er wordt zowel in een totaalkopie in de vorm van een enkelvoudig ISO-bestand als in een kopie van de afzonderlijke bestanden met behoud van de mappenstructuur voorzien. Indien de drager meerdere schrijfsessies bevat dan zijn in principe enkel de bestanden van de laatste schrijfsessie van belang. Men kan ook kiezen om alle sessies te kopiëren maar dan zit men waarschijnlijk met meerdere versies van bestanden onder dezelfde naam. Omdat de capaciteit van optische schijven hoog kunnen oplopen en het lezen via de optische stations relatief traag gebeurt wordt geopteerd eerst een ISO-bestand van de gehele schijfinhoud te maken. De volgende stappen zoals het hashen en exporteren van mappen en bestanden gebeurt dan vanuit dit ISO-bestand. Dit gaat dan aanzienlijk sneller. Het hashen van een bestand is hier het genereren van een unieke code met een vaste lengte bestaande uit een reeks letters en cijfers op basis van de inhoud van het bestand. Indien de inhoud van het bestand wijzigt dan wijzigt eveneens deze code. Het hashen van een bestand is dus een manier om de integriteit en geldigheid van een bestand te controleren. AccessData FTK Imager genereert wat men MD5 en SHA1 hash codes noemt en plaatst deze in een spreadsheetbestand samen met de geassocieerde bestandsnamen. Het exporteren van de bestanden zelf gebeurt samen met de onzichtbare en zichtbare mappenstructuur op de schijf. Via het toevoegen van een 'Evidence Item' in FTK Imager wordt de volledige structuur op de schijf of het ISO-bestand weergegeven als een zogenaamde 'Evidence Tree'. Men kan dan kiezen vanaf waar men bestanden wil hashen of exporteren. Niet overal binnen de 'Evidence Tree' is deze functie mogelijk. Via de 'Evidence Tree' kan men zien hoeveel en welke soort van bestandssystemen er voorzien zijn op de schijf zo ook of er eventueel meerdere schrijfsessies (Sessions) en sporen (Tracks) gemaakt werden. Enkel de laatste schrijfsessie is zichtbaar voor het besturingssysteem. FTK Imager maakt alles zichtbaar. Wij zijn enkel geïnteresseerd in de laatste schrijfsessie.
 
-FTK Imager is gratis te downloaden via de downloadpagina van AccessData: https://accessdata.com/product-download. De handleiding is gemaakt in de veronderstelling FTK Imager gebruikt wordt binnen het Microsoft Windows 10 besturingssysteem met toegang tot een optisch CD/DVD schijfstation. Eenmaal opgestart ziet de grafische gebruiksomgeving er uit als de afbeelding hieronder.
+FTK Imager is gratis te downloaden via de downloadpagina van AccessData: https://accessdata.com/product-download. De handleiding is gemaakt in de veronderstelling FTK Imager gebruikt wordt binnen het Microsoft Windows 10 besturingssysteem met toegang tot een optisch CD/DVD schijfstation. Vooraleer over te gaan tot het capteren moet een map aangemaakt worden met als benaming Captatie nnnn-LLL waarvan nnnn-LLL de identificatiecode die gebruikt wordt in het archief. Die is te vinden op de doos waarin de informatiedragers zich bevinden. Binnen deze map worden twee extra mappen aangemaakt met benaming 01_diskImages en 02_files. Het zijn de laatste twee folders die uiteindelijk overgebracht zullen worden naar de server.
+
+Eenmaal opgestart ziet de grafische gebruiksomgeving van FTK Imager er uit als de afbeelding hieronder.
 
 ![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_start.png)
 
@@ -22,8 +24,10 @@ Na verloop van tijd zou het onderstaand scherm zichtbaar moeten zijn.
 
 ![FTK Image folded evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_evidence-tree-folded.png)
 
-We gaan nu eerst de inhoud van de schijf integraal als één enkel ISO-bestand capteren. Dit gebeurt via File > Export Disk Image.
+Via File > Export Disk Image wordt het 'Create Image' dialoogvenster geopend.
 
 ![FTK Image export disk image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-disk-image.png)
+
+
 
 
