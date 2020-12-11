@@ -10,4 +10,4 @@ Deze pagina geeft vervolgens aan hoe je een webserver kunt installeren op je EC2
 # Beheer
 Op 2020-12-11 werd gemerkt dat de server niet meer bereikbaar was. In dat geval volstond het om:
 * Een systeem upgrade uit te voeren via `sudo apt-get upgrade`
-* Het systeem te rebooten via de beheersconsole (Het is mogelijk om via de beheersconsole een automatisch reboot interval in te stellen. Niet gedaan).
+* Het systeem te rebooten via de beheersconsole (Het is mogelijk om via de beheersconsole een automatisch reboot interval in te stellen. Niet gedaan. Het is goed om handmatig naar de server te gaan van tijd tot tijd om updates uit te voeren).
