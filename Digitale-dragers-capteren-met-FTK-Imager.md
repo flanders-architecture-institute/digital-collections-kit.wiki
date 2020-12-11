@@ -30,4 +30,4 @@ Via File > Export Disk Image wordt het 'Create Image' dialoogvenster geopend.
 
 ![FTK Image create image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window.png)
 
-
+In het 'Create Image' dialoogvenster klikken we op 'Add' en vervolgens op 'Browse' zoals hieronder afgebeeld. Kies '01_diskImages' als uiteindelijke bestemming van het ISO-bestand en klik dan op 'OK'. FTK Imager zal naast het ISO-bestand nog enkele extra bestanden toevoegen die refereren naar het ISO-bestand.
