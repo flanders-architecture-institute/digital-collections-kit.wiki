@@ -10,6 +10,14 @@ We gaan eerst de volledige schijf capteren naar een ISO-bestand. Eerst moet een 
 
 ![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_add-evidence-item.png)
 
+Kies 'Logical Drive' uit de aangeboden opties.
+
+![FTK Image kies Logical Drive](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_select-logical-drive.png)
+
+Kies uit de reeks aangeboden schijfstations de letter van het optisch schijfstation.
+
+![FTK Image choose drive letter](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_choose-drive-letter.png)
+
 
 
 
