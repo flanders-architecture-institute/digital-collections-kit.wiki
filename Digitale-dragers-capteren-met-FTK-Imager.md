@@ -8,7 +8,7 @@ Eenmaal opgestart ziet de grafische gebruiksomgeving van FTK Imager er uit als d
 
 ![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_start.png)
 
-We gaan eerst de volledige schijf capteren naar een ISO-bestand. Eerst moet een 'Evidence Item' toegevoegd worden via File > Add Evidence Item.
+We gaan eerst de volledige schijf capteren naar een ISO-bestand. Om daarmee te beginnen voegen we een 'Evidence Item' toe via File > Add Evidence Item.
 
 ![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_add-evidence-item.png)
 
