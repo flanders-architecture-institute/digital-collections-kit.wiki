@@ -52,6 +52,6 @@ Bij een succesvolle afloop verschijnt een nieuw dialoogvenster. Die mag je sluit
 
 ![FTK_Imager_create image window ripping ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ripping-ready.png)
 
-De volgende acties (hashen en exporteren van de individuele bestanden) worden niet meer vanuit de optische schijf maar rechtstreeks vanuit het zonet gecapteerd ISO-bestand uitgevoerd. Dit gaat aanzienlijk sneller. Eerst wordt de huidige 'Evidence Tree' opgekuist. Selecteer de letter die overeenkomt met het station waarin onze schijf zich bevindt en ga dan naar File > Remove Evidence Item.
+De volgende acties (hashen en exporteren van de individuele bestanden) worden niet meer vanuit de optische schijf maar rechtstreeks vanuit het zonet gecapteerd ISO-bestand uitgevoerd. Dit gaat aanzienlijk sneller. Eerst wordt de huidige 'Evidence Tree' opgekuist. Selecteer de letter die overeenkomt met het station waarin onze schijf zich bevindt en ga dan naar File > Remove Evidence Item. Je kan ook gewoon zonder meer Remove All Evidence Items kiezen. Dit gaat sneller om de 'Evidence Tree' volledig op te kuisen.
 
 ![FTK_Imager_remove evidence item](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_remove-evidence-item.png)
