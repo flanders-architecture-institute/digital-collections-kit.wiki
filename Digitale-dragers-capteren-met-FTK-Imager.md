@@ -18,7 +18,7 @@ Eenmaal opgestart ziet de grafische gebruiksomgeving van FTK Imager er uit als d
 
 ![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_start.png)
 
-We voegen we een 'Evidence Item' toe via het dropdown-menu **File -> Add Evidence Item**.
+We voegen we een `'Evidence Item'` toe via het dropdown-menu **File -> Add Evidence Item**.
 
 ![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_add-evidence-item.png)
 
