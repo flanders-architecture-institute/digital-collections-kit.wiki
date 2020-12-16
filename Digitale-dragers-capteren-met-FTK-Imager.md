@@ -18,7 +18,7 @@ Eenmaal opgestart ziet de grafische gebruiksomgeving van FTK Imager er uit als d
 
 ![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_start.png)
 
-We voegen we een 'Evidence Item' toe via File > Add Evidence Item.
+We voegen we een 'Evidence Item' toe via het dropdown-menu **File -> Add Evidence Item**.
 
 ![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_add-evidence-item.png)
 
@@ -34,7 +34,7 @@ Na verloop van tijd zou het onderstaand scherm zichtbaar moeten zijn.
 
 ![FTK Image folded evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_evidence-tree-folded.png)
 
-Via File > Export Disk Image wordt het 'Create Image' dialoogvenster geopend.
+Via het dropdown-menu **File -> Export Disk Image** wordt het 'Create Image' dialoogvenster geopend.
 
 ![FTK Image export disk image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-disk-image.png)
 
@@ -62,6 +62,6 @@ Bij een succesvolle afloop verschijnt een nieuw dialoogvenster. Die mag je sluit
 
 ![FTK_Imager_create image window ripping ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ripping-ready.png)
 
-De volgende acties (hashen en exporteren van de individuele bestanden) worden niet meer vanuit de optische schijf maar rechtstreeks vanuit het zonet gecapteerd ISO-bestand uitgevoerd. Dit gaat aanzienlijk sneller. Eerst wordt de huidige 'Evidence Tree' opgekuist. Selecteer de letter die overeenkomt met het station waarin onze schijf zich bevindt en ga dan naar File > Remove Evidence Item. Je kan ook gewoon zonder meer Remove All Evidence Items kiezen. Dit gaat sneller om de 'Evidence Tree' volledig op te kuisen.
+De volgende acties worden niet meer vanuit de optische schijf maar rechtstreeks vanuit het zonet gecapteerd ISO-bestand uitgevoerd. Eerst wordt de huidige 'Evidence Tree' opgekuist. Selecteer daarom de letter die overeenkomt met het station waarin onze schijf zich bevindt en ga dan naar **File -> Remove Evidence Item**. Je kan ook gewoon zonder meer **Remove All Evidence Items** kiezen. Dit gaat sneller om de 'Evidence Tree' volledig op te kuisen.
 
 ![FTK_Imager_remove evidence item](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_remove-evidence-item.png)
