@@ -12,13 +12,13 @@ Vooraleer over te gaan tot het capteren moet lokaal een map aangemaakt worden me
 
 
 ***
-
+## Aanmaken van een ISO-bestand met FTK Imager
 
 Eenmaal opgestart ziet de grafische gebruiksomgeving van FTK Imager er uit als de afbeelding hieronder.
 
 ![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_start.png)
 
-We gaan eerst de volledige schijf capteren naar een ISO-bestand. Om daarmee te beginnen voegen we een 'Evidence Item' toe via File > Add Evidence Item.
+We voegen we een 'Evidence Item' toe via File > Add Evidence Item.
 
 ![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_add-evidence-item.png)
 
