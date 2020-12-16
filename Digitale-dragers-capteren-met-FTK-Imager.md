@@ -18,15 +18,15 @@ Eenmaal opgestart ziet de grafische gebruiksomgeving van FTK Imager er uit als d
 
 ![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_start.png)
 
-We voegen we een `'Evidence Item'` toe via het dropdown-menu **File -> Add Evidence Item**.
+We voegen we een `Evidence Item` toe via het dropdown-menu **File -> Add Evidence Item**.
 
 ![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_add-evidence-item.png)
 
-Kies 'Logical Drive' uit de aangeboden opties en klik dan op 'Volgende'.
+Kies `Logical Drive` uit de aangeboden opties en klik dan op `Volgende`.
 
 ![FTK Image kies Logical Drive](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_select-logical-drive.png)
 
-Kies uit de reeks aangeboden schijfstations de letter van het optisch schijfstation en klik vervolgens op 'Finish'.
+Kies uit de reeks aangeboden schijfstations de letter van het optisch schijfstation en klik vervolgens op `Finish`.
 
 ![FTK Image choose drive letter](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_choose-drive-letter.png)
 
@@ -34,23 +34,23 @@ Na verloop van tijd zou het onderstaand scherm zichtbaar moeten zijn.
 
 ![FTK Image folded evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_evidence-tree-folded.png)
 
-Via het dropdown-menu **File -> Export Disk Image** wordt het 'Create Image' dialoogvenster geopend.
+Via het dropdown-menu **File -> Export Disk Image** wordt het `Create Image` dialoogvenster geopend.
 
 ![FTK Image export disk image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-disk-image.png)
 
-Hieronder het 'Create Image' dialoogvenster. Zorg dat alle drie opties aangevinkt staan: 'Verify images after they are created', 'Precalculate Progress Statistics' en 'Create directory listings of all files in the image after they are created'.
+Hieronder het `Create Image` dialoogvenster. Zorg dat alle drie opties aangevinkt staan: `Verify images after they are created`, `Precalculate Progress Statistics` en `Create directory listings of all files in the image after they are created`.
 
 ![FTK Image create image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window.png)
 
-In het 'Create Image' dialoogvenster klikken we op 'Add' en kennen we een Image Filename toe aan het te creëren ISO-bestand volgens het nnnn-LLL_0001 stramien. nnnn-LLL stelt de identificatiecode voor die gebruikt wordt in het archief. Dit wordt gevolgd met een '_'-teken en dan een volgnummer die steeds bestaat uit 4 cijfers met gebruik van voorloopnullen. Vervolgens klikken we op 'Browse' zoals hieronder afgebeeld. Kies de map '01_diskImages' als uiteindelijke bestemming van het ISO-bestand en klik dan op 'OK'. FTK Imager zal naast het ISO-bestand nog enkele extra bestanden toevoegen die refereren naar de creatie van het ISO-bestand.
+In het `Create Image` dialoogvenster klikken we op `Add `en kennen we een Image Filename toe aan het te creëren ISO-bestand volgens het nnnn-LLL_0001 stramien. nnnn-LLL stelt de identificatiecode voor die gebruikt wordt in het archief. Dit wordt gevolgd met een '_'-teken en dan een volgnummer die steeds bestaat uit 4 cijfers met gebruik van voorloopnullen. Vervolgens klikken we op `Browse `zoals hieronder afgebeeld. Kies de map `01_diskImages` als uiteindelijke bestemming van het ISO-bestand en klik dan op `OK`. FTK Imager zal naast het ISO-bestand nog enkele extra bestanden toevoegen die refereren naar de creatie van het ISO-bestand.
 
 ![FTK Image export disk image destination](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-disk-image-destination.png)
 
-Klik op 'voltooien' om terug te gaan naar het 'Create Image' dialoogvenster.
+Klik op `voltooien` om terug te gaan naar het `Create Image` dialoogvenster.
 
 ![FTK Image select image destination en voltooien](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_select-image-destination-en-voltooien.png)
 
-Alles staat nu klaar voor de creatie van het ISO-bestand. Klik op 'Start' om te captatie te laten beginnen. 
+Alles staat nu klaar voor de creatie van het ISO-bestand. Klik op `Start` om te captatie te laten beginnen. 
 
 ![FTK Image create image window ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ready.png)
 
@@ -58,10 +58,10 @@ Men kan de voortgang van de captatie volgen zoals hieronder afgebeeld.
 
 ![FTK Image create image window ripping](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ripping.png)
 
-Bij een succesvolle afloop verschijnt een nieuw dialoogvenster. Die mag je sluiten. In het 'Creating Image' dialoogvenster kan je op 'Image Summary ...' klikken om het captatierapport te raadplegen. Daarna mag je dit dialoogvenster ook sluiten.
+Bij een succesvolle afloop verschijnt een nieuw dialoogvenster. Die mag je sluiten. In het `Creating Image` dialoogvenster kan je op `Image Summary ...` klikken om het captatierapport te raadplegen. Daarna mag je dit dialoogvenster ook sluiten.
 
 ![FTK_Imager_create image window ripping ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ripping-ready.png)
 
-De volgende acties worden niet meer vanuit de optische schijf maar rechtstreeks vanuit het zonet gecapteerd ISO-bestand uitgevoerd. Eerst wordt de huidige 'Evidence Tree' opgekuist. Selecteer daarom de letter die overeenkomt met het station waarin onze schijf zich bevindt en ga dan naar **File -> Remove Evidence Item**. Je kan ook gewoon zonder meer **Remove All Evidence Items** kiezen. Dit gaat sneller om de 'Evidence Tree' volledig op te kuisen.
+De volgende acties worden niet meer vanuit de optische schijf maar rechtstreeks vanuit het zonet gecapteerd ISO-bestand uitgevoerd. Eerst wordt de huidige `Evidence Tree` opgekuist. Selecteer daarom de letter die overeenkomt met het station waarin onze schijf zich bevindt en ga dan naar **File -> Remove Evidence Item**. Je kan ook gewoon zonder meer **Remove All Evidence Items** kiezen. Dit gaat sneller om de `Evidence Tree` volledig op te kuisen.
 
 ![FTK_Imager_remove evidence item](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_remove-evidence-item.png)
