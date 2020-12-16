@@ -12,7 +12,7 @@ Vooraleer over te gaan tot het capteren moet lokaal een map aangemaakt worden me
 
 
 ***
-## Aanmaken van een ISO-bestand met FTK Imager
+## 1. Aanmaken van een ISO-bestand met FTK Imager
 
 Eenmaal opgestart ziet de grafische gebruiksomgeving van FTK Imager er uit als de afbeelding hieronder.
 
