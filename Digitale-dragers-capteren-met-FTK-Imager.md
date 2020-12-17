@@ -72,4 +72,4 @@ Inspectie van de bestanden in de folder '01_diskImages' geeft ons onderstaand re
 
 
 ***
-## 2. Exporteren van de File Hash List (vanuit het ISO-bestand)
+## 2. Exporteren van de File Hash List (vanuit een ISO-bestand)
