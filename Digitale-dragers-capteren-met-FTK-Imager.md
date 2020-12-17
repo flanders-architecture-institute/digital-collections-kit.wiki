@@ -12,7 +12,7 @@ Vooraleer over te gaan tot het capteren moet lokaal een map aangemaakt worden me
 
 
 ***
-## 1. Aanmaken van een ISO-bestand met FTK Imager
+## 1. Aanmaken van het ISO-bestand
 
 Eenmaal opgestart ziet de grafische gebruiksomgeving van FTK Imager er uit als de afbeelding hieronder.
 
@@ -72,4 +72,4 @@ Inspectie van de bestanden in de folder '01_diskImages' geeft ons onderstaand re
 
 
 ***
-## 2. Exporteren van de `File Hash List`
+## 2. Exporteren van de File Hash List (vanuit het ISO-bestand)
