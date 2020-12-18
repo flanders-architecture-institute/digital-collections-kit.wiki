@@ -74,3 +74,16 @@ Inspectie van de bestanden in de folder '01_diskImages' geeft ons onderstaand re
 ***
 ## 2. Exporteren van de File Hash List (vanuit een ISO-bestand)
 
+We voegen we een `Evidence Item` toe via het dropdown-menu **File -> Add Evidence Item**.
+
+![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_add-evidence-item.png)
+
+Kies `Image File` uit de aangeboden opties en klik dan op `Volgende`.
+
+![FTK Imager select image file](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_select-image-file.png)
+
+Klik op `Browse` en browse naar het ISO-bestand van dewelke je de bestanden wil hashen. Klik op `Finish` wanneer je daarmee klaar bent.
+
+![FTK Imager import disk image finish](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_import-disk-image-finish.png)
+
+
