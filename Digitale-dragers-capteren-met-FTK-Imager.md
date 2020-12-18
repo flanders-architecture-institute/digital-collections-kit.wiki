@@ -68,7 +68,7 @@ De volgende acties worden niet meer vanuit de optische schijf maar rechtstreeks 
 
 ![FTK_Imager_remove evidence item](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_remove-evidence-item.png)
 
-Inspectie van de bestanden in de folder '01_diskImages' geeft ons onderstaand resultaat. Zoals we kunnen zien heeft FTK Imager buiten het ISO-bestand nog 3 extra bestanden gegenereerd die informatie bevatten rond op de inhoud van het ISO-bestand.
+Inspectie van de bestanden in de folder '01_diskImages' geeft ons onderstaand resultaat. Zoals we kunnen zien heeft FTK Imager buiten het ISO-bestand nog 3 extra bestanden gegenereerd die informatie bevatten rond de inhoud van het ISO-bestand.
 
 ![FTK Image ISO file made](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_ISO-file-made.png)
 
@@ -84,7 +84,7 @@ Kies `Image File` uit de aangeboden opties en klik dan op `Volgende`.
 
 ![FTK Imager select image file](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_select-image-file.png)
 
-Klik op `Browse` en browse naar het ISO-bestand van dewelke je de bestanden wil hashen. Klik op `Finish` wanneer je daarmee klaar bent.
+Klik op `Browse` en navigeer naar het ISO-bestand van dewelke je de bestanden wil hashen. Klik op `Finish` wanneer je daarmee klaar bent.
 
 ![FTK Imager import disk image finish](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_import-disk-image-finish.png)
 
