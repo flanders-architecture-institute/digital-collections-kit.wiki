@@ -8,7 +8,9 @@ Via het toevoegen van een 'Evidence Item' in FTK Imager wordt de volledige struc
 
 FTK Imager is gratis te downloaden via de downloadpagina van AccessData: https://accessdata.com/product-download. Onderhevige handleiding is gemaakt in de veronderstelling FTK Imager gebruikt wordt binnen het Microsoft Windows 10 besturingssysteem met toegang tot een optisch CD/DVD schijfstation. 
 
-Vooraleer over te gaan tot het capteren moet lokaal een map aangemaakt worden met als benaming 'Captatie nnnn-LLL' waarvan nnnn-LLL de identificatiecode is die gebruikt wordt in het archief. Die staat normaal geschreven op de doos waarin de informatiedragers zich bevinden. Binnen deze map worden twee extra mappen aangemaakt met benaming respectievelijk '01_diskImages' en '02_files'. Het zijn deze twee mappen die later worden overgebracht naar de server via de dropbox; details hierover bespreekt men met de serververantwoordelijke. Ook wordt verondersteld dat de hoezen van de CD's en DVD's eerst voorzien werden met een ticket met daarop de 'nnnn-LLL' archiefcode gevolgd door het volgnummer met voorloopnullen. Een reeks van mogelijke problemen tijdens het capteren wordt besproken op het einde van deze handleiding.
+Vooraleer over te gaan tot het capteren moet lokaal een map aangemaakt worden met als benaming 'Captatie nnnn-LLL' waarvan nnnn-LLL de identificatiecode is die gebruikt wordt in het archief. Die staat normaal geschreven op de doos waarin de informatiedragers zich bevinden. Binnen deze map worden twee extra mappen aangemaakt met benaming respectievelijk '01_diskImages' en '02_files'. Het zijn deze twee mappen die later worden overgebracht naar de server via de dropbox; details hierover bespreekt men met de serververantwoordelijke. Ook wordt verondersteld dat de hoezen van de CD's en DVD's eerst voorzien werden met een ticket met daarop de 'nnnn-LLL' archiefcode gevolgd door het volgnummer met voorloopnullen en geregistreerd werden in de registratie-excel (momenteel https://docs.google.com/spreadsheets/d/1ngKfmYj84UYavOfgWPub6TZJnAMKmCkqv0d4xbwwch0/edit#gid=0).
+
+Een reeks van mogelijke problemen tijdens het capteren wordt besproken op het einde van deze handleiding.
 
 
 ***
@@ -90,6 +92,6 @@ Eenmaal het ISO-bestand geïmporteerd is kan je haar structuur zichtbaar maken d
 
 ![FTK_ Imager disk image unfolded](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_disk-image-unfolded.png)
 
-Geef een bestandsnaam voor de `Export File Hash List` volgens het nnnn-LLL_0001 stramien. Let er op dat het volgnummer, hier 0001, gevormd wordt met voorloopnullen. Klik op opslaan eenmaal je daarmee klaar bent.
+Navigeer naar de 01_diskImages folder en geef een bestandsnaam voor de `Export File Hash List` volgens het nnnn-LLL_0001 stramien gevolgd door '-hash'. Let er op dat het volgnummer, hier 0001, gevormd wordt met voorloopnullen. Klik op opslaan eenmaal je daarmee klaar bent.
 
 ![FTK Imager file hash list filename](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_file-hash-list-filename.png)
