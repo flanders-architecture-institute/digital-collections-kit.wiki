@@ -6,9 +6,11 @@ Het hashen van een bestand is het genereren van een unieke code met een vaste le
 
 Via het toevoegen van een 'Evidence Item' in FTK Imager wordt de volledige structuur op de schijf of in het ISO-bestand weergegeven als een zogenaamde 'Evidence Tree'. Men kan dan kiezen vanaf waar men een hash list van bestanden of de bestanden zelf wil exporteren. Niet overal binnen de 'Evidence Tree' zijn deze functies mogelijk. Via de 'Evidence Tree' kan men zien hoeveel en welke soort van bestandssystemen er voorzien zijn op de schijf zo ook hoeveel schrijfsessies (Sessions) en sporen (Tracks) gemaakt werden. Enkel de laatste schrijfsessie is zichtbaar voor het besturingssysteem. FTK Imager maakt alles zichtbaar. Wij zijn enkel geïnteresseerd in de laatste schrijfsessie. Niet alle bestandssystemen zijn leesbaar door het Windows besturingssysteem zoals bijvoorbeeld het HFS-bestandssysteem van Apple. Via FTK Imager zijn deze bestanden dan wel exporteerbaar.
 
+**FTK Image download:**
 FTK Imager is gratis te downloaden via de downloadpagina van AccessData: https://accessdata.com/product-download. Onderhevige handleiding is gemaakt in de veronderstelling FTK Imager gebruikt wordt binnen het Microsoft Windows 10 besturingssysteem met toegang tot een optisch CD/DVD schijfstation. 
 
-Vooraleer over te gaan tot het capteren moet lokaal een map aangemaakt worden met als benaming 'Captatie nnnn-LLL' waarvan nnnn-LLL de identificatiecode is die gebruikt wordt in het archief. Die staat normaal geschreven op de doos waarin de informatiedragers zich bevinden. Binnen deze map worden twee extra mappen aangemaakt met benaming respectievelijk '01_diskImages' en '02_files'. Het zijn deze twee mappen die later worden overgebracht naar de server via de dropbox; details hierover bespreekt men met de serververantwoordelijke. Ook wordt verondersteld dat de hoezen van de CD's en DVD's eerst voorzien werden met een ticket met daarop de 'nnnn-LLL' archiefcode gevolgd door het volgnummer met voorloopnullen en geregistreerd werden in de registratie-excel (momenteel https://docs.google.com/spreadsheets/d/1ngKfmYj84UYavOfgWPub6TZJnAMKmCkqv0d4xbwwch0/edit#gid=0).
+**VOORBEREIDING:**
+Vooraleer over te gaan tot het capteren moet lokaal een map aangemaakt worden met als benaming 'Captatie nnnn-LLL' waarvan nnnn-LLL de identificatiecode is die gebruikt wordt in het archief. Die staat normaal geschreven op de doos waarin de informatiedragers zich bevinden. Binnen deze map worden twee extra mappen aangemaakt met benaming respectievelijk '01_diskImages' en '02_files'. Het zijn deze twee mappen die later worden overgebracht naar de server via de dropbox; details hierover bespreekt men met de serververantwoordelijke. Ook wordt verondersteld dat de hoezen van de CD's en DVD's eerst voorzien werden met een ticket met daarop de 'nnnn-LLL' archiefcode gevolgd door het volgnummer met voorloopnullen en geregistreerd werden in de registratie-excel (momenteel https://docs.google.com/spreadsheets/d/1ngKfmYj84UYavOfgWPub6TZJnAMKmCkqv0d4xbwwch0/edit#gid=0). In de registratie-excel wordt dan tevens aangeduid of de FTK processen al dan niet met succes beëindigd werden. Daarvoor is een kolom voorzien. Daarin vult men 'OK, ' of 'FAIL, ' gevolgd met de datum volgens het JJJJ/MM/DD stramien. De kolom ernaast voorziet in plaats voor verder commentaar.
 
 Een reeks van mogelijke problemen tijdens het capteren wordt besproken op het einde van deze handleiding.
 
@@ -74,7 +76,7 @@ Inspectie van de bestanden in de folder '01_diskImages' geeft ons onderstaand re
 
 
 ***
-## 2. Exporteren van de File Hash List (vanuit een ISO-bestand)
+## 2. Exporteren via de Export File Hash List en Export Files (vanuit een ISO-bestand)
 
 We voegen we een `Evidence Item` toe via het dropdown-menu **File -> Add Evidence Item**.
 
