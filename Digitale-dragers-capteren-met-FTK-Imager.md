@@ -86,4 +86,4 @@ Klik op `Browse` en browse naar het ISO-bestand van dewelke je de bestanden wil 
 
 ![FTK Imager import disk image finish](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_import-disk-image-finish.png)
 
-
+Eenmaal het ISO-bestand geïmporteerd is kan je haar structuur zichtbaar maken door op het `+` tekentje te klikken links van de ISO-bestandsnaam binnen de `Evidence Tree`. Je kan telkens weer op `+` tekens klikken om verder in de vertakkingen van de structuur te gaan. Wat ons interesseert is de folder met daarin de bestanden volgens het Joliet bestandssysteem. Het is van deze versie dat we van de bestanden een File Hash List zullen exporteren.
