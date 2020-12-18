@@ -104,7 +104,7 @@ Om de bestanden zelf te exporteren kiezen we `Export Files` in plaats van `Expor
 
 Navigeer naar de '02_files' folder en maak daarin een nieuwe folder met als naam 'nnnn-LLL_' gevolgd door het volgnummer met voorloopnullen.
 
-https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_disk-image-unfolded-export-files-make-dir.png
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_disk-image-unfolded-export-files-make-dir.png)
 
 
 
