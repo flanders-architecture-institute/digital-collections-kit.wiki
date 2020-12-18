@@ -97,3 +97,14 @@ Eenmaal het ISO-bestand geïmporteerd is kan je haar structuur zichtbaar maken d
 Navigeer naar de 01_diskImages folder en geef een bestandsnaam voor de `Export File Hash List` volgens het nnnn-LLL_0001 stramien gevolgd door '-hash'. Let er op dat het volgnummer, hier 0001, gevormd wordt met voorloopnullen. Klik op opslaan eenmaal je daarmee klaar bent.
 
 ![FTK Imager file hash list filename](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_file-hash-list-filename.png)
+
+Om de bestanden zelf te exporteren kiezen we `Export Files` in plaats van `Export File Hash List`.
+
+![FTK Imager disk image unfolded export files](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_disk-image-unfolded-export-files.png)
+
+Navigeer naar de '02_files' folder en maak daarin een nieuwe folder met als naam 'nnnn-LLL_' gevolgd door het volgnummer met voorloopnullen.
+
+https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_disk-image-unfolded-export-files-make-dir.png
+
+
+
