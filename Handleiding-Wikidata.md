@@ -1,5 +1,6 @@
 # Wikidata
-* Algemene handleiding: https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial
+* Algemene handleiding voor queries: https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial
+* Handleiding om te query'en naar qualifiers, references en ranks: https://en.wikibooks.org/wiki/SPARQL/WIKIDATA_Qualifiers,_References_and_Ranks
 * Algemene handleiding Quick Statements: https://www.wikidata.org/wiki/Help:QuickStatements
 * Determinatiemethoden voor copyright status: https://www.wikidata.org/wiki/Help:Copyrights/Copyright_determination_method
 * Data cleanen: Zie [[Tips for Open Refine|Tips for Open Refine]]
