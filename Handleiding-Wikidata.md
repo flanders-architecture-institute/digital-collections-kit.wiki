@@ -155,4 +155,20 @@ Liever Italiaans?: `SERVICE wikibase:label { bd:serviceParam wikibase:language "
 
 Liever Arabisch?: `SERVICE wikibase:label { bd:serviceParam wikibase:language "ar". }`
 
+## Alternatieve toegangen op jouw collectiedatabank
+
+Dit kan door een veld te voorzien met de persistente URI naar alle info op onze website.
+Alle tekeningen van Engetrim
+
+```
+SELECT ?archive ?archiveLabel ?archiveDescription ?reference
+WHERE {
+  ?archive p:P361 ?statement.
+  ?statement ps:P361 wd:Q77201056 .
+  ?statement prov:wasDerivedFrom ?refnode.
+  ?refnode   pr:P854 ?reference.
+  MINUS {?archive wdt:P31 wd:Q56648173 .}
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+  }
+```
 
