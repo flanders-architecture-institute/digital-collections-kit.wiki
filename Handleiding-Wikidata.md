@@ -175,13 +175,13 @@ WHERE {
 Dit is op dit moment nodig voor de Gebouwendatabank records, tot we een eigen gebouwendatabankproperty krijgen.
 --> Dit is niet ideaal omdat het moet gebeuren via een filter. Dit leidt tot heel zware queries die regelmatig een time-out geven
 
-Onderstaand voorbeeld geeft niet alle record, enkel de records die een subclass zijn van 'gebouw'.
+Onderstaand voorbeeld geeft niet alle record, enkel de records die een subclass zijn van 'openbaar gebouw'.
 
 ```
 SELECT ?structure ?structureLabel ?refURL
 WHERE {
-  ?structure p:P31 ?statement.
-  ?statement ps:P31/ps:P279* wd:Q41176 .
+  ?structure p:P31/wdt:P279* ?statement .
+  ?statement ps:P31/wdt:P279* wd:Q294422 .
   ?statement prov:wasDerivedFrom ?ref.
   ?ref   pr:P854 ?refURL.
   FILTER (CONTAINS(str(?refURL),'permalink.flandersarchitecture.be')) .
