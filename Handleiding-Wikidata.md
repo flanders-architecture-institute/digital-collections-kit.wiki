@@ -171,4 +171,20 @@ WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
   }
 ```
+## Gegevens  uit Wikidata filteren op basis van reference URL's
+Dit is op dit moment nodig voor de Gebouwendatabank records, tot we een eigen gebouwendatabankproperty krijgen.
+--> Dit is niet ideaal omdat het moet gebeuren via een filter. Dit leidt tot heel zware queries die regelmatig een time-out geven
 
+Onderstaand voorbeeld geeft niet alle record, enkel de records die een subclass zijn van 'gebouw'.
+
+```
+SELECT ?structure ?structureLabel ?refURL
+WHERE {
+  ?structure p:P31 ?statement.
+  ?statement ps:P31/ps:P279* wd:Q41176 .
+  ?statement prov:wasDerivedFrom ?ref.
+  ?ref   pr:P854 ?refURL.
+  FILTER (CONTAINS(str(?refURL),'permalink.flandersarchitecture.be')) .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+  } 
+```
