@@ -12,6 +12,10 @@ _Voor afgeleiden:_
 
 `[Referentienummer]_[con-tag]_[img-tag]_[pagina-tag]_[crop-tag]_B.[extensie]`
 
+_Voor werkfoto's:_
+
+`[Referentienummer]_[con-tag]_[img-tag]_[pagina-tag]_W.[extensie]`
+
 ## VERPLICHT: Referentienummer
 Het referentienummer geeft aan welk item de reproductie voorstelt. Op deze manier kunnen wij snel een bestand linken aan een beschrijving in het ABS.
 
