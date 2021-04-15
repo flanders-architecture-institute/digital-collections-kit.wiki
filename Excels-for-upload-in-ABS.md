@@ -22,8 +22,8 @@ Momenteel ondersteunen we een Excel met deze gegevens, die moeten terugkomen in 
 * **archive_note**: - VERPLICHT - Dit is het niet publieke aantekeningenveld. De databankbeheerder vult bij upload steeds zijn/haar naam in, de datum waarop de upload begon en de bron van de data in de Excel.
 * **extent_medium**: Geef de omvang conform de handleiding
 * **project_info**: Is het een projectdossier met geografische info? Vul dan "1" in. Is dat niet het geval, laat dan open.
-* **country_id**: Vul het corresponderende databanknummer in van het land (Tool voorzien?). Is er geen land, vul dan "Null" in.
-* **thesaurus_place_id**: Vul het corresponderende databanknummer in van de gemeente (Tool voorzien?). Is er geen gemeente, vul dan "Null" in.
+* **country_id**: Vul het corresponderende databanknummer in van het land (Tool voorzien?). Is er geen land, laat dan open.
+* **thesaurus_place_id**: Vul het corresponderende databanknummer in van de gemeente (Tool voorzien?). Is er geen gemeente, laat dan open.
 * **project_address**: Vul het adres in conform de handleiding
 * **project_coordinates**: Vul de coördinaten in conform de handleiding
 * **project_client**: Vul de opdrachtgever in conform de handleiding
