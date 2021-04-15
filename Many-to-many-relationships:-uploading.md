@@ -4,7 +4,7 @@ Deze pagina bevat verschillende syntaxen voor verschillende use cases om info op
 Deze relatie linkt objecten met het archiefbestanddeel waartoe ze behoren.
 
 ## Identificatie relatie
-* id: `78` (Dit id vind je in de url van de relatie binnen de configuratietab)
+* id: `78` (Dit id vind je door te browsen in de 'types'-json van het ABS. Kijk per entiteit in de sectie 'types')
 * naam in archief- of objectrecord: `archive_object`
 
 ## Nieuwe relaties leggen
