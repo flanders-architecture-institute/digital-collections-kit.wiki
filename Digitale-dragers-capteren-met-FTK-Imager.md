@@ -129,6 +129,6 @@ Wanneer de informatiedrager meerdere sessies bevat kan het noodzakelijk zijn ima
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/30_FTK_Imager_export-logical-image-of-session.png)
 
-![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/30_FTK_Imager_export-logical-image-of-session-next-step.png)
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/31_FTK_Imager_export-logical-image-of-session-next-step.png)
 ***
 ***
