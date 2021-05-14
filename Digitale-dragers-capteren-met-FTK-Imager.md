@@ -88,11 +88,11 @@ Klik op `Browse` en navigeer naar het ISO-bestand van dewelke je de bestanden wi
 
 ![FTK Imager import disk image finish](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_import-disk-image-finish.png)
 
-Eenmaal het ISO-bestand geïmporteerd is kan je haar structuur zichtbaar maken door op het `+` tekentje te klikken links van de ISO-bestandsnaam binnen de `Evidence Tree`. Je kan telkens weer op `+` tekens klikken om verder binnen de vertakkingen van de structuur te gaan. Wat ons interesseert is de folder met daarin de bestanden volgens het Joliet bestandssysteem. Het is van deze versie dat we van de bestanden een File Hash List zullen exporteren. Klik op de rechtermuisknop op de Joliet folder binnen de `Evidence Tree` en kies `Export File Hash List`.
+Eenmaal het ISO-bestand geïmporteerd is kan je haar structuur zichtbaar maken door op het `+` tekentje te klikken links van de ISO-bestandsnaam binnen de `Evidence Tree`. Je kan telkens weer op `+` tekens klikken om verder binnen de vertakkingen van de structuur te gaan. Wat ons interesseert is de folder met daarin de bestanden volgens het Joliet bestandssysteem. Het is van deze versie dat we van de bestanden een File Hash List zullen exporteren. (Is het Joliet bestandssysteem niet aanwezig kies dan het UDF bestandsysteem. Is er geen UDF bestandssysteem kies dan het ISO9660 bestandssysteem). Klik op de rechtermuisknop op de Joliet folder binnen de `Evidence Tree` en kies `Export File Hash List`.
 
 ![FTK_ Imager disk image unfolded](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_disk-image-unfolded.png)
 
-Navigeer naar de 01_diskImages folder en geef een bestandsnaam voor de `Export File Hash List` volgens het nnnn-LLL_0001 stramien gevolgd door '-hash'. Let er op dat het volgnummer, hier 0001, gevormd wordt met voorloopnullen. Klik op opslaan eenmaal je daarmee klaar bent.
+Navigeer naar de 01_diskImages folder en geef een bestandsnaam voor de `Export File Hash List` volgens het nnnn-LLL_0001 stramien gevolgd door '-hash'.
 
 ![FTK Imager file hash list filename](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_file-hash-list-filename.png)
 
