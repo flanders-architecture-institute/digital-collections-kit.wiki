@@ -116,3 +116,10 @@ Kies als locatie dezelfde naar waar je de bestanden geëxporteerd hebt. Geef als
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-directory-listing-location.png)
 
 ***
+## 4. Overzicht van de door FTK Imager geproduceerde bestanden
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_inhoud-01_diskImages.png)
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_inhoud-02_files_nnn-LL_0001.png)
+
+***
