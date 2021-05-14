@@ -18,59 +18,59 @@ Vooraleer over te gaan tot het capteren moet lokaal een map aangemaakt worden me
 
 Eenmaal opgestart ziet de grafische gebruiksomgeving van FTK Imager er uit als de afbeelding hieronder.
 
-![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_start.png)
+![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/01_FTK_Imager_start.png)
 
 We voegen we een `Evidence Item` toe via het dropdown-menu **File -> Add Evidence Item**.
 
-![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_add-evidence-item.png)
+![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/02_FTK_Imager_add-evidence-item.png)
 
 Kies `Logical Drive` uit de aangeboden opties en klik dan op `Volgende`.
 
-![FTK Image kies Logical Drive](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_select-logical-drive.png)
+![FTK Image kies Logical Drive](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/03_FTK_Imager_select-logical-drive.png)
 
 Kies uit de reeks aangeboden schijfstations de letter van het optisch schijfstation en klik vervolgens op `Finish`.
 
-![FTK Image choose drive letter](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_choose-drive-letter.png)
+![FTK Image choose drive letter](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/04_FTK_Imager_choose-drive-letter.png)
 
 Na verloop van tijd zou het onderstaand scherm zichtbaar moeten zijn.
 
-![FTK Image folded evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_evidence-tree-folded.png)
+![FTK Image folded evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/05_FTK_Imager_evidence-tree-folded.png)
 
 Via het dropdown-menu **File -> Export Disk Image** wordt het `Create Image` dialoogvenster geopend.
 
-![FTK Image export disk image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-disk-image.png)
+![FTK Image export disk image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/06_FTK_Imager_export-disk-image.png)
 
 Hieronder het `Create Image` dialoogvenster. Zorg dat alle drie opties aangevinkt staan: `Verify images after they are created`, `Precalculate Progress Statistics` en `Create directory listings of all files in the image after they are created`.
 
-![FTK Image create image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window.png)
+![FTK Image create image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/07_FTK_Imager_create-image-window.png)
 
 In het `Create Image` dialoogvenster klikken we op `Add` en kennen we een Image Filename toe aan het te creëren ISO-bestand volgens het nnnn-LLL_xxxx stramien en zonder extensie zoals staat op de hoes of jewel-case van de informatiedrager. Vervolgens klikken we op `Browse` zoals hieronder afgebeeld. Kies de map `01_diskImages` als uiteindelijke bestemming van het ISO-bestand en klik dan op `OK`. FTK Imager zal naast het ISO-bestand nog andere bestanden toevoegen die refereren naar de inhoud van het ISO-bestand.
 
-![FTK Image export disk image destination](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-disk-image-destination.png)
+![FTK Image export disk image destination](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/08_FTK_Imager_export-disk-image-destination.png)
 
 Klik op `voltooien` om terug te gaan naar het `Create Image` dialoogvenster.
 
-![FTK Image select image destination en voltooien](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_select-image-destination-en-voltooien.png)
+![FTK Image select image destination en voltooien](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/09_FTK_Imager_select-image-destination-en-voltooien.png)
 
 Alles staat nu klaar voor de creatie van het ISO-bestand. Klik op `Start` om te captatie te laten beginnen. 
 
-![FTK Image create image window ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ready.png)
+![FTK Image create image window ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/10_FTK_Imager_create-image-window-ready.png)
 
 Men kan de voortgang van de captatie volgen zoals hieronder afgebeeld.
 
-![FTK Image create image window ripping](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ripping.png)
+![FTK Image create image window ripping](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/11_FTK_Imager_create-image-window-ripping.png)
 
 Bij een succesvolle afloop verschijnt een nieuw dialoogvenster. Die mag je sluiten. In het `Creating Image` dialoogvenster kan je op `Image Summary ...` klikken om het captatierapport te raadplegen. Daarna mag je dit dialoogvenster ook sluiten.
 
-![FTK_Imager_create image window ripping ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window-ripping-ready.png)
+![FTK_Imager_create image window ripping ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/12_FTK_Imager_create-image-window-ripping-ready.png)
 
 De volgende acties worden niet meer vanuit de optische schijf maar rechtstreeks vanuit het zonet gecapteerd ISO-bestand uitgevoerd. Eerst wordt de huidige `Evidence Tree` opgekuist. Selecteer daarom de letter die overeenkomt met het station waarin onze schijf zich bevindt en ga dan naar **File -> Remove Evidence Item**. Je kan ook gewoon zonder meer **Remove All Evidence Items** kiezen. Dit gaat sneller om de `Evidence Tree` volledig op te kuisen.
 
-![FTK_Imager_remove evidence item](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_remove-evidence-item.png)
+![FTK_Imager_remove evidence item](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/13_FTK_Imager_remove-evidence-item.png)
 
 Inspectie van de bestanden in de folder '01_diskImages' geeft ons onderstaand resultaat. Zoals we kunnen zien heeft FTK Imager buiten het ISO-bestand nog 3 extra bestanden gegenereerd die informatie bevatten rond de inhoud van het ISO-bestand.
 
-![FTK Image ISO file made](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_ISO-file-made.png)
+![FTK Image ISO file made](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/14_FTK_Imager_ISO-file-made.png)
 
 
 ***
@@ -78,48 +78,48 @@ Inspectie van de bestanden in de folder '01_diskImages' geeft ons onderstaand re
 
 We voegen we een `Evidence Item` toe via het dropdown-menu **File -> Add Evidence Item**.
 
-![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_add-evidence-item.png)
+![FTK Image add evidence tree](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/02_FTK_Imager_add-evidence-item.png)
 
 Kies `Image File` uit de aangeboden opties en klik dan op `Volgende`.
 
-![FTK Imager select image file](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_select-image-file.png)
+![FTK Imager select image file](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/15_FTK_Imager_select-image-file.png)
 
 Klik op `Browse` en navigeer naar het ISO-bestand van dewelke je de bestanden wil hashen. Deze staat in de folder genaamd 01_diskImages. Klik op `Finish` wanneer je daarmee klaar bent.
 
-![FTK Imager import disk image finish](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_import-disk-image-finish.png)
+![FTK Imager import disk image finish](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/17_FTK_Imager_import-disk-image-finish.png)
 
 Eenmaal het ISO-bestand geïmporteerd is kan je haar structuur zichtbaar maken door op het `+` tekentje te klikken links van de ISO-bestandsnaam binnen de `Evidence Tree`. Je kan telkens weer op `+` tekens klikken om verder binnen de vertakkingen van de structuur te gaan. Wat ons interesseert is de folder met daarin de bestanden volgens het Joliet bestandssysteem. Het is van deze versie dat we van de bestanden een File Hash List zullen exporteren. (Is het Joliet bestandssysteem niet aanwezig kies dan het UDF bestandsysteem. Is er geen UDF bestandssysteem kies dan het ISO9660 bestandssysteem). Klik op de rechtermuisknop op de Joliet folder binnen de `Evidence Tree` en kies `Export File Hash List`.
 
-![FTK_ Imager disk image unfolded](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_disk-image-unfolded.png)
+![FTK_ Imager disk image unfolded](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/18_FTK_Imager_disk-image-unfolded.png)
 
 Navigeer naar de 01_diskImages folder en geef een bestandsnaam voor de `Export File Hash List` volgens het nnnn-LLL_0001 stramien gevolgd door '-hash'.
 
-![FTK Imager file hash list filename](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_file-hash-list-filename.png)
+![FTK Imager file hash list filename](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/19_FTK_Imager_file-hash-list-filename.png)
 
 Om de bestanden zelf te exporteren kiezen we `Export Files` in plaats van `Export File Hash List`.
 
-![FTK Imager disk image unfolded export files](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_disk-image-unfolded-export-files.png)
+![FTK Imager disk image unfolded export files](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/20_FTK_Imager_disk-image-unfolded-export-files.png)
 
 Navigeer naar de '02_files' folder en maak daarin een nieuwe folder met als naam 'nnnn-LLL_' gevolgd door het volgnummer met voorloopnullen.
 
-![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_disk-image-unfolded-export-files-make-dir.png)
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/21_FTK_Imager_disk-image-unfolded-export-files-make-dir.png)
 
 ***
 ## 3. Exporteren van de directory tree uit het door FTK gecreëerde ISO-bestand
 
 Selecteer het ISO bestand in de `Evidence tree`. Klik boven op het ISO bestand met de rechter muisknop en kies `Export directory listing`.
 
-![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-directory-listing.png)
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/22_FTK_Imager_export-directory-listing.png)
 
 Kies als locatie dezelfde naar waar je de bestanden geëxporteerd hebt. Geef als naam 'nnnn-LLL_' gevolgd door het volgnummer met voorloopnullen gevolgd door '-DirTree'.
 
-![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-directory-listing-location.png)
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/23_FTK_Imager_export-directory-listing-location.png)
 
 ***
 ## 4. Overzicht van de door FTK Imager geproduceerde bestanden
 
-![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_inhoud-01_diskImages.png)
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/24_FTK_Imager_inhoud-01_diskImages.png)
 
-![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_inhoud-02_files_nnn-LL_0001.png)
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/25_FTK_Imager_inhoud-02_files_nnn-LL_0001.png)
 
 ***
