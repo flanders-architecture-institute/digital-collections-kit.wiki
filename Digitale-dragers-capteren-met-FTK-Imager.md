@@ -127,8 +127,8 @@ Kies als locatie dezelfde naar waar je de bestanden geëxporteerd hebt. Geef als
 
 Wanneer de informatiedrager meerdere sessies bevat kan het noodzakelijk zijn image bestanden te maken vanuit deze sessies ipv de root van de `Evidence tree`. Dit is omdat blijkt dat FTK Imager niet alle sessies integreert bij een normale creatie van een ISO bestand. Selecteer de sessie van dewelke je een image bestand wil maken. Klik met de rechter muisknop en kies `Export Logical Image (AD1)...`. Klik op `Add` en dan `volgende` om het Evidence Item Information dialoogvenster over te slaan. Wat volgt is hetzelfde zoals bij het maken van een ISO bestand vanuit de root van de `Evidence tree`. Let er dan wel op dat de gemaakte bestanden er als volgt uitzien: nnnn-LLL_0001_session-x.
 
-![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/30_FTK_Imager_export-logical-image-of-session)
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/30_FTK_Imager_export-logical-image-of-session.png)
 
-![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/30_FTK_Imager_export-logical-image-of-session-next-step)
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/30_FTK_Imager_export-logical-image-of-session-next-step.png)
 ***
 ***
