@@ -111,6 +111,8 @@ Selecteer het ISO bestand in de `Evidence tree`. Klik boven op het ISO bestand m
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-directory-listing.png)
 
-Kies als locatie dezelfde naar waar je de bestanden geëxporteerd hebt.
+Kies als locatie dezelfde naar waar je de bestanden geëxporteerd hebt. Geef als naam 'nnnn-LLL_' gevolgd door het volgnummer met voorloopnullen gevolgd door '-DirTree'.
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-directory-listing-location.png)
+
+***
