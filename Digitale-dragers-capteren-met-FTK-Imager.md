@@ -44,7 +44,7 @@ Hieronder het `Create Image` dialoogvenster. Zorg dat alle drie opties aangevink
 
 ![FTK Image create image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_create-image-window.png)
 
-In het `Create Image` dialoogvenster klikken we op `Add` en kennen we een Image Filename toe aan het te creëren ISO-bestand volgens het nnnn-LLL_0001 stramien en zonder extensie. nnnn-LLL stelt de identificatiecode voor die gebruikt wordt in het archief. Dit wordt gevolgd met een '_'-teken en dan een volgnummer die steeds bestaat uit 4 cijfers met gebruik van voorloopnullen. De archiefcodevolgnummercombinatie staat geëtiketteerd op de hoes of jewel-case van de CD of DVD. Vervolgens klikken we op `Browse` zoals hieronder afgebeeld. Kies de map `01_diskImages` als uiteindelijke bestemming van het ISO-bestand en klik dan op `OK`. FTK Imager zal naast het ISO-bestand nog andere bestanden toevoegen die refereren naar de inhoud van het ISO-bestand.
+In het `Create Image` dialoogvenster klikken we op `Add` en kennen we een Image Filename toe aan het te creëren ISO-bestand volgens het nnnn-LLL_xxxx stramien en zonder extensie zoals staat op de hoes of jewel-case van de informatiedrager. Vervolgens klikken we op `Browse` zoals hieronder afgebeeld. Kies de map `01_diskImages` als uiteindelijke bestemming van het ISO-bestand en klik dan op `OK`. FTK Imager zal naast het ISO-bestand nog andere bestanden toevoegen die refereren naar de inhoud van het ISO-bestand.
 
 ![FTK Image export disk image destination](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_export-disk-image-destination.png)
 
@@ -74,7 +74,7 @@ Inspectie van de bestanden in de folder '01_diskImages' geeft ons onderstaand re
 
 
 ***
-## 2. Exporteren via de Export File Hash List en Export Files (vanuit een ISO-bestand)
+## 2. Maken van hash lijsten en exporteren van bestanden uit het door FTK gecreëerde ISO-bestand
 
 We voegen we een `Evidence Item` toe via het dropdown-menu **File -> Add Evidence Item**.
 
@@ -84,7 +84,7 @@ Kies `Image File` uit de aangeboden opties en klik dan op `Volgende`.
 
 ![FTK Imager select image file](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_select-image-file.png)
 
-Klik op `Browse` en navigeer naar het ISO-bestand van dewelke je de bestanden wil hashen. Klik op `Finish` wanneer je daarmee klaar bent.
+Klik op `Browse` en navigeer naar het ISO-bestand van dewelke je de bestanden wil hashen. Deze staat in de folder genaamd 01_diskImages. Klik op `Finish` wanneer je daarmee klaar bent.
 
 ![FTK Imager import disk image finish](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_import-disk-image-finish.png)
 
