@@ -104,5 +104,9 @@ Navigeer naar de '02_files' folder en maak daarin een nieuwe folder met als naam
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_disk-image-unfolded-export-files-make-dir.png)
 
+***
+## 3. Exporteren van de directory tree uit het door FTK gecreëerde ISO-bestand
 
+Selecteer het ISO bestand in de `Evidence tree`. Klik boven op het ISO bestand met de rechter muisknop en kies `Export directory listing`.
 
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/FTK_Imager_disk-image-unfolded-export-files-make-dir.png)
