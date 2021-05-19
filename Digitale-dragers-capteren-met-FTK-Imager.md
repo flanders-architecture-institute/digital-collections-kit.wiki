@@ -123,7 +123,7 @@ Kies als locatie dezelfde naar waar je de bestanden geëxporteerd hebt. Geef als
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/25_FTK_Imager_inhoud-02_files_nnn-LL_0001.png)
 
 ***
-## 5. Exporteren van Sessions
+## 5. Exporteren van Sessions image
 
 Wanneer de informatiedrager meerdere sessies bevat kan het noodzakelijk zijn image bestanden te maken vanuit deze sessies ipv de root van de `Evidence tree`. Dit is omdat blijkt dat FTK Imager niet alle sessies integreert bij een normale creatie van een ISO bestand. Selecteer de sessie van dewelke je een image bestand wil maken. Klik met de rechter muisknop en kies `Export Logical Image (AD1)...`. Klik op `Add` en dan `volgende` om het Evidence Item Information dialoogvenster over te slaan. Wat volgt is hetzelfde zoals bij het maken van een ISO bestand vanuit de root van de `Evidence tree`. Let er dan wel op dat bij de benaming van bestanden en folders 'nnnn-LLL_0001' vervangen wordt door 'nnnn-LLL_0001_session-x'.
 
@@ -132,7 +132,7 @@ Wanneer de informatiedrager meerdere sessies bevat kan het noodzakelijk zijn ima
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/31_FTK_Imager_export-logical-image-of-session-next-step.png)
 ***
 
-## 6. Exporteren van Joliet (of HFS, UDF, ISO9660)
+## 6. Exporteren van Joliet (of HFS, UDF, ISO9660) image
 
 Wanneer de informatiedrager meerdere sessies bevat kan het noodzakelijk zijn image bestanden te maken vanuit bestandssystemen binnen deze sessies ipv de root van de `Evidence tree`. Dit is omdat blijkt dat FTK Imager niet alle sessies integreert bij een normale creatie van een ISO bestand. Selecteer het bestandssysteem van dewelke je een image bestand wil maken. Klik met de rechter muisknop en kies `Export Logical Image (AD1)...`. Klik op `Add` en dan `volgende` om het Evidence Item Information dialoogvenster over te slaan. Wat volgt is hetzelfde zoals bij het maken van een ISO bestand vanuit de root van de `Evidence tree`. Let er dan wel op dat bij de benaming van bestanden en folders 'nnnn-LLL_0001' vervangen wordt door 'nnnn-LLL_0001_session-x-Joliet'.
 
