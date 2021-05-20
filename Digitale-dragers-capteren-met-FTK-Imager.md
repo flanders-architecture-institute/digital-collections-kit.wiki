@@ -12,9 +12,11 @@ FTK Imager is gratis te downloaden via de downloadpagina van AccessData: https:/
 **VOORBEREIDING:**
 De hoezen van de CD's en DVD's moeten eerst worden voorzien van een etiket met daarop het referentienummer (nnnn-LLL) met daaronder een volgnummer bestaande uit 4 cijfers met voorloopnullen. Dan worden de informatiedragers geregistreerd in een excel bestand (https://docs.google.com/spreadsheets/d/1ngKfmYj84UYavOfgWPub6TZJnAMKmCkqv0d4xbwwch0/edit#gid=0) samen met de beschrijving door de originele archiefvormer. De beschrijvingen op de hoes, een label en eventueel op de CD zelf worden gegroepeerd en gescheiden door een puntkomma. In dezelfde registratie-excel wordt tijdens het capteren aangeduid of de captatie al dan niet mogelijk was. Daarvoor is een kolom voorzien. Daarin vult men 'OK, ' of 'FAIL, ' gevolgd met de datum volgens het JJJJ/MM/DD stramien. De kolom rechts ernaast voorziet in plaats voor verder commentaar over wat er mis ging. Eenmaal de captatie van een batch voltooid is verifieert men of de ISO bestanden gemaakt door het FTK programma al dan niet met succes konden gelezen worden door het gratis te downloaden DEAMON Tools Lite programma (https://www.daemon-tools.cc/eng/products/dtLite). Lokaal moet een map aangemaakt worden met als benaming 'Captatie nnnn-LLL' waarvan nnnn-LLL het referentienummer is die gebruikt wordt in het archief. Die staat normaal geschreven op de doos waarin de informatiedragers zich bevinden samen met de container ID. Binnen deze map worden twee extra mappen aangemaakt met benaming respectievelijk '01_diskImages' en '02_files'.
 
+Methodiek voor het capteren van floppies is bijna hetzelfde en wordt helemaal onderaan uitgelegd.
+
 
 ***
-## 1. Aanmaken van het ISO-bestand
+## 1. Aanmaken van het image bestand
 
 Eenmaal opgestart ziet de grafische gebruiksomgeving van FTK Imager er uit als de afbeelding hieronder.
 
@@ -44,7 +46,7 @@ Hieronder het `Create Image` dialoogvenster. Zorg dat alle drie opties aangevink
 
 ![FTK Image create image](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/07_FTK_Imager_create-image-window.png)
 
-In het `Create Image` dialoogvenster klikken we op `Add` en kennen we een Image Filename toe aan het te creëren ISO-bestand volgens het nnnn-LLL_xxxx stramien en zonder extensie zoals staat op de hoes of jewel-case van de informatiedrager. Vervolgens klikken we op `Browse` zoals hieronder afgebeeld. Kies de map `01_diskImages` als uiteindelijke bestemming van het ISO-bestand en klik dan op `OK`. FTK Imager zal naast het ISO-bestand nog andere bestanden toevoegen die refereren naar de inhoud van het ISO-bestand.
+In het `Create Image` dialoogvenster klikken we op `Add` en kennen we een Image Filename toe aan het te creëren image bestand volgens het nnnn-LLL_xxxx stramien en zonder extensie zoals staat op de hoes of jewel-case van de informatiedrager. Vervolgens klikken we op `Browse` zoals hieronder afgebeeld. Kies de map `01_diskImages` als uiteindelijke bestemming van het image bestand en klik dan op `OK`. FTK Imager zal naast het image bestand nog andere bestanden toevoegen die refereren naar de inhoud van het image bestand.
 
 ![FTK Image export disk image destination](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/08_FTK_Imager_export-disk-image-destination.png)
 
@@ -52,7 +54,7 @@ Klik op `voltooien` om terug te gaan naar het `Create Image` dialoogvenster.
 
 ![FTK Image select image destination en voltooien](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/09_FTK_Imager_select-image-destination-en-voltooien.png)
 
-Alles staat nu klaar voor de creatie van het ISO-bestand. Klik op `Start` om te captatie te laten beginnen. 
+Alles staat nu klaar voor de creatie van het image bestand. Klik op `Start` om te captatie te laten beginnen. 
 
 ![FTK Image create image window ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/10_FTK_Imager_create-image-window-ready.png)
 
@@ -64,17 +66,17 @@ Bij een succesvolle afloop verschijnt een nieuw dialoogvenster. Die mag je sluit
 
 ![FTK_Imager_create image window ripping ready](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/12_FTK_Imager_create-image-window-ripping-ready.png)
 
-De volgende acties worden niet meer vanuit de optische schijf maar rechtstreeks vanuit het zonet gecapteerd ISO-bestand uitgevoerd. Eerst wordt de huidige `Evidence Tree` opgekuist. Selecteer daarom de letter die overeenkomt met het station waarin onze schijf zich bevindt en ga dan naar **File -> Remove Evidence Item**. Je kan ook gewoon zonder meer **Remove All Evidence Items** kiezen. Dit gaat sneller om de `Evidence Tree` volledig op te kuisen.
+De volgende acties worden niet meer vanuit de optische schijf maar rechtstreeks vanuit het zonet gecapteerd image bestand uitgevoerd. Eerst wordt de huidige `Evidence Tree` opgekuist. Selecteer daarom de letter die overeenkomt met het station waarin onze schijf zich bevindt en ga dan naar **File -> Remove Evidence Item**. Je kan ook gewoon zonder meer **Remove All Evidence Items** kiezen. Dit gaat sneller om de `Evidence Tree` volledig op te kuisen.
 
 ![FTK_Imager_remove evidence item](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/13_FTK_Imager_remove-evidence-item.png)
 
-Inspectie van de bestanden in de folder '01_diskImages' geeft ons onderstaand resultaat. Zoals we kunnen zien heeft FTK Imager buiten het ISO-bestand nog 3 extra bestanden gegenereerd die informatie bevatten rond de inhoud van het ISO-bestand.
+Inspectie van de bestanden in de folder '01_diskImages' geeft ons onderstaand resultaat. Zoals we kunnen zien heeft FTK Imager buiten het image bestand nog 3 extra bestanden gegenereerd die informatie bevatten rond de inhoud van het image bestand.
 
 ![FTK Image ISO file made](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/14_FTK_Imager_ISO-file-made.png)
 
 
 ***
-## 2. Maken van hash lijsten en exporteren van bestanden uit het door FTK gecreëerde ISO-bestand
+## 2. Maken van hash lijsten en exporteren van bestanden uit het door FTK gecreëerde image bestand
 
 We voegen we een `Evidence Item` toe via het dropdown-menu **File -> Add Evidence Item**.
 
@@ -84,11 +86,11 @@ Kies `Image File` uit de aangeboden opties en klik dan op `Volgende`.
 
 ![FTK Imager select image file](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/15_FTK_Imager_select-image-file.png)
 
-Klik op `Browse` en navigeer naar het ISO-bestand van dewelke je de bestanden wil hashen. Deze staat in de folder genaamd 01_diskImages. Klik op `Finish` wanneer je daarmee klaar bent.
+Klik op `Browse` en navigeer naar het image bestand van dewelke je de bestanden wil hashen. Deze staat in de folder genaamd 01_diskImages. Klik op `Finish` wanneer je daarmee klaar bent.
 
 ![FTK Imager import disk image finish](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/17_FTK_Imager_import-disk-image-finish.png)
 
-Eenmaal het ISO-bestand geïmporteerd is kan je haar structuur zichtbaar maken door op het `+` tekentje te klikken links van de ISO-bestandsnaam binnen de `Evidence Tree`. Je kan telkens weer op `+` tekens klikken om verder binnen de vertakkingen van de structuur te gaan. Wat ons interesseert is de folder met daarin de bestanden volgens het Joliet bestandssysteem. Het is van deze versie dat we van de bestanden een File Hash List zullen exporteren. (Is het Joliet bestandssysteem niet aanwezig kies dan het UDF bestandsysteem. Is er geen UDF bestandssysteem kies dan het ISO9660 bestandssysteem). Klik op de rechtermuisknop op de Joliet folder binnen de `Evidence Tree` en kies `Export File Hash List`.
+Eenmaal het image bestand geïmporteerd is kan je haar structuur zichtbaar maken door op het `+` tekentje te klikken links van de image bestandsnaam binnen de `Evidence Tree`. Je kan telkens weer op `+` tekens klikken om verder binnen de vertakkingen van de structuur te gaan. Wat ons interesseert is de folder met daarin de bestanden volgens het Joliet bestandssysteem. Het is van deze versie dat we van de bestanden een File Hash List zullen exporteren. (Is het Joliet bestandssysteem niet aanwezig kies dan het UDF bestandsysteem. Is er geen UDF bestandssysteem kies dan het ISO9660 bestandssysteem). Klik op de rechtermuisknop op de Joliet folder binnen de `Evidence Tree` en kies `Export File Hash List`.
 
 ![FTK_ Imager disk image unfolded](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/18_FTK_Imager_disk-image-unfolded.png)
 
@@ -105,7 +107,7 @@ Navigeer naar de '02_files' folder en maak daarin een nieuwe folder met als naam
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/21_FTK_Imager_disk-image-unfolded-export-files-make-dir.png)
 
 ***
-## 3. Exporteren van de directory tree uit het door FTK gecreëerde ISO-bestand
+## 3. Exporteren van de directory tree uit het door FTK gecreëerde image bestand
 
 Selecteer het ISO bestand in de `Evidence tree`. Klik boven op het ISO bestand met de rechter muisknop en kies `Export directory listing`.
 
@@ -123,21 +125,29 @@ Kies als locatie dezelfde naar waar je de bestanden geëxporteerd hebt. Geef als
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/25_FTK_Imager_inhoud-02_files_nnn-LL_0001.png)
 
 ***
-## 5. Exporteren van Sessions image
+## 5. Exporteren van Sessions image bestand
 
-Wanneer de informatiedrager meerdere sessies bevat kan het noodzakelijk zijn image bestanden te maken vanuit deze sessies ipv de root van de `Evidence tree`. Dit is omdat blijkt dat FTK Imager niet alle sessies integreert bij een normale creatie van een ISO bestand. Selecteer de sessie van dewelke je een image bestand wil maken. Klik met de rechter muisknop en kies `Export Logical Image (AD1)...`. Klik op `Add` en dan `volgende` om het Evidence Item Information dialoogvenster over te slaan. Wat volgt is hetzelfde zoals bij het maken van een ISO bestand vanuit de root van de `Evidence tree`. Let er dan wel op dat bij de benaming van bestanden en folders 'nnnn-LLL_0001' vervangen wordt door 'nnnn-LLL_0001_session-x'.
+Wanneer de informatiedrager meerdere sessies bevat kan het noodzakelijk zijn image bestanden te maken vanuit deze sessies ipv de root van de `Evidence tree`. Dit is omdat blijkt dat FTK Imager niet alle sessies integreert bij een normale creatie van een image bestand. Selecteer de sessie van dewelke je een image bestand wil maken. Klik met de rechter muisknop en kies `Export Logical Image (AD1)...`. Klik op `Add` en dan `volgende` om het Evidence Item Information dialoogvenster over te slaan. Wat volgt is hetzelfde zoals bij het maken van een image bestand vanuit de root van de `Evidence tree`. Let er dan wel op dat bij de benaming van bestanden en folders 'nnnn-LLL_0001' vervangen wordt door 'nnnn-LLL_0001_session-x'.
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/30_FTK_Imager_export-logical-image-of-session.png)
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/31_FTK_Imager_export-logical-image-of-session-next-step.png)
 ***
 
-## 6. Exporteren van Joliet (of HFS, UDF, ISO9660) image
+## 6. Exporteren van Joliet (of HFS, UDF, ISO9660) image bestand
 
 Wanneer de informatiedrager meerdere sessies bevat kan het noodzakelijk zijn image bestanden te maken vanuit bestandssystemen binnen deze sessies ipv de root van de `Evidence tree`. Dit is omdat blijkt dat FTK Imager niet alle sessies integreert bij een normale creatie van een ISO bestand. Selecteer het bestandssysteem van dewelke je een image bestand wil maken. Klik met de rechter muisknop en kies `Export Logical Image (AD1)...`. Klik op `Add` en dan `volgende` om het Evidence Item Information dialoogvenster over te slaan. Wat volgt is hetzelfde zoals bij het maken van een ISO bestand vanuit de root van de `Evidence tree`. Let er dan wel op dat bij de benaming van bestanden en folders 'nnnn-LLL_0001' vervangen wordt door 'nnnn-LLL_0001_session-x-Joliet'.
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/32_FTK_Imager_export-logical-image-of-Joliet.png)
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/33_FTK_Imager_export-logical-image-of-Joliet-next-step.png)
+***
+
+# Handleiding FTK Imager voor gebruik met floppy's
+
+## 1. Aanmaken van het image bestand
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/34_FTK_Imager_add-evidence-item-floppy)
+
 ***
 ***
