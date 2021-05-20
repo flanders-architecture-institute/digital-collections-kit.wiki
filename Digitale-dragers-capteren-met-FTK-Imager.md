@@ -147,7 +147,9 @@ Wanneer de informatiedrager meerdere sessies bevat kan het noodzakelijk zijn ima
 
 ## 1. Aanmaken van het image bestand
 
-![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/34_FTK_Imager_add-evidence-item-floppy)
+Ga naar **File -> Add Evidence Item**
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/34_FTK_Imager_add-evidence-item-floppy.png)
 
 ***
 ***
