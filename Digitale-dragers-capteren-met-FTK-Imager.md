@@ -169,7 +169,25 @@ Ga naar **File -> Add Evidence Item**
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/43_FTK_Imager_create-image-window-ready-floppy.png)
 
-![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/43_FTK_Imager_create-image-window-ready-floppy.png)
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/44_FTK_Imager_create-image-window-ripping-floppy.png)
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/45_FTK_Imager_create-image-window-ripping-ready-floppy.png)
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/46_FTK_Imager_ISO-file-made-floppy.png)
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/47_FTK_Imager_export-hash-list-floppy.png)
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/48_FTK_Imager_export-hash-list-name-floppy.png)
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/49_FTK_Imager_export-files-floppy.png)
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/50_FTK_Imager_export-files-destination-floppy.png)
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/51_FTK_Imager_export-directory-listing-floppy.png)
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/52_FTK_Imager_export-directory-listing-destination-floppy.png)
+
+![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/53_FTK_Imager_export-directory-listing-done-floppy.png)
 
 
 ***
