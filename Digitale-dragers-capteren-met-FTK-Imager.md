@@ -14,6 +14,18 @@ De hoezen van de CD's en DVD's moeten eerst worden voorzien van een etiket met d
 
 Methodiek voor het capteren van floppies is bijna hetzelfde en wordt helemaal onderaan uitgelegd.
 
+Hieronder de opstelling voor het capteren van CD's en DVD's.
+
+![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/00_FTK_Imager-setting-CDDVDRW.png)
+
+Hieronder de opstelling voor het capteren van floppy's. Let op de 'Tableau' write-block die geplaatst wordt tussen de floppy drive en de computer.
+
+![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/34_01_Write-block-floppy.png)
+
+![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/34_02_Write-block-floppy.png)
+
+![FTK Image start grafische gebruiksomgeving](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/34_03_Write-block-floppy.png)
+
 
 ***
 ## 1. Aanmaken van het image bestand
