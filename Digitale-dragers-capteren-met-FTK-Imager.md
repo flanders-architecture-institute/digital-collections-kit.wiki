@@ -171,7 +171,7 @@ Kies de drive met [FAT] als bestandensysteem.
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/36_FTK_Imager_choose-drive-letter-floppy.png)
 
-Als alles goed gaat verschijnt het onderstaande. We gaan onmiddellijk over tot het exporteren van het image van de floppy.
+Als alles goed gaat verschijnt het onderstaande. We gaan onmiddellijk over tot de creatie van het image bestand van de floppy.
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/37_FTK_Imager_evidence-tree-folded-floppy.png)
 
@@ -191,7 +191,7 @@ Het dialoogvenster dat nu verschijnt slaan we over door op `Volgende` te klikken
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/41_FTK_Imager_export-disk-image-evidence-information-floppy.png)
 
-Nu bepalen we de naam en de bestemming van het aan te maken image bestand. Die zijn dezelfde zoals bij het exporteren van het image bestand van CD's en DVD's. We volgen het stramien <archiefnummer>_<4 cijfer volgnummer met voorloopnullen> voor de bestandsnaam. Let op de instellingen. Klik dan op `Finish`.
+Nu bepalen we de naam en de bestemming van het aan te maken image bestand. Die zijn dezelfde zoals bij het exporteren van het image bestand van CD's en DVD's. We volgen het stramien nnnn-LLL_volgnummer voor de bestandsnaam. Let op de instellingen. Klik dan op `Finish`.
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/42_FTK_Imager_export-disk-image-destination-floppy.png)
 
@@ -218,7 +218,7 @@ Klik op het kruisje links van de root van de `Evidence Tree` om de 'tree' uit te
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/47_FTK_Imager_export-hash-list-floppy.png)
 
-De benaming van het file hash list bestand en haar bestemming zijn zoals bij het creëren van de file hash list bij CD's en DVD's. We volgen het stramien <archiefnummer>_<4 cijfer volgnummer met voorloopnullen>-hash. Klik op `Opslaan` om het file hash list bestand aan te maken en te bewaren.
+De benaming van het file hash list bestand en haar bestemming zijn zoals bij het creëren van de file hash list bij CD's en DVD's. We volgen het stramien nnnn-LLL_volgnummer-hash. Klik op `Opslaan` om het file hash list bestand aan te maken en te bewaren.
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/48_FTK_Imager_export-hash-list-name-floppy.png)
 
@@ -226,7 +226,7 @@ Nu gaan we de bestanden op de floppy exporteren en kopiëren. Klik hiervoor op d
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/49_FTK_Imager_export-files-floppy.png)
 
-Net zoals bij het kopiëren van bestanden uit CD's en DVD's wordt een map aangemaakt binnen de '02_files' map met als naam <archiefnummer>_<4 cijfer volgnummer met voorloopnullen>. Klik dan op `Ok` om het bewaren te voltooien.
+Net zoals bij het kopiëren van bestanden uit CD's en DVD's wordt eerst een map aangemaakt binnen de '02_files' map met als naam nnnn-LLL_volgnummer. Klik dan op `Ok` om daarin het bewaren van de bestanden te voltooien.
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/50_FTK_Imager_export-files-destination-floppy.png)
 
@@ -237,11 +237,11 @@ Net zoals bij het capteren van CD's en DVD's maken we een DirTree bestand aan. K
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/51_FTK_Imager_export-directory-listing-floppy.png)
 
-Als benaming voor het DirTree bestand volgen we het <archiefnummer>_<4 cijfer volgnummer met voorloopnullen>-DirTree stramien. Weeral zoals bij CD's en DVD's is de bestemming van het DirTree bestand '02_folder/<archiefnummer>_<4 cijfer volgnummer met voorloopnullen>/'. Klik op `Opslaan` om het opslaan te voltooien.
+Als benaming voor het DirTree bestand volgen we het nnnn-LLL_volgnummer-DirTree stramien. Weeral zoals bij CD's en DVD's is de bestemming van het DirTree bestand '02_folder/nnnn-LLL_volgnummer/'. Klik op `Opslaan` om het opslaan te voltooien.
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/52_FTK_Imager_export-directory-listing-destination-floppy.png)
 
-Het opslaan van het DirTree bestand is voltooid. We herbeginnen deze cyclus voor iedere floppy.
+Het opslaan van het DirTree bestand is voltooid. We verwijderen de `Evidence Tree` en herbeginnen de cyclus van bovenaf voor iedere floppy.
 
 ![FTK Imager disk image unfolded export files make dir](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/doc/images/53_FTK_Imager_export-directory-listing-done-floppy.png)
 
