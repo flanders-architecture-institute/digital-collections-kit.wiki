@@ -4,6 +4,15 @@ Ga naar de folder met de exiftool.exe (of zet exiftool in je PATH variabele).
 
 `exiftool -csv "path\to\dir\with\images" > a.csv`
 
+## Image metadata exporteren naar een csv, recursief, enkel voor tiff (extensie .tif)
+
+Ga naar de folder met de exiftool.exe (of zet exiftool in je PATH variabele).
+`exiftool -r -csv -ext tif "path\to\dir\with\images" > a.csv`
+
+(Enkel tif en jpg)
+
+`exiftool -r -csv -ext tif -ext jpg "path\to\dir\with\images" > a.csv`
+
 ## Metadatavelden rechtstreeks weergeven in Exif-formaat 
 
 gebruik de "-s flag"
