@@ -44,6 +44,8 @@ Volgende velden moeten voor het digitaliseren ALTIJD ingevuld worden in het ABS:
 * Titel
 * Archief of collectie
 * Container ID
+* Afmetingen
+* (Bij voorkeur) Conditiescore
 
 Heb je weinig tijd, bouw de titel op als volgt: `<Objectnaam>, ref. <objectnummer>`
 
