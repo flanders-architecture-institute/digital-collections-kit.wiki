@@ -47,6 +47,9 @@ Volgende velden moeten voor het digitaliseren ALTIJD ingevuld worden in het ABS:
 * Afmetingen
 * Conditiescore
 
+Volgende velden worden bij voorkeur ingevuld INDIEN de info meteen afleidbaar is uit het stuk:
+* Vervaardiger
+
 Heb je weinig tijd, bouw de titel op als volgt: `<Objectnaam>, ref. <objectnummer>`
 
 Heb je voldoende tijd, bouw de titel op als volgt:
