@@ -4,6 +4,7 @@ Bijvoorbeeld, wil je van persistente ODIS-uri's enkel de code? Maak dan een nieu
 
 ## Kolommen concateneren
 Formule: `value + cells[‘Column’].value`
+(Verouderd: Ondertussen is er een heel nuttige functie 'join columns' in de GUI)
 
 ## Lege cellen opvullen na een 'split cells with multiple values' actie
 Zorg ervoor dat de data worden weergegeven in 'records view'. Maak vervolgens een nieuwe kolom aan, of transformeer de kolom met volgende code:
