@@ -24,6 +24,7 @@ This is the manual repository for operations on the (mainly) digital collections
 1. Ubuntu (and Mac) - Working with Rsync
 1. [[Treesize as integrated file-analysis tool|Treesize manual for archivists]]
 1. [[Working with Total Commander|Working with Total Commander]]
+1. [[Working with Powershell|Working with Powershell]]
 
 # Archives database automation
 1. [[Making excels ready for upload in ABS|Excels for upload in ABS]]
