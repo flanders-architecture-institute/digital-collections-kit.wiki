@@ -47,4 +47,8 @@ This is the manual repository for operations on the (mainly) digital collections
 # Wikimanual
 1. [[Hoe bijdragen aan deze wiki? (VAi only)|Hoe bijdragen aan deze wiki? (VAi only)]]
 
+# Standaardnotaties
+1. [Datums: EDTF](https://www.loc.gov/standards/datetime/): Goed voor gebruik in Excels. Verschillende levels van complexiteit
+1. [Datums: Epoch times](https://en.wikipedia.org/wiki/Epoch_(computing)): Datums zoals computers die zien
+
 
