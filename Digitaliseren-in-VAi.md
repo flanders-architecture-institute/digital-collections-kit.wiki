@@ -1,8 +1,3 @@
-# Scope van de handleiding
-Deze handleiding is van toepassing op:
-* Digitaliseren van geselecteerd materiaal uit archieven (enkelvoudige tekeningen, foto's of maquettes, steeds beschreven op objectniveau in het archiefbeschrijvingssysteem)
-* Digitalisering tot A3-formaat
-
 # Goed om te weten voor het reproduceren
 De algemene standaarden om goede reproducties te maken staan beschreven op de website CEST. Om te reproduceren met voldoende achtergrondkennis is het een goed idee om deze eerst door te nemen: https://www.projectcest.be/wiki/Richtlijnen
 Neem ook deze pagina op TRACKS door: https://www.projecttracks.be/overzicht-toolbox/digitaliseren/kwaliteitsvol-digitaliseren-van-tekst-en-beeldmateriaal
