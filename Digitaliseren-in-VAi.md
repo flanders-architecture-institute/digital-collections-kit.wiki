@@ -5,7 +5,10 @@ Neem ook deze pagina op TRACKS door: https://www.projecttracks.be/overzicht-tool
 Verklarende woordenlijst:
 * Master/archiefkopie = de reproductie zoals die uit de scanner of het fototoestel komt. De master bewaren wij als archiefkopie.
 * Reproductiekopie = het bestand van de hoogste kwaliteit dat resulteert na beeldbewerkingen op de master (bv. een beeld dat is rechtgezet, randen die zijn bijgesneden enz.)
-* Raadpleegkopie = Een licht bestand, gecomprimeerd, voor publicatie op het web 
+* Raadpleegkopie = Een licht bestand, gecomprimeerd, voor publicatie op het web
+
+# Scope van digitaliseren
+Het VAi digitaliseert in eerste instantie met een focus op het behoud van de informatie op de archiefdocumenten. De digitalisering is standaard niet objectgericht. We focussen ons bv. niet op de materiële staat van een object. Daarom kiezen we voor de meeste archiefdocumenten (vanaf A4) voor een resolutie van 300 ppi op ware grootte. Hier kan uitzonderlijk van afgeweken worden indien er goede argumenten voor zijn. In functie van tentoonstellingen kan het bv. nodig zijn om archiefdocumenten vele malen uit te vergroten, wat een hogere resolutie kan vereisen.
 
 # De modelflow
 
