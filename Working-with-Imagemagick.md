@@ -16,15 +16,23 @@ Dit doe je met identify. In plaats van een textfile, wil je de info meestal in e
 
 Dit geeft je erg basale informatie. Enorm uitgebreide info over alles wat je maar wil kun je doen door `-verbose` toe te voegen aan je statement. Dit werkt niet goed met een loop, want het geeft geen gestructureerde informatie.
 
-Wil je gestructureerde informatie met het `-verbose` statement? Dan is CSV hier niet meer voor geschikt. Vraag in de plaats een JSON-file. Dit doe je gek genoeg niet meer met identify, maar met convert.
-
-`FOR /R %f IN (*.*) DO (magick convert -verbose "%f" json: >> jsonlog.json)` ___ Dit werkt nog niet optimaal --WL ___
-
 ## Converteren naar bv. jpg
 
-Het is meestal het handigst om te werken met mogrify, dat is gemaakt om meerdere bestanden tegelijk te bewerken. **Let op met mogrify!!** Het kan originele bestanden wijzigen!! Er is geen risico wanneer je een formaat specificeert of een ander path.
+Dit Windows batchscript is geschreven in januari 2022
 
-`DO (magick mogrify -format jpg -verbose "%f" >> log.txt)`
+```bat
+mkdir jpg
+for %%f in ("*.tif") do ( 
+	magick %%f -colorspace RGB -resize 2000x2000 -colorspace sRGB "jpg\%%~nf.jpg"
+)
+```
+Dit script moet in de folder met de tiffs worden geplaatst en van daaruit worden uitgevoerd. Tiffs in subfolders worden niet verwerkt:
+* een map 'jpg' wordt gemaakt waarin de jpegs worden opgeslagen
+* het kleurprofiel wordt naar linear RGB veranderd en vervolgens naar sRGB (zie https://imagemagick.org/script/color-management.php)
+* de afbeelding wordt geresized zodat ze past in een box van 2000x2000 pixels
+* dezelfde bestandsnaam wordt gebruikt, met de extensie verwijderd. De jpg extensie wordt erachter gezet.
+
+#Legacy (oude code)
 
 ## Converteren, resizen en resolutie aanpassen
 
