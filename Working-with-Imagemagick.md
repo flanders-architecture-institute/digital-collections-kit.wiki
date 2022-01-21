@@ -8,14 +8,6 @@ Werk hiervoor met een FOR /R-loop. Een FOR /R-loop zoekt recursief naar alle bes
 
 # Veelgebruikte Imagemagickscripts
 
-## Bestandsmetadata extraheren
-
-Dit doe je met identify. In plaats van een textfile, wil je de info meestal in een csv, die je kunt inlezen in Excel.
-
-`DO (magick identify "%f" >> log.csv)`
-
-Dit geeft je erg basale informatie. Enorm uitgebreide info over alles wat je maar wil kun je doen door `-verbose` toe te voegen aan je statement. Dit werkt niet goed met een loop, want het geeft geen gestructureerde informatie.
-
 ## Converteren naar bv. jpg
 
 Dit Windows batchscript is geschreven in januari 2022
@@ -33,6 +25,14 @@ Dit script moet in de folder met de tiffs worden geplaatst en van daaruit worden
 * dezelfde bestandsnaam wordt gebruikt, met de extensie verwijderd. De jpg extensie wordt erachter gezet.
 
 #Legacy (oude code)
+
+## Bestandsmetadata extraheren
+
+Dit doe je met identify. In plaats van een textfile, wil je de info meestal in een csv, die je kunt inlezen in Excel.
+
+`DO (magick identify "%f" >> log.csv)`
+
+Dit geeft je erg basale informatie. Enorm uitgebreide info over alles wat je maar wil kun je doen door `-verbose` toe te voegen aan je statement. Dit werkt niet goed met een loop, want het geeft geen gestructureerde informatie.
 
 ## Converteren, resizen en resolutie aanpassen
 
