@@ -32,7 +32,7 @@ Gebruik Exiftool: https://github.com/flanders-architecture-institute/digital-col
 Haal eveneens de targetscans door exiftool en controleer of de created dates overeenkomen met de created dates van de tiffs.
 
 # Beeldkwaliteit: Controleren volgens Metamorfoze
-Metamorfoze gaat uit van enkele criteria. Uitgangspunt is dat de eerstvernoemde criteria belangrijker zijn dan de volgende. Het is als instelling mogelijk een pragmatische benadering uit te werken op Metamorfoze, waarbij men zoveel als mogelijk de gewenste waarden probeert te bereiken en controleren. Controleren zal echter niet altijd mogelijk zijn voor alle soorten materiaal, bv. door de afwezigheid van targets.
+Metamorfoze gaat uit van enkele criteria. Sommige criteria zijn belangrijker dan andere. Sommige (zoals color accuracy) kunnen enkel worden gemeten als gain modulation en witbalans gecontroleerd zijn. Het is als instelling mogelijk een pragmatische benadering uit te werken op Metamorfoze, waarbij men zoveel als mogelijk de gewenste waarden probeert te bereiken en controleren. Controleren zal echter niet altijd mogelijk zijn voor alle soorten materiaal, bv. door de afwezigheid van targets.
 
 Basis:
 * Er moet met testkaarten worden gewerkt voor iedere dagproductie. Resultaten moeten minstens gemeten kunnen worden. Alle scans kunnen aan een testkaart worden gelinkt.
@@ -44,4 +44,7 @@ Witbalans, exposure, Gain modulation in de hoge lichten:
 * Exposure: Met exposure onderzoeken wij of het geheel niet over- of onderbelicht is. We kunnen ons hierbij focussen op de donkerste en hoogste lichten. Hoge lichten zijn belangrijker omdat daar meer kleurverlies dreigt. We vertrekken opnieuw vanuit het 'witste' wit. Het witste wit mag geen densiteit hebben die minder is dan een specifieke waarde, omdat het daarmee buiten een bereik ligt waarin wij als mensen nog nuances kunnen zien. Anders is er sprake van overbelichting. Het omgekeerde geldt voor zwart en onderbelichting.
 * Gain modulation in de hoge lichten: Opnieuw in de eerste plaats hoge lichten omdat daar de risico's op informatieverlies het grootst zijn. Met de gain modulation wordt een berekening bedoeld waarmee we kunnen nameten of dekkingsverschillen over de grijstrap goed worden weergegeven. Is dat niet zo, dan is er wellicht weer overbelichting.
 
-* 
+Sampling rate, claimed vs. obtained sampling rate, MTF50.
+* sampling rate (resolutie): 300 ppi > A5 / 600 ppi < A5 / hogere resolutie bij dia's. Deze resolutiewaarden gaan uit van info die doorgaans max. aanwezig is op een origineel. Hogere resoluties hebben geen zin, omdat je er niet meer informatie uit zult halen.
+* claimed vs. obtained sampling rate: Hier wordt gecontroleerd dat de resolutie die het bestand zegt te hebben ook daadwerkelijk de resolutie is op ware grootte. Dit doe je door photoshop de werkelijke afstand te laten berekenen.
+* MTF50: Hier wordt de scherpte beoordeeld van de opname. Dit doen we aan de hand van lijnenparen of de USAF target. Sampling efficiency is de verhouding tussen het aantal lijnenparen dat je ziet / het aantal lijnenparen dat je in theorie zou moeten zien gebaseerd op de sampling rate
