@@ -30,3 +30,18 @@ Gebruik Exiftool: https://github.com/flanders-architecture-institute/digital-col
 # Controleer of er voor ieder moederbestand een target is gemaakt
 
 Haal eveneens de targetscans door exiftool en controleer of de created dates overeenkomen met de created dates van de tiffs.
+
+# Beeldkwaliteit: Controleren volgens Metamorfoze
+Metamorfoze gaat uit van enkele criteria. Uitgangspunt is dat de eerstvernoemde criteria belangrijker zijn dan de volgende. Het is als instelling mogelijk een pragmatische benadering uit te werken op Metamorfoze, waarbij men zoveel als mogelijk de gewenste waarden probeert te bereiken en controleren. Controleren zal echter niet altijd mogelijk zijn voor alle soorten materiaal, bv. door de afwezigheid van targets.
+
+Basis:
+* Er moet met testkaarten worden gewerkt voor iedere dagproductie. Resultaten moeten minstens gemeten kunnen worden. Alle scans kunnen aan een testkaart worden gelinkt.
+* Kleurruimte eciRGBv2 of als het niet anders kan Adobe RGB
+* Bitdiepte 8 bit per kanaal of 16 bit per kanaal bij foto's of dia's
+
+Witbalans, exposure, Gain modulation in de hoge lichten:
+* Witbalans is het neutraal stellen op het 'witste' wit dat wij mensen moeten zien. Dat kan een gewoon wit blad zijn, een specifiek vakje op een testkaart of de lichtbak in geval van dia's. De maximale afwijking van dit licht wordt gemeten in deltaC*. Dat kan via Photoshop.
+* Exposure: Met exposure onderzoeken wij of het geheel niet over- of onderbelicht is. We kunnen ons hierbij focussen op de donkerste en hoogste lichten. Hoge lichten zijn belangrijker omdat daar meer kleurverlies dreigt. We vertrekken opnieuw vanuit het 'witste' wit. Het witste wit mag geen densiteit hebben die minder is dan een specifieke waarde, omdat het daarmee buiten een bereik ligt waarin wij als mensen nog nuances kunnen zien. Anders is er sprake van overbelichting. Het omgekeerde geldt voor zwart en onderbelichting.
+* Gain modulation in de hoge lichten: Opnieuw in de eerste plaats hoge lichten omdat daar de risico's op informatieverlies het grootst zijn. Met de gain modulation wordt een berekening bedoeld waarmee we kunnen nameten of dekkingsverschillen over de grijstrap goed worden weergegeven. Is dat niet zo, dan is er wellicht weer overbelichting.
+
+* 
