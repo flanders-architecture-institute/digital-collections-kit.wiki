@@ -39,12 +39,16 @@ Basis:
 * Kleurruimte eciRGBv2 of als het niet anders kan Adobe RGB
 * Bitdiepte 8 bit per kanaal of 16 bit per kanaal bij foto's of dia's
 
+Artefacten en geometrische distortie:
+* Artefacten mogen niet aanwezig zijn. (Goed beeldscherm nodig)
+* geometric distortion: kun je bekijken aan de target. Een rechthoekige target moet er ook rechthoekig uitzien.
+
 Witbalans, exposure, Gain modulation in de hoge lichten:
 * Witbalans is het neutraal stellen op het 'witste' wit dat wij mensen moeten zien. Dat kan een gewoon wit blad zijn, een specifiek vakje op een testkaart of de lichtbak in geval van dia's. De maximale afwijking van dit licht wordt gemeten in deltaC*. Dat kan via Photoshop.
 * Exposure: Met exposure onderzoeken wij of het geheel niet over- of onderbelicht is. We kunnen ons hierbij focussen op de donkerste en hoogste lichten. Hoge lichten zijn belangrijker omdat daar meer kleurverlies dreigt. We vertrekken opnieuw vanuit het 'witste' wit. Het witste wit mag geen densiteit hebben die minder is dan een specifieke waarde, omdat het daarmee buiten een bereik ligt waarin wij als mensen nog nuances kunnen zien. Anders is er sprake van overbelichting. Het omgekeerde geldt voor zwart en onderbelichting.
-* Gain modulation in de hoge lichten: Opnieuw in de eerste plaats hoge lichten omdat daar de risico's op informatieverlies het grootst zijn. Met de gain modulation wordt een berekening bedoeld waarmee we kunnen nameten of dekkingsverschillen over de grijstrap goed worden weergegeven. Is dat niet zo, dan is er wellicht weer overbelichting.
+* Gain modulation in de hoge lichten: Opnieuw in de eerste plaats hoge lichten omdat daar de risico's op informatieverlies het grootst zijn. Met de gain modulation wordt een berekening bedoeld waarmee we kunnen nameten of dekkingsverschillen over de grijstrap goed worden weergegeven. Is dat niet zo, dan is er wellicht weer overbelichting. Nadat dit is gecontroleerd, kan eventueel de gain modulation over de hele grijstrap worden nagemeten.
 
-Sampling rate, claimed vs. obtained sampling rate, MTF50.
+Sampling rate, claimed vs. obtained sampling rate, MTF50/sampling efficiency.
 * sampling rate (resolutie): 300 ppi > A5 / 600 ppi < A5 / hogere resolutie bij dia's. Deze resolutiewaarden gaan uit van info die doorgaans max. aanwezig is op een origineel. Hogere resoluties hebben geen zin, omdat je er niet meer informatie uit zult halen.
 * claimed vs. obtained sampling rate: Hier wordt gecontroleerd dat de resolutie die het bestand zegt te hebben ook daadwerkelijk de resolutie is op ware grootte. Dit doe je door photoshop de werkelijke afstand te laten berekenen.
-* MTF50: Hier wordt de scherpte beoordeeld van de opname. Dit doen we aan de hand van lijnenparen of de USAF target. Sampling efficiency is de verhouding tussen het aantal lijnenparen dat je ziet / het aantal lijnenparen dat je in theorie zou moeten zien gebaseerd op de sampling rate
+* MTF50/sampling efficiency: (goed beeldscherm nodig) Hier wordt de scherpte beoordeeld van de opname. Dit doen we aan de hand van lijnenparen of de USAF target. Sampling efficiency is de verhouding tussen het aantal lijnenparen dat je ziet / het aantal lijnenparen dat je in theorie zou moeten zien gebaseerd op de sampling rate
