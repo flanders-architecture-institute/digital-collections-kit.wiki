@@ -58,5 +58,8 @@ In Gimp kan dit door te werken met rechthoekige selectie en vervolgens de afmeti
 
 * MTF50/sampling efficiency: (goed beeldscherm nodig) Hier wordt de scherpte beoordeeld van de opname. Dit doen we aan de hand van lijnenparen of de USAF target. Sampling efficiency is de verhouding tussen het aantal lijnenparen dat je ziet / het aantal lijnenparen dat je in theorie zou moeten zien gebaseerd op de sampling rate
 
+![image](https://user-images.githubusercontent.com/47601554/154284451-0914d861-e6a6-4124-b3b3-f0d9ace9e0d5.png)
+(Op deze afbeelding wordt het lijnenpaar 5.6 zeker herkend, eventueel 6.6)
+
 Noise.
 * Noise kan softwarematig worden berekend. Het gaat om pixels die niet thuishoren binnen het grotere geheel. Dit kan via Photoshop op een target (bv.'niet-zwarte' pixels in een zwart vak) en wordt berekend aan de hand van een standaarddeviatie.
