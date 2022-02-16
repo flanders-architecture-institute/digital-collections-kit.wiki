@@ -46,6 +46,10 @@ Artefacten en geometrische distortie:
 Witbalans, exposure, Gain modulation in de hoge lichten:
 * Witbalans is het neutraal stellen op het 'witste' wit dat wij mensen moeten zien. Dat kan een gewoon wit blad zijn, een specifiek vakje op een testkaart of de lichtbak in geval van dia's. De maximale afwijking van dit licht wordt gemeten in deltaC*. Dat kan via Photoshop.
 * Exposure: Met exposure onderzoeken wij of het geheel niet over- of onderbelicht is. We kunnen ons hierbij focussen op de donkerste en hoogste lichten. Hoge lichten zijn belangrijker omdat daar meer kleurverlies dreigt. We vertrekken opnieuw vanuit het 'witste' wit. Het witste wit mag geen densiteit hebben die minder is dan een specifieke waarde, omdat het daarmee buiten een bereik ligt waarin wij als mensen nog nuances kunnen zien. Anders is er sprake van overbelichting. Het omgekeerde geldt voor zwart en onderbelichting.
+
+![image](https://user-images.githubusercontent.com/47601554/154293870-b78372f3-4f1f-4582-b8d9-469756a4b1e9.png)
+Via het pipet met Gimp is de CIELAB waarde berekend van Patch 1 van een UTT grayscale. 97,8 wijst op een kleine overbelichting. Ook de gain modulation werd berekend via de L* waardes en de theoretische waardes van de UTT. Deze lag op 1.
+
 * Gain modulation in de hoge lichten: Opnieuw in de eerste plaats hoge lichten omdat daar de risico's op informatieverlies het grootst zijn. Met de gain modulation wordt een berekening bedoeld waarmee we kunnen nameten of dekkingsverschillen over de grijstrap goed worden weergegeven. Is dat niet zo, dan is er wellicht weer overbelichting. Nadat dit is gecontroleerd, kan eventueel de gain modulation over de hele grijstrap worden nagemeten.
 
 Sampling rate, claimed vs. obtained sampling rate, MTF50/sampling efficiency.
