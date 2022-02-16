@@ -51,6 +51,11 @@ Witbalans, exposure, Gain modulation in de hoge lichten:
 Sampling rate, claimed vs. obtained sampling rate, MTF50/sampling efficiency.
 * sampling rate (resolutie): 300 ppi > A5 / 600 ppi < A5 / hogere resolutie bij dia's. Deze resolutiewaarden gaan uit van info die doorgaans max. aanwezig is op een origineel. Hogere resoluties hebben geen zin, omdat je er niet meer informatie uit zult halen.
 * claimed vs. obtained sampling rate: Hier wordt gecontroleerd dat de resolutie die het bestand zegt te hebben ook daadwerkelijk de resolutie is op ware grootte. Dit doe je door photoshop de werkelijke afstand te laten berekenen.
+
+In Gimp kan dit door te werken met rechthoekige selectie en vervolgens de afmetingen op mm. te zetten.
+
+![image](https://user-images.githubusercontent.com/47601554/154282903-0c15bc27-be3e-42f9-865c-12fcf95d5ae8.png)
+
 * MTF50/sampling efficiency: (goed beeldscherm nodig) Hier wordt de scherpte beoordeeld van de opname. Dit doen we aan de hand van lijnenparen of de USAF target. Sampling efficiency is de verhouding tussen het aantal lijnenparen dat je ziet / het aantal lijnenparen dat je in theorie zou moeten zien gebaseerd op de sampling rate
 
 Noise.
