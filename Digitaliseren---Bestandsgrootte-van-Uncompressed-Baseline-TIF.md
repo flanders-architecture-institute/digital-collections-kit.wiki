@@ -26,7 +26,7 @@ Pixelgrootte kan zelf worden berekend op https://pixelcalculator.com/en
 # Bestandsgrootte voor Uncompressed IBM Baseline TIFF v6.0
 Kan met online tools berekend worden aan de hand van het aantal pixels. 
 Onderstaande tabel is berekend met de tool https://toolstud.io/photo/megapixel.php
-Je ziet steeds de TIFF bestandsgrootte van een bepaald papierformaat gescand aan een bepaalde resolutie.
+Je ziet steeds de TIFF bestandsgrootte van een bepaald papierformaat gescand aan een bepaalde resolutie. (Zie TIFF/DPX RGB 3x8bit/pixel)
 
 | Size | 300 PPI | 450 PPI | 600 PPI |
 |----------|---------|---------|---------|
