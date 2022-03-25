@@ -26,7 +26,6 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[Working with Powershell|Working with Powershell]]
 
 # Archives database automation
-1. [[API sample library ABS|API sample library ABS]]
 1. [[Making excels ready for upload in ABS|Excels for upload in ABS]]
 1. [[Many to many relationships: uploading|Many to many relationships: uploading]]
 
