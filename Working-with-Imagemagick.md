@@ -24,7 +24,11 @@ Dit script moet in de folder met de tiffs worden geplaatst en van daaruit worden
 * de afbeelding wordt geresized zodat ze past in een box van 2000x2000 pixels
 * dezelfde bestandsnaam wordt gebruikt, met de extensie verwijderd. De jpg extensie wordt erachter gezet.
 
-#Legacy (oude code)
+# Kleurprofielen
+
+Windows slaat kleurprofielen op in volgende folder: `C:\Windows\System32\spool\drivers\color` 
+
+# Legacy (oude code)
 
 ## Bestandsmetadata extraheren
 
