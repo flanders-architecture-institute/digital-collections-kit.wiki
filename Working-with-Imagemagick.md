@@ -44,30 +44,23 @@ ForEach($tif in $tifs) {
 #Plak dit script in een .ps1 bestand, bv. magic.ps1. Voer het uit in PS via .\magic.ps1
 ```
 
-Dit Windows batchscript is geschreven in januari 2022
+Imagemagick voorbeelden
 
+```bat 
+magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" "jpg\%%~nf.jpg"
+```
+
+Met resize naar 2000x2000:
 ```bat
-mkdir jpg
-for %%f in ("*.tif") do ( 
-	magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" "jpg\%%~nf.jpg"
+magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" -resize 2000x2000 "jpg\%%~nf.jpg"
 )
 ```
 
-Met resize:
-```bat
-mkdir jpg
-for %%f in ("*.tif") do ( 
-	magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" -resize 2000x2000 "jpg\%%~nf.jpg"
-)
-```
-
-Dit script moet in de folder met de tiffs worden geplaatst en van daaruit worden uitgevoerd. Tiffs in subfolders worden niet verwerkt:
+Uitleg:
 * een map 'jpg' wordt gemaakt waarin de jpegs worden opgeslagen
 * het kleurprofiel wordt geconverteerd naar sRGB (zie https://imagemagick.org/script/command-line-options.php#profile)
 * de afbeelding wordt eventueel geresized zodat ze past in een box van 2000x2000 pixels
 * dezelfde bestandsnaam wordt gebruikt, met de extensie verwijderd. De jpg extensie wordt erachter gezet.
-
-# Kleurprofielen
 
 Het script gaat ervan uit dat het kleurprofiel geïnstalleerd is.
 Ter info: Windows slaat kleurprofielen op in volgende folder: `C:\Windows\System32\spool\drivers\color` 
