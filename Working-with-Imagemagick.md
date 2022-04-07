@@ -15,18 +15,28 @@ Dit Windows batchscript is geschreven in januari 2022
 ```bat
 mkdir jpg
 for %%f in ("*.tif") do ( 
-	magick %%f -colorspace RGB -resize 2000x2000 -colorspace sRGB "jpg\%%~nf.jpg"
+	magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" "jpg\%%~nf.jpg"
 )
 ```
+
+Met resize:
+```bat
+mkdir jpg
+for %%f in ("*.tif") do ( 
+	magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" -resize 2000x2000 "jpg\%%~nf.jpg"
+)
+```
+
 Dit script moet in de folder met de tiffs worden geplaatst en van daaruit worden uitgevoerd. Tiffs in subfolders worden niet verwerkt:
 * een map 'jpg' wordt gemaakt waarin de jpegs worden opgeslagen
-* het kleurprofiel wordt naar linear RGB veranderd en vervolgens naar sRGB (zie https://imagemagick.org/script/color-management.php)
-* de afbeelding wordt geresized zodat ze past in een box van 2000x2000 pixels
+* het kleurprofiel wordt geconverteerd naar sRGB (zie https://imagemagick.org/script/command-line-options.php#profile)
+* de afbeelding wordt eventueel geresized zodat ze past in een box van 2000x2000 pixels
 * dezelfde bestandsnaam wordt gebruikt, met de extensie verwijderd. De jpg extensie wordt erachter gezet.
 
 # Kleurprofielen
 
-Windows slaat kleurprofielen op in volgende folder: `C:\Windows\System32\spool\drivers\color` 
+Het script gaat ervan uit dat het kleurprofiel geïnstalleerd is.
+Ter info: Windows slaat kleurprofielen op in volgende folder: `C:\Windows\System32\spool\drivers\color` 
 
 # Legacy (oude code)
 
