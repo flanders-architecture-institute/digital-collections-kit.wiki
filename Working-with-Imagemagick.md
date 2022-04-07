@@ -10,6 +10,40 @@ Werk hiervoor met een FOR /R-loop. Een FOR /R-loop zoekt recursief naar alle bes
 
 ## Converteren naar bv. jpg
 
+Dit Powershellscript is geschreven in april 2022
+
+```powershell
+# Gestolen van: https://gist.github.com/curtisgibby/ebac612657d6ef71a32fe03e75bd07cf
+
+$tifs = Get-ChildItem (".\*") -Filter *.tif # Tifs filteren
+
+#De outputdirectory configuren = jpg in de current working directory
+$scriptPath = $MyInvocation.MyCommand.Path
+$scriptDirectory = Split-Path $scriptPath 
+
+#Dit moet al bestaan
+$outputDirectory = $scriptDirectory + "\jpg"
+
+#De plaats van de magick executable, pas aan aan je eigen noden
+$magickExePath = "C:\Program Files\ImageMagick-7-0-8\magick.exe"
+
+#Uitvoering van een script op iedere tif.
+ForEach($tif in $tifs) {
+	Write-Host $tif # de tiff die wordt bewerkt wordt in de console gezet
+	$tifQuoted = '"' + $tif + '"' # voor gebruik in de arguments ondeer
+	
+	$outputFile = Split-Path $tif.Basename -leaf #Basename schrapt extensie #leaf haalt alle path elementen weg van de parent directories.
+	$outputFile = $outputFile + '.jpg' #extensie toevoegen
+	
+	$jpgPath = Join-Path -Path $outputDirectory -ChildPath $outputFile # folder en doelbestand samenvoegen
+	
+	$arguments = $tifQuoted,'-profile','C:\Windows\System32\spool\drivers\color\sRGB.icc',$jpgPath # Het IM commando
+	& $magickExePath $arguments #Go!
+}
+
+#Plak dit script in een .ps1 bestand, bv. magic.ps1. Voer het uit in PS via .\magic.ps1
+```
+
 Dit Windows batchscript is geschreven in januari 2022
 
 ```bat
