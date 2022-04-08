@@ -34,12 +34,13 @@ Een basishandleiding over de Cmdlet `Copy-Item` vind je hier: https://adamtheaut
 ### Jpegs afzonderen uit folders en samen kopiëren in één folder
 Dit vereist dat alle bestandsnamen uniek zijn!!
 
-`Get-Childitem -Path "E:\10195_17487_R_002" -recurse -filter *.jpg | Copy-Item -Destination "D:\dias_vai"`powershell
+`Get-Childitem -Path "E:\10195_17487_R_002" -recurse -filter *.jpg | Copy-Item -Destination "D:\dias_vai" -PassThru`
 
 * -Path geeft het source path
 * -recurse zegt dat in subfolders gezocht moet worden
 * -filter neemt enkel jpeg-files voor rekening
 * De bronbestanden worden vervolgens 'gepiped' naar de Copy-Item tool
 * Deze kopieert naar de folder "D:\dias_vai"
+* -PassThru zorgt voor output in de console om de voortgang in te schatten
 
 Je kunt voor testredenen eerst de flag -WhatIf toevoegen om te kijken of inderdaad de juiste commando's zullen worden uitgevoerd.
