@@ -34,7 +34,7 @@ Een basishandleiding over de Cmdlet `Copy-Item` vind je hier: https://adamtheaut
 ### Jpegs afzonderen uit folders en samen kopiëren in één folder
 Dit vereist dat alle bestandsnamen uniek zijn!!
 
-´Get-Childitem -Path "E:\10195_17487_R_002" -recurse -filter *.jpg | Copy-Item -Destination "D:\dias_vai"´powershell
+`Get-Childitem -Path "E:\10195_17487_R_002" -recurse -filter *.jpg | Copy-Item -Destination "D:\dias_vai"`powershell
 
 * -Path geeft het source path
 * -recurse zegt dat in subfolders gezocht moet worden
