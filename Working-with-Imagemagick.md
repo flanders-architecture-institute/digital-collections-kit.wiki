@@ -50,16 +50,16 @@ Imagemagick voorbeelden
 magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" "jpg\%%~nf.jpg"
 ```
 
-Met resize naar 2000x2000:
+Met resize naar 1998x1998:
 ```bat
-magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" -resize 2000x2000 "jpg\%%~nf.jpg"
+magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" -resize 1998x1080 "jpg\%%~nf.jpg"
 )
 ```
 
 Uitleg:
 * een map 'jpg' wordt gemaakt waarin de jpegs worden opgeslagen
 * het kleurprofiel wordt geconverteerd naar sRGB (zie https://imagemagick.org/script/command-line-options.php#profile)
-* de afbeelding wordt eventueel geresized zodat ze past in een box van 2000x2000 pixels
+* de afbeelding wordt eventueel geresized zodat ze past in een box van 1998x1998 pixels (1998 is de langste zijde van de verhouding van 2K voor gewone media, zie https://en.wikipedia.org/wiki/2K_resolution)
 * dezelfde bestandsnaam wordt gebruikt, met de extensie verwijderd. De jpg extensie wordt erachter gezet.
 
 Het script gaat ervan uit dat het kleurprofiel geïnstalleerd is.
