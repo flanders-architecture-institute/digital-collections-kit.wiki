@@ -52,7 +52,7 @@ magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" "jpg\%%~n
 
 Met resize naar 1998x1998:
 ```bat
-magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" -resize 1998x1080 "jpg\%%~nf.jpg"
+magick %%f -profile "C:\Windows\System32\spool\drivers\color\sRGB.icc" -resize 1998x1998 "jpg\%%~nf.jpg"
 )
 ```
 
