@@ -12,7 +12,8 @@ Werk hiervoor met een FOR /R-loop. Een FOR /R-loop zoekt recursief naar alle bes
 
 Dit Powershellscript is geschreven in september 2022
 
-```# Gebaseerd op een script van: https://gist.github.com/curtisgibby/ebac612657d6ef71a32fe03e75bd07cf
+```powershell
+# Gebaseerd op een script van: https://gist.github.com/curtisgibby/ebac612657d6ef71a32fe03e75bd07cf
 
 #Geef hier de folder in met de TIFFs (ook subfolders worden meegenomen)
 $inputDirectory = "Een\folder\met\tiffs"
