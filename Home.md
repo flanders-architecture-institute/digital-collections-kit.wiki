@@ -50,4 +50,8 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [Datums: EDTF](https://www.loc.gov/standards/datetime/): Goed voor gebruik in Excels. Verschillende levels van complexiteit
 1. [Datums: Epoch times](https://en.wikipedia.org/wiki/Epoch_(computing)): Datums zoals computers die zien
 
+# Work in progress
+1. [[IBP algemeen|IBP algemeen]]
+1. [[IBP projectdossier|IBP projectdossier]]
+
 
