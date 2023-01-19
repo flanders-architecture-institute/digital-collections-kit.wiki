@@ -10,9 +10,10 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[Digitaliseren - Bestandsgrootte van Uncompressed Baseline TIFF|Digitaliseren - Bestandsgrootte van Uncompressed Baseline TIF]]
 1. [[Bestanden bewerken voor online publicatie (met XnView)|Bestanden bewerken voor online publicatie (met XnView)]]
 
-# Image management
+# Image & video management
 1. [[Working with Imagemagick|Working with Imagemagick]]
 1. [[Working with Exiftool|Working with Exiftool]]
+1. [[Working with ffmpeg|Working with ffmpeg]]
 
 # Data capture
 1. [[Connect with NAS-systems|Connect with NAS-systems]]
