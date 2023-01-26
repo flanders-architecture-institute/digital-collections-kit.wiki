@@ -77,9 +77,9 @@ Ter info: Windows slaat kleurprofielen op in volgende folder: `C:\Windows\System
 
 Beeldformaten voor online weergave:
 * 1998x1998 voor foto's, dia's, schetsen en andere beelden (1998 is de langste zijde van de verhouding van 2K voor gewone media, zie https://en.wikipedia.org/wiki/2K_resolution)
- * Filesize: Ongeveer 400 Kb voor jpeg, 24 bits, compressie 90 %
+  * Filesize: Ongeveer 400 Kb voor jpeg, 24 bits, compressie 90 %
 * 4000 x 4000 Plannen en andere documenten met veel details.
- * Filesize: Ongeveer 1,63 MB voor jpeg, 24 bits, compressie 90 %
+  * Filesize: Ongeveer 1,63 MB voor jpeg, 24 bits, compressie 90 %
 
 
 # Legacy (oude code)
