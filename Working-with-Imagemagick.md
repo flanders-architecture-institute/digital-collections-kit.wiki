@@ -68,12 +68,19 @@ ForEach($tif in $tifs) {
 Uitleg:
 * Wordt opgeslagen in een map voor colour managed beelden en non colour manged beelden. Non colour managed kan betere resultaten geven.
 * het kleurprofiel wordt geconverteerd naar sRGB (zie https://imagemagick.org/script/command-line-options.php#profile)
-* de afbeelding wordt eventueel geresized zodat ze past in een box van 1998x1998 pixels (1998 is de langste zijde van de verhouding van 2K voor gewone media, zie https://en.wikipedia.org/wiki/2K_resolution)
+* de afbeelding wordt eventueel geresized zodat ze past in een box van 1998x1998 pixels 
 * dezelfde bestandsnaam wordt gebruikt, met de extensie verwijderd. De jpg extensie wordt erachter gezet.
 * doe je de opdracht opnieuw omdat het script is onderbroken, dan worden al geconverteerde tiffs geskipped.
 
 Het script gaat ervan uit dat het kleurprofiel geïnstalleerd is.
-Ter info: Windows slaat kleurprofielen op in volgende folder: `C:\Windows\System32\spool\drivers\color` 
+Ter info: Windows slaat kleurprofielen op in volgende folder: `C:\Windows\System32\spool\drivers\color`
+
+Beeldformaten voor online weergave:
+* 1998x1998 voor foto's, dia's, schetsen en andere beelden (1998 is de langste zijde van de verhouding van 2K voor gewone media, zie https://en.wikipedia.org/wiki/2K_resolution)
+ * Filesize: Ongeveer 400 Kb voor jpeg, 24 bits, compressie 90 %
+* 4000 x 4000 Plannen en andere documenten met veel details.
+ * Filesize: Ongeveer 1,63 MB voor jpeg, 24 bits, compressie 90 %
+
 
 # Legacy (oude code)
 
