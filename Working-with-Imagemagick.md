@@ -69,6 +69,7 @@ Uitleg:
 * Wordt opgeslagen in een map voor colour managed beelden en non colour manged beelden. Non colour managed kan betere resultaten geven.
 * het kleurprofiel wordt geconverteerd naar sRGB (zie https://imagemagick.org/script/command-line-options.php#profile)
 * de afbeelding wordt eventueel geresized zodat ze past in een box van 1998x1998 pixels 
+* voor de JPG wordt 90 % compressie gebruikt
 * dezelfde bestandsnaam wordt gebruikt, met de extensie verwijderd. De jpg extensie wordt erachter gezet.
 * doe je de opdracht opnieuw omdat het script is onderbroken, dan worden al geconverteerde tiffs geskipped.
 
