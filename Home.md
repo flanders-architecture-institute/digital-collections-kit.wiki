@@ -35,9 +35,10 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[The power of Pandas in Python|Pandas in Python]]
 1. [[Handige Regex|Handige regex]]
 
-# Open data
+# Wikidata
 1. [Examplequeries Wikidata for VAi data](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/wikidata/examplequeries-for-vai.rq) (Verwijst naar code in de repository)
 1. [[Handleiding Wikidata|Handleiding Wikidata]]
+1. [[Handleiding Gebouwendatabank in Wikidata voor jobstudenten|Handleiding Gebouwendatabank in Wikidata voor jobstudenten]]
 1. [[Hulp voor het publiceren van reproducties op Wikimedia Commons|Hulp voor het publiceren van reproducties op Wikimedia Commons]]
 1. [[Terms that should be added to AAT|Terms that should be added to AAT]]
 
