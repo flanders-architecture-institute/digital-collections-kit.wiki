@@ -39,3 +39,8 @@
   * located in the administrative territorial entity
   * coordinate location
   * architect (Die zitten al in Wikidata door vorige oefening)
+
+# Bijlage: Nuttige Queries
+* Alle gebouwen met VAI Building ID in Wikidata: 
+* Alle gebouwen met instantie (dubbels mogelijk): https://w.wiki/7Mnj
+* Alle instanties in gebruik voor gebouwen met VAI Building ID: https://w.wiki/7Mnh
