@@ -44,3 +44,4 @@
 * Alle gebouwen met VAI Building ID in Wikidata: https://w.wiki/7Mnh
 * Alle gebouwen met instantie (dubbels mogelijk): https://w.wiki/7Mnj
 * Alle instanties in gebruik voor gebouwen met VAI Building ID: https://w.wiki/7Mnh
+* Alle architecten gekoppeld aan gebouwen met VAI Building ID in Wikidata: https://w.wiki/7Naz
