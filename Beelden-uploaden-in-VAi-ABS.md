@@ -24,4 +24,16 @@ Beelden resizen en transcoderen kan op twee manieren:
 * Aanbevolen manier: Kies het Jupy Notebook 'VAi_ABS_images'. Dit veronderstelt het installeren van [Imagemagick](https://imagemagick.org/index.php)
 * Alternatieve, meer flexibele manier: Werk met software Adobe Lightroom of XnView.
 
+# JSON-metadata genereren
+Wanneer je bestanden oplaadt in ABS, moet je een pakket metadata meesturen. Deze metadata zullen terechtkomen in de beschrijvende velden van de image-module, met het beeld eraan gekoppeld.
 
+Het resultaat moet zijn dat je voor ieder beeld in dezelfde map een bijbehorend JSON-bestand moet hebben met dezelfde naam:
+
+```
+0082-GB_0230_001_img-004_M.jpg
+0082-GB_0230_001_img-004_M.json
+0082-GB_0252_001_img-034_M.jpg
+0082-GB_0252_001_img-034_M.json
+0082-GB_0260_017_img-031_M.jpg
+0082-GB_0260_017_img-031_M.json
+```
