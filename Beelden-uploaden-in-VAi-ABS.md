@@ -142,3 +142,33 @@ Het Jupyter Notebook 'VAi_ABS_image' accepteert metadata uit **drie bronnen** om
 1. Niet-verplichte metadata die verschillen per bestand via een Excellijst
 
 NOOT: Het meegeven van relaties en AI-tags valt buiten de scope van deze handleiding. Deze JSONs worden automatisch gegenereerd uit de applicatie ontwikkeld tijdens het project [Van de lichtbak af](https://www.projectcest.be/wiki/Publicatie:Digitalisering_en_automatische_beeldherkenning_voor_de_diacollecties_van_het_Vlaams_Architectuurinstituut).
+
+**Metadata uit bestandsnaam**
+Dit spreekt voor zich. Controleer altijd de bestandsnamen vooraf
+
+**Metadata die uniek zijn doorheen de hele batch**
+Deze geef je mee aan de hand van een python dictionary in het script. Bedien je van het sjabloon in het Notebook, of raadpleeg de JSON-output voor images van de Qi-API.
+De dictionary wordt toegekend aan de variabele `metadata_dict`
+
+**Metadata die verschillen per bestand**
+Voeg deze toe in een Excel-file. De Excel-file heeft twee vereisten:
+1. De naam van de kolommen zijn identiek aan de naam van de velden in de Qi-API
+1. De eerste kolom heeft de waarde 'name', die overeenkomt met de bestandsnaam minus de extensie.
+
+In de variabele `metadata_excel_path` noteer je het path naar je Excelfile
+
+```python
+metadata_dict = {
+    "privacy_sensitive" : 0,
+    "privacy_reviewer" : "Wim Lowet",
+    "publication_online" : 1,
+    "creator" : "Art-Photo/PHIA cv",
+    "creation_date" : "2020-07-15",
+    "artwork_creator" : "T.O.P. office/Luc Deleu",
+    "copyright_type_id" : 1,
+    "copyright_credit_line" : "(c) Sabam for T.O.P. Office / Luc Deleu, courtesy of Flanders Architecture institute",
+    "access_conditions_id" : 1,
+    "access_conditions" : "Het VAi heeft enkel de gedigitaliseerde tekening in de collectie. Om het origineel in te kijken dient contact opgenomen te worden met T.O.P. office."
+        }
+metadata_excel_path = r'C:\Users\Wim Lo\Downloads\20230314_metadata.xlsx'
+```
