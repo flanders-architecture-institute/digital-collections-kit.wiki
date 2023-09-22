@@ -44,7 +44,8 @@ De JSON-bestanden volgen de syntax van de [Qi-API](https://vai.qi-cms.com/api) v
 * `archive_id` accepteert de waarde van het veld `reference_code` en niet `id`
 * `top_archive_id` accepteert de waarde van het veld `reference_code` en niet `id`
 
-Een minimaal voorbeeld van een JSON-bestand met enkel de verplichte velden (archive_id kan vervangen worden door object_id):
+Een minimaal voorbeeld van een JSON-bestand met enkel de verplichte velden (archive_id kan vervangen worden door object_id)
+Al deze velden worden automatisch ingevuld door het Jupy-script a.h.v. de bestandsnaam
 
 ```json
 {
@@ -58,4 +59,76 @@ Een minimaal voorbeeld van een JSON-bestand met enkel de verplichte velden (arch
     }
 }
 ```
-Al deze velden worden automatisch ingevuld door het Jupy-script a.h.v. de bestandsnaam
+Een uitgebreid JSON-bestand inclusief AI-metadata kan er uit zien als volgt:
+
+```json
+{
+    "node_id": 1,
+    "record": {
+        "name": "0098-DE_0154_001_img-001_M",
+        "thesaurus_media_type_id": 1,
+        "thesaurus_image_status_id": 2,
+        "publication_online": 1,
+        "archive_id": "BE/653717/0098-DE/0154",
+        "top_archive_id": "BE/653717/0098-DE",
+        "privacy_sensitive": 0,
+        "copyright_type_id": "1",
+        "privacy_reviewer": "Naam van een VAi-medewerker, bv. Tuur Architec"
+    },
+    "relationships": {
+        "206": [
+            {
+                "target_id": "10",
+                "tagging_tool": "Google Vision",
+                "tagging_date_iso": "2022-04-20T17:07:17.318",
+                "tagging_tool_output": "{ \"type\" : \"Dataset\", \"value\" : { \"mid\" : \"/m/07j7r\", \"description\" : \"Tree\", \"score\" : 0.83950263, \"topicality\" : 0.83950263 }, \"format\" : \"application/json\"}",
+                "tagging_confidence_level": 0.83950263
+            },
+            {
+                "target_id": "32",
+                "tagging_tool": "Google Vision",
+                "tagging_date_iso": "2022-04-20T17:07:17.318",
+                "tagging_tool_output": "{ \"type\" : \"Dataset\", \"value\" : { \"mid\" : \"/m/08t9c_\", \"description\" : \"Grass\", \"score\" : 0.848124, \"topicality\" : 0.848124 }, \"format\" : \"application/json\"}",
+                "tagging_confidence_level": 0.848124
+            },
+            {
+                "target_id": "35",
+                "tagging_tool": "Google Vision",
+                "tagging_date_iso": "2022-04-20T17:07:17.318",
+                "tagging_tool_output": "{ \"type\" : \"Dataset\", \"value\" : { \"mid\" : \"/m/09qqq\", \"description\" : \"Wall\", \"score\" : 0.82028896, \"topicality\" : 0.82028896 }, \"format\" : \"application/json\"}",
+                "tagging_confidence_level": 0.82028896
+            },
+            {
+                "target_id": "48",
+                "tagging_tool": "Google Vision",
+                "tagging_date_iso": "2022-04-20T17:07:17.318",
+                "tagging_tool_output": "{ \"type\" : \"Dataset\", \"value\" : { \"mid\" : \"/m/03d28y3\", \"description\" : \"Natural landscape\", \"score\" : 0.84556484, \"topicality\" : 0.84556484 }, \"format\" : \"application/json\"}",
+                "tagging_confidence_level": 0.84556484
+            },
+            {
+                "target_id": "7",
+                "tagging_tool": "Google Vision",
+                "tagging_date_iso": "2022-04-20T17:07:17.318",
+                "tagging_tool_output": "{ \"type\" : \"Dataset\", \"value\" : { \"mid\" : \"/m/05s2s\", \"description\" : \"Plant\", \"score\" : 0.9358031, \"topicality\" : 0.9358031 }, \"format\" : \"application/json\"}",
+                "tagging_confidence_level": 0.9358031
+            },
+            {
+                "target_id": "86",
+                "tagging_tool": "Google Vision",
+                "tagging_date_iso": "2022-04-20T17:07:17.318",
+                "tagging_tool_output": "{ \"type\" : \"Dataset\", \"value\" : { \"mid\" : \"/m/05h0n\", \"description\" : \"Nature\", \"score\" : 0.9008804, \"topicality\" : 0.9008804 }, \"format\" : \"application/json\"}",
+                "tagging_confidence_level": 0.9008804
+            }
+        ],
+        "207": [
+            {
+                "target_id": "4",
+                "tagging_tool": "Clarifai",
+                "tagging_date_iso": "2022-06-30T08:23:52.877",
+                "tagging_tool_output": "{ \"type\" : \"Dataset\", \"value\" : [ { \"id\" : \"foto_kleur\", \"name\" : \"foto_kleur\", \"value\" : 0.99831635, \"app_id\" : \"VAi_types\" }, { \"id\" : \"foto_zw\", \"name\" : \"foto_zw\", \"value\" : 0.039761752, \"app_id\" : \"VAi_types\" }, { \"id\" : \"tekening\", \"name\" : \"tekening\", \"value\" : 0.009986967, \"app_id\" : \"VAi_types\" }, { \"id\" : \"tekstdocument\", \"name\" : \"tekstdocument\", \"value\" : 0.00019690394, \"app_id\" : \"VAi_types\" }, { \"id\" : \"bouwtekening\", \"name\" : \"bouwtekening\", \"value\" : 0.00000023788711, \"app_id\" : \"VAi_types\" } ], \"format\" : \"application/json\"}",
+                "tagging_confidence_level": 0.99831635
+            }
+        ]
+    }
+}
+```
