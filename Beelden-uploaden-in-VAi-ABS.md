@@ -192,14 +192,16 @@ _(Approval flow is niet geïmplementeerd, omdat we dan een zwaardere machine moe
 * De beelden worden opgeslagen in een afbeeldingsmap in VAi ABS. Onder leer je hoe je kunt bepalen welke map dit moet zijn.
 * De beelden worden gekoppeld aan een image record dat wordt aangemaakt op basis van het meegegeven JSON-bestand
 * Het is ook mogelijk enkel JSON-bestanden op te laden. Die wijzigen in bulk de image-records
+* Het is niet mogelijk om relaties aan te passen via de importer. Je kunt enkel relaties toevoegen. Relaties aanpassen of verwijderen moet via GUI of API
+* Een trail van wijzigingen via de importer wordt aangelegd in de vorm van pakketten. Je vindt die via het image record, maar je vindt alle pakketten ook terug op https://vai.qi-cms.com/package/edit/type_id/197/folder_id/1
 
 **Afspraken:**
 * Het veld `name` is van centraal belang. Dit wordt door het ABS gebruikt om het beeld aan het image record te linken
 * Als er in ABS al een image record is met veld `name` met dezelfde waarde, dan wordt dit record geüpdatet.
   * Zoals met de API worden enkel die velden geüpdatet die meegestuurd worden. De overige velden blijven ongewijzigd
   * Als er ook een afbeelding wordt meegestuurd, dan zal de afbeelding in VAi ABS worden vervangen
-* Een trail van wijzigingen via de importer wordt aangelegd in de vorm van pakketten. Je vindt die via het bestand, maar je vindt alle pakketten ook terug op https://vai.qi-cms.com/package/edit/type_id/197/folder_id/1
-
+* Als een afbeelding wordt geüpload zonder JSON-record, dan zal de importer het beeld weigeren.
+  * Het beeld komt in de folder `failed`
 
 ## Authenticatie
 [Toegang tot de FTP server (privaat)](https://github.com/flanders-architecture-institute/vai_abs/blob/main/docu/Qi_image_uploader_FTP_authenticaton.md)
@@ -222,5 +224,4 @@ In 'media-live' maak je een folder aan waarin je vervolgens de bestanden samen m
 * Rechter muisknop,  klik op uploaden
 * Alle bestanden worden geüpload naar '11'
 * Bij de start van een nieuw uur worden de bestanden binnen het ABS verwerkt. De metadata kunnen al in Qi zitten, maar het is mogelijk dat ze nog niet meteen verschijnen in zoekresultaten. Dat komt omdat ze nog moeten worden geïndexeerd door de zoekmachine. Afhankelijk van de hoeveelheid dat dit zelfs enkele dagen duren.
-* Controleer (Gefaalde bestanden komen overigens onder `/home/vaisftp/media-live/failed` en de digitaal strateeg krijgt een e-mailmelding)
-
+* CONTROLEER (Gefaalde bestanden komen overigens onder `/home/vaisftp/media-live/failed` en de digitaal strateeg krijgt een e-mailmelding)
