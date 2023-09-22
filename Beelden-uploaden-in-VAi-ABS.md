@@ -179,6 +179,28 @@ KeepThinking heeft voor het VAi een FTP server opgezet om beelden te uploaden:
 * We laden beelden samen met metadata op naar de FTP-server via [FileZilla](https://filezilla-project.org/) (Bij voorkeur) of [WinSCP](https://winscp.net/eng/download.php)
 * Een tool controleert elk uur of er nieuwe bestanden op de FTP-server staan en importeert vervolgens beelden en metadata in ABS
 
+## Regels
+Rule number one: **Wees voorzichtig!!** Afbeeldingen en metadata die je meestuurt over de FTP worden AUTOMATISCH goedgekeurd.
+1. Stuur altijd eerst een steekproef van 5 bestandjes mee, gezond verspreid over de hele batch
+1. Laat de JSONs en beelden altijd een tijdje als archief staan. Als er fouten zijn, is het mogelijk om aanpassingen te doen en opnieuw uploads te doen
+1. Het is mogelijk om foute records te deleten, maar dat doe je liever niet
+
+_(Approval flow is niet geïmplementeerd, omdat we dan een zwaardere machine moeten nemen)_
+
+**Flow**
+* Alle uploads worden automatisch goedgekeurd
+* De beelden worden opgeslagen in een afbeeldingsmap in VAi ABS. Onder leer je hoe je kunt bepalen welke map dit moet zijn.
+* De beelden worden gekoppeld aan een image record dat wordt aangemaakt op basis van het meegegeven JSON-bestand
+* Het is ook mogelijk enkel JSON-bestanden op te laden. Die wijzigen in bulk de image-records
+
+**Afspraken:**
+* Het veld `name` is van centraal belang. Dit wordt door het ABS gebruikt om het beeld aan het image record te linken
+* Als er in ABS al een image record is met veld `name` met dezelfde waarde, dan wordt dit record geüpdatet.
+  * Zoals met de API worden enkel die velden geüpdatet die meegestuurd worden. De overige velden blijven ongewijzigd
+  * Als er ook een afbeelding wordt meegestuurd, dan zal de afbeelding in VAi ABS worden vervangen
+* Een trail van wijzigingen via de importer wordt aangelegd in de vorm van pakketten. Je vindt die via het bestand, maar je vindt alle pakketten ook terug op https://vai.qi-cms.com/package/edit/type_id/197/folder_id/1
+
+
 ## Authenticatie
 [Toegang tot de FTP server (privaat)](https://github.com/flanders-architecture-institute/vai_abs/blob/main/docu/Qi_image_uploader_FTP_authenticaton.md)
 
