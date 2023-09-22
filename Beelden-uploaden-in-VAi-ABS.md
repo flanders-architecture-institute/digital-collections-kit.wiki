@@ -172,3 +172,12 @@ metadata_dict = {
         }
 metadata_excel_path = r'C:\Users\Wim Lo\Downloads\20230314_metadata.xlsx'
 ```
+
+# Beelden en metadata uploaden via FTP
+
+KeepThinking heeft voor het VAi een FTP server opgezet om beelden te uploaden:
+* We laden beelden samen met metadata op naar de FTP-server via [FileZilla](https://filezilla-project.org/) (Bij voorkeur) of [WinSCP](https://winscp.net/eng/download.php)
+* Een tool controleert elk uur of er nieuwe bestanden op de FTP-server staan en importeert vervolgens beelden en metadata in ABS
+
+# Authenticatie
+Niet iedereen heeft toegang tot de FTP-server. 
