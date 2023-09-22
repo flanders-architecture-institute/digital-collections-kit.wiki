@@ -134,3 +134,11 @@ Een uitgebreid JSON-bestand inclusief AI-metadata kan er uit zien als volgt:
     }
 }
 ```
+## De objectmetadata genereren met Jupy Notebook
+
+Het Jupyter Notebook 'VAi_ABS_image' accepteert metadata uit **drie bronnen** om de JSONs te genereren:
+1. Verplichte metadata uit de bestandsnaam (standaard)
+1. Niet-verplichte metadata die voor de gehele batch hetzelfde zijn rechtstreeks meegegeven in het Jupyterscripit
+1. Niet-verplichte metadata die verschillen per bestand via een Excellijst
+
+NOOT: Het meegeven van relaties en AI-tags valt buiten de scope van deze handleiding. Deze JSONs worden automatisch gegenereerd uit de applicatie ontwikkeld tijdens het project [Van de lichtbak af](https://www.projectcest.be/wiki/Publicatie:Digitalisering_en_automatische_beeldherkenning_voor_de_diacollecties_van_het_Vlaams_Architectuurinstituut).
