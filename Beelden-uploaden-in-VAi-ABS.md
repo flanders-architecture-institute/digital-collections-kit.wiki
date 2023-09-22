@@ -27,7 +27,9 @@ Beelden resizen en transcoderen kan op twee manieren:
 # JSON-metadata genereren
 Wanneer je bestanden oplaadt in ABS, moet je een pakket metadata meesturen. Deze metadata zullen terechtkomen in de beschrijvende velden van de image-module, met het beeld eraan gekoppeld.
 
-Het resultaat moet zijn dat je voor ieder beeld in dezelfde map een bijbehorend JSON-bestand moet hebben met dezelfde naam:
+## Structuur van de metadata
+
+Het ABS accepteert beelden met in dezelfde map een bijbehorend JSON-bestand dat dezelfde naam heeft:
 
 ```
 0082-GB_0230_001_img-004_M.jpg
@@ -37,3 +39,23 @@ Het resultaat moet zijn dat je voor ieder beeld in dezelfde map een bijbehorend 
 0082-GB_0260_017_img-031_M.jpg
 0082-GB_0260_017_img-031_M.json
 ```
+De JSON-bestanden volgen de syntax van de [Qi-API](https://vai.qi-cms.com/api) voor het posten of updaten van informatie, met drie uitzonderingen:
+* `object_id` accepteert de waarde van het veld `object_number` en niet `id`
+* `archive_id` accepteert de waarde van het veld `reference_code` en niet `id`
+* `top_archive_id` accepteert de waarde van het veld `reference_code` en niet `id`
+
+Een minimaal voorbeeld van een JSON-bestand met enkel de verplichte velden (archive_id kan vervangen worden door object_id):
+
+```json
+{
+    "node_id": 1,
+    "record": {
+        "name": "0082-GB_0230_001_img-004_M",
+        "thesaurus_media_type_id": 1,
+        "thesaurus_image_status_id": 1,
+        "archive_id": "BE/653717/0082-GB/0230",
+        "top_archive_id": "BE/653717/0082-GB"
+    }
+}
+```
+Al deze velden worden automatisch ingevuld door het Jupy-script a.h.v. de bestandsnaam
