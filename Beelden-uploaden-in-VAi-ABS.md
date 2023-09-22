@@ -179,5 +179,16 @@ KeepThinking heeft voor het VAi een FTP server opgezet om beelden te uploaden:
 * We laden beelden samen met metadata op naar de FTP-server via [FileZilla](https://filezilla-project.org/) (Bij voorkeur) of [WinSCP](https://winscp.net/eng/download.php)
 * Een tool controleert elk uur of er nieuwe bestanden op de FTP-server staan en importeert vervolgens beelden en metadata in ABS
 
-# Authenticatie
-Niet iedereen heeft toegang tot de FTP-server. 
+## Authenticatie
+[Toegang tot de FTP server (privaat)](https://github.com/flanders-architecture-institute/vai_abs/blob/main/docu/Qi_image_uploader_FTP_authenticaton.md)
+
+## Gebruik
+In Filezilla zie je links de mappen en bestanden van jouw computer (Lokale site) en rechts de mappen en bestanden op de FTP (Externe site). Twee mappen zijn van belang:
+* media-live: Laadt beelden op naar de LIVE omgeving van het ABS
+* media-staging: Laadt beelden op naar de STAGING omgeving van het ABS
+
+(media-dev werd gebruikt tijdens ontwikkeling. Van de andere mappen en bestanden blijf je af)
+
+<img width="448" alt="image" src="https://github.com/flanders-architecture-institute/digital-collections-kit/assets/47601554/fd7fad10-6302-4a5f-b0dd-7d139923df59">
+
+
