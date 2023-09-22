@@ -60,6 +60,8 @@ Al deze velden worden automatisch ingevuld door het Jupy-script a.h.v. de bestan
 }
 ```
 Een uitgebreid JSON-bestand inclusief AI-metadata kan er uit zien als volgt:
+* Relatie 206 zijn de labels
+* Relatie 207 zijn de documenttypes
 
 ```json
 {
