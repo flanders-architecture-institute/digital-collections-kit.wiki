@@ -197,6 +197,8 @@ _(Approval flow is niet geïmplementeerd, omdat we dan een zwaardere machine moe
 
 **Afspraken:**
 * Het veld `name` is van centraal belang. Dit wordt door het ABS gebruikt om het beeld aan het image record te linken
+  * Voor afbeeldingen kijkt de importer naar de bestandsnaam, minus de extensie
+  * Voor de JSONs kijkt de importer naar de waarde van het veld `name`
 * Als er in ABS al een image record is met veld `name` met dezelfde waarde, dan wordt dit record geüpdatet.
   * Zoals met de API worden enkel die velden geüpdatet die meegestuurd worden. De overige velden blijven ongewijzigd
   * Als er ook een afbeelding wordt meegestuurd, dan zal de afbeelding in VAi ABS worden vervangen
