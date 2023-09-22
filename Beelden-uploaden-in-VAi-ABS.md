@@ -191,4 +191,14 @@ In Filezilla zie je links de mappen en bestanden van jouw computer (Lokale site)
 
 <img width="448" alt="image" src="https://github.com/flanders-architecture-institute/digital-collections-kit/assets/47601554/fd7fad10-6302-4a5f-b0dd-7d139923df59">
 
+In 'media-live' maak je een folder aan waarin je vervolgens de bestanden samen met de JSONs oplaadt. Deze folder moet dezelfde naam hebben als het id van de media folder in VAi ABS. Het id vind je in de URL van de betreffende folder. Meestal gaat het om de folder [VAI-PUBLIC](https://vai.qi-cms.com/media_library/edit/version_id/1/group_id/1/type/image/folder_id/11/), deze heeft id 11.
+
+<img width="416" alt="image" src="https://github.com/flanders-architecture-institute/digital-collections-kit/assets/47601554/57c7785c-ace7-4454-8a2c-3c19f6f16f4d">
+
+* Browse naar de map '11' (Bij 'Externe site:' staat `/home/vaisftp/media-live/11`)
+* Browse naar de bestanden op je lokale computer, selecteer jpegs en jsons
+* Rechter muisknop,  klik op uploaden
+* Alle bestanden worden geüpload naar '11'
+* Bij de start van een nieuw uur worden de bestanden binnen het ABS verwerkt. De metadata kunnen al in Qi zitten, maar het is mogelijk dat ze nog niet meteen verschijnen in zoekresultaten. Dat komt omdat ze nog moeten worden geïndexeerd door de zoekmachine. Afhankelijk van de hoeveelheid dat dit zelfs enkele dagen duren.
+* Controleer (Gefaalde bestanden komen overigens onder `/home/vaisftp/media-live/failed` en de digitaal strateeg krijgt een e-mailmelding)
 
