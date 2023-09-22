@@ -12,3 +12,16 @@ Het Jupyter Noteboek 'VAi_ABS_images' maakt automatisch verplichte metadata aan 
 
 # Beelden resizen en transcoderen
 
+We laden geen TIFFs op in het ABS. TIFFs zijn te zwaar voor het internetverkeer en nemen nodeloos serverruimte in van onze ABS-instantie. Als gulden middenweg tussen kleine bestandsgrootte en voldoende kwaliteit kiezen we voor volgende criteria:
+* Bestandsformaat JPEG (met compressie)
+* JPEG-compressie, kwaliteit 90
+* Afmetingen:
+  * Foto's, tekstdocumenten...: Afbeelding past in een box van 2000 x 2000 pixels
+  * Bouwtekeningen: Afbeelding past in een box van 4000 x 4000 pixels
+  * Bij gemixt materiaal kies je voor 4000 x 4000 pixels
+
+Beelden resizen en transcoderen kan op twee manieren:
+* Aanbevolen manier: Kies het Jupy Notebook 'VAi_ABS_images'. Dit veronderstelt het installeren van [Imagemagick](https://imagemagick.org/index.php)
+* Alternatieve, meer flexibele manier: Werk met software Adobe Lightroom of XnView.
+
+
