@@ -17,3 +17,29 @@ Een gebruiker:
 De Notebooks werken met twee formaten om data uit te wisselen:
 * Excel (XLSX) -- Geen CSV omdat Excel een strakkere specificatie heeft.
 * JSON (JSON) (werkt zoals een Python dictionary)
+
+# Software
+
+Het meest eenvoudige is om een speciale Python distributie te installeren: [Anaconda](https://www.anaconda.com/). Anaconda is een data science platform die komt met enkele interessante Python modules die daarna niet meer apart hoeven te worden geÏnstalleerd.
+
+De drie belangrijkste componenten zijn:
+* [Python 3](https://www.python.org/)
+* [Jupyter Notebooks](https://jupyter.org/)
+* [Pandas](https://pandas.pydata.org/): Een Python libary voor dataverwerking
+
+Daarnaast zijn er nog kleinere Python libraries waar `abs_op.py` gebruik van maakt:
+```python
+import requests
+import json
+import pandas as pd
+from getpass import getpass
+import time
+from datetime import datetime
+import re
+import os
+import subprocess
+```
+
+# GET Notebooks
+GET Notebooks halen gegevens op uit het ABS via de API. Opgelet: Rechtstreeks exporteren in Excel vanuit de GUI is sneller. Gebruik enkel GET Notebooks wanneer je dit echt nodig hebt, bv.
+* Wanneer je in de GUI niet over selectiemethodes beschikt die verfijnd genoeg zijn.
