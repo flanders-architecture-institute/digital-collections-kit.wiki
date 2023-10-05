@@ -26,7 +26,7 @@ De drie belangrijkste componenten zijn:
 * [Jupyter Notebooks](https://jupyter.org/)
 * [Pandas](https://pandas.pydata.org/): Een Python libary voor dataverwerking
 
-Daarnaast zijn er nog kleinere Python libraries waar `abs_op.py` gebruik van maakt:
+Daarnaast zijn er nog kleinere Python libraries waar `abs_op.py` gebruik van maakt en die Anaconda meelevert:
 ```python
 import requests
 import json
@@ -44,7 +44,25 @@ import subprocess
 * Maak op je C-schijf een standaard folder aan voor output van de Notebooks: `C:\code_output`
 * Regel ABS authenticatie met de digitaal strateeg
 
-
 # GET Notebooks
-GET Notebooks halen gegevens op uit het ABS via de API. Opgelet: Rechtstreeks exporteren in Excel vanuit de GUI is sneller. Gebruik enkel GET Notebooks wanneer je dit echt nodig hebt, bv.
+`GET` Notebooks halen gegevens op uit het ABS via de API. Opgelet: Rechtstreeks exporteren in Excel vanuit de GUI is sneller. Gebruik enkel GET Notebooks wanneer je dit echt nodig hebt, bv.
 * Wanneer je in de GUI niet over selectiemethodes beschikt die verfijnd genoeg zijn.
+* Wanneer de Excel output van de GUI niet voldoende is.
+
+Standaard presenteren de Notebooks de informatie in XLSX. De gebruiker heeft ook de keuze om een export in JSON te maken.
+
+# POST Notebooks
+`POST` Notebooks maken nieuwe ABS records aan via de API. Dit gebeurt door metadata in JSON-formaat aan de API aan te bieden. Er zijn Notebooks die een door een gebruiker aangeleverde Excel omzetten naar JSON en deze vervolgens naar de API zenden. Andere Notebooks verwachten van de gebruiker een kant-en-klare XLSX.
+
+Bij een `POST`-opdracht wordt een nieuw record aangemaakt. Er wordt dus een nieuw `id` aangemaakt.
+
+Enkele eigenschappen
+* De Notebooks leveren meestal een JSON-rapport op met de nieuwe aangemaakt ids
+* Je hebben een `approval = True` of `approval = False` optie. Bij `False` komen de nieuw gemaakte records eerst in je controletab terecht. Bij `True` worden ze meteen goedgekeurd. (Bij meer dan 200 records is het doorgaans aangeraden meteen goed te keuren. Test in dat geval eerst enkele uploads uit.)
+
+# PUT Notebooks
+`PUT` Notebooks passen **BESTAANDE** ABS records aan via de API. Ze zijn daarmee ook het gevaarlijkst! Testen en controleren is de boodschap. Bij twijfel, contacteer de digitaal strateeg.
+
+De werking en eigenschappen komen overeen met de `POST` Notebooks, met dat verschil dat er altijd een `id` moet worden meegegeven. Het `id` bepaalt welk record wordt aangepast.
+
+
