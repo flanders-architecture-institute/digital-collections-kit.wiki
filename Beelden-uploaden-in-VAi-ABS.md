@@ -215,7 +215,9 @@ In Filezilla zie je links de mappen en bestanden van jouw computer (Lokale site)
 
 <img width="448" alt="image" src="https://github.com/flanders-architecture-institute/digital-collections-kit/assets/47601554/fd7fad10-6302-4a5f-b0dd-7d139923df59">
 
-In 'media-live' maak je een folder aan waarin je vervolgens de bestanden samen met de JSONs oplaadt. Deze folder moet dezelfde naam hebben als het id van de media folder in VAi ABS. Het id vind je in de URL van de betreffende folder. Meestal gaat het om de folder [VAI-PUBLIC](https://vai.qi-cms.com/media_library/edit/version_id/1/group_id/1/type/image/folder_id/11/), deze heeft id 11.
+In 'media-live' maak je een folder aan waarin je vervolgens de bestanden samen met de JSONs oplaadt. Deze folder moet dezelfde naam hebben als het id van de media folder in VAi ABS. Het id vind je in de URL van de betreffende folder. 
+* Meestal gaat het om de folder [VAI-PUBLIC](https://vai.qi-cms.com/media_library/edit/version_id/1/group_id/1/type/image/folder_id/11/), deze heeft id 11.
+* De folder VAI-WORK heeft id 2
 
 <img width="416" alt="image" src="https://github.com/flanders-architecture-institute/digital-collections-kit/assets/47601554/57c7785c-ace7-4454-8a2c-3c19f6f16f4d">
 
