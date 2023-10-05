@@ -2,13 +2,13 @@ Beelden kunnen in het ABS worden opgeladen in de [image module](https://vai.qi-c
 
 Dit loopt in vier stappen:
 1. Controleren of de beelden VOLLEDIG zijn en dat de BESTANDSNAMEN correct zijn toegekend (Nog geen logica toegevoegd in Jupyter Notebook)
-1. De beelden resizen en transcoderen naar sRGB JPEG via Jupyter Notebook 'VAi_ABS_images'
-1. JSON-metadata genereren bij de beelden via Jupyter Notebook 'VAi_ABS_images'
+1. De beelden resizen en transcoderen naar sRGB JPEG via Jupyter Notebook **abs-op_image_uploader**
+1. JSON-metadata genereren bij de beelden via Jupyter Notebook **abs-op_image_uploader**
 1. Beelden en metadata uploaden via FTP
 
 # Volledigheid en bestandsnamen
 
-Het Jupyter Notebook 'abs-op_image_uploader' maakt automatisch verplichte metadata aan met behulp van elementen in de bestandsnaam. De bestandsnaam dient correct te zijn opgesteld volgens de [interne VAi regels](https://github.com/flanders-architecture-institute/digital-collections-kit/wiki/Digitaliseren---Codes-voor-bestandsnamen) voor bestandsnamen.
+Het Jupyter Notebook **abs-op_image_uploader** maakt automatisch verplichte metadata aan met behulp van elementen in de bestandsnaam. De bestandsnaam dient correct te zijn opgesteld volgens de [interne VAi regels](https://github.com/flanders-architecture-institute/digital-collections-kit/wiki/Digitaliseren---Codes-voor-bestandsnamen) voor bestandsnamen.
 
 # Beelden resizen en transcoderen
 
@@ -21,7 +21,7 @@ We laden geen TIFFs op in het ABS. TIFFs zijn te zwaar voor het internetverkeer 
   * Bij gemixt materiaal kies je voor 4000 x 4000 pixels
 
 Beelden resizen en transcoderen kan op twee manieren:
-* Aanbevolen manier: Kies het Jupy Notebook 'abs-op_image_uploader'. Dit veronderstelt het installeren van [Imagemagick](https://imagemagick.org/index.php)
+* Aanbevolen manier: Kies het Jupy Notebook **abs-op_image_uploader**. Dit veronderstelt het installeren van [Imagemagick](https://imagemagick.org/index.php)
 * Alternatieve manier met meer flexibiliteit: Werk met software Adobe Lightroom of XnView.
 
 # JSON-metadata genereren
@@ -136,9 +136,9 @@ Een uitgebreid JSON-bestand inclusief AI-metadata kan er uit zien als volgt:
 ```
 ## De objectmetadata genereren met Jupy Notebook
 
-Het Jupyter Notebook 'VAi_ABS_image' accepteert metadata uit **drie bronnen** om de JSONs te genereren:
+Het Jupyter Notebook **abs-op_image_uploader** accepteert metadata uit **drie bronnen** om de JSONs te genereren:
 1. Verplichte metadata uit de bestandsnaam (standaard)
-1. Niet-verplichte metadata die voor de gehele batch hetzelfde zijn rechtstreeks meegegeven in het Jupyterscripit
+1. Niet-verplichte metadata die voor de gehele batch hetzelfde zijn rechtstreeks meegegeven in het Jupy Notebook
 1. Niet-verplichte metadata die verschillen per bestand via een Excellijst
 
 NOOT: Het meegeven van relaties en AI-tags valt buiten de scope van deze handleiding. Deze JSONs worden automatisch gegenereerd uit de applicatie ontwikkeld tijdens het project [Van de lichtbak af](https://www.projectcest.be/wiki/Publicatie:Digitalisering_en_automatische_beeldherkenning_voor_de_diacollecties_van_het_Vlaams_Architectuurinstituut).
@@ -184,8 +184,6 @@ Rule number one: **Wees voorzichtig!!** Afbeeldingen en metadata die je meestuur
 1. Stuur altijd eerst een steekproef van 5 bestandjes mee, gezond verspreid over de hele batch
 1. Laat de JSONs en beelden altijd een tijdje als archief staan. Als er fouten zijn, is het mogelijk om aanpassingen te doen en opnieuw uploads te doen
 1. Het is mogelijk om foute records te deleten, maar dat doe je liever niet
-
-_(Approval flow is niet geïmplementeerd, omdat we dan een zwaardere machine moeten nemen)_
 
 **Flow**
 * Alle uploads worden automatisch goedgekeurd
