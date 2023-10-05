@@ -8,7 +8,7 @@ Dit loopt in vier stappen:
 
 # Volledigheid en bestandsnamen
 
-Het Jupyter Noteboek 'VAi_ABS_images' maakt automatisch verplichte metadata aan met behulp van elementen in de bestandsnaam. De bestandsnaam dient correct te zijn opgesteld volgens de **interne VAi regels** voor bestandsnamen.
+Het Jupyter Notebook 'abs-op_image_uploader' maakt automatisch verplichte metadata aan met behulp van elementen in de bestandsnaam. De bestandsnaam dient correct te zijn opgesteld volgens de [interne VAi regels](https://github.com/flanders-architecture-institute/digital-collections-kit/wiki/Digitaliseren---Codes-voor-bestandsnamen) voor bestandsnamen.
 
 # Beelden resizen en transcoderen
 
@@ -21,8 +21,8 @@ We laden geen TIFFs op in het ABS. TIFFs zijn te zwaar voor het internetverkeer 
   * Bij gemixt materiaal kies je voor 4000 x 4000 pixels
 
 Beelden resizen en transcoderen kan op twee manieren:
-* Aanbevolen manier: Kies het Jupy Notebook 'VAi_ABS_images'. Dit veronderstelt het installeren van [Imagemagick](https://imagemagick.org/index.php)
-* Alternatieve, meer flexibele manier: Werk met software Adobe Lightroom of XnView.
+* Aanbevolen manier: Kies het Jupy Notebook 'abs-op_image_uploader'. Dit veronderstelt het installeren van [Imagemagick](https://imagemagick.org/index.php)
+* Alternatieve manier met meer flexibiliteit: Werk met software Adobe Lightroom of XnView.
 
 # JSON-metadata genereren
 Wanneer je bestanden oplaadt in ABS, moet je een pakket metadata meesturen. Deze metadata zullen terechtkomen in de beschrijvende velden van de image-module, met het beeld eraan gekoppeld.
