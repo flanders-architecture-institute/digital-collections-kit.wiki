@@ -9,6 +9,10 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[Controles voor gedigitaliseerde bestanden|Controles voor gedigitaliseerde bestanden]]
 1. [[Digitaliseren - Bestandsgrootte van Uncompressed Baseline TIFF|Digitaliseren - Bestandsgrootte van Uncompressed Baseline TIF]]
 1. [[Bestanden bewerken voor online publicatie (met XnView)|Bestanden bewerken voor online publicatie (met XnView)]]
+
+
+# ABS API
+1. [[GET-notebooks|GET-notebooks]]
 1. [[Beelden uploaden in VAi ABS|Beelden uploaden in VAi ABS]]
 
 # Image & video management
