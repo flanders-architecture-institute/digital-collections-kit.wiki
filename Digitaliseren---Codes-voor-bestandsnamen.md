@@ -98,3 +98,52 @@ Voor de bestandsnamen van digitale reproducties maakt het VAi gebruik van drie c
 * `M`: Staat voor Master. Een bestand met M betekent dat het gaat om de beelden zoals ze uit de scanner of het fototoestel komen, zonder bewerking
 * `B`: Staat voor Bewerkt. Een bestand met B betekent dat het beeld is bewerkt (bv. rechtgezet, gecropt etc.)
 * `W`: Staat voor Werkfoto. Een bestand met W betekent dat het beeld is gemaakt als werkfoto. Het is niet gemaakt binnen een gecontroleerde flow en heeft geen Master of Bewerking.
+
+# Automatische controle van de bestandsnaam
+
+Er is een pythonscript `check_filenames` ontwikkeld dat de bestandsnamen vormelijk controleer. Per bestand wordt volgend grapport gecreëerd:
+
+```json
+{
+            "no_unknown_tag_stat": true,
+            "img_tag_stat": true,
+            "end_tag_stat": true,
+            "con_tag_order": null,
+            "shot_tag_order": null,
+            "shot_is_master": null,
+            "crop_tag_order": null,
+            "crop_is_deriv": null,
+            "crop_shot_exclusive": true,
+            "page_tag_order": null,
+            "archive_code_stat": true,
+            "object_number_stat": true,
+            "archive_file_code_stat": null,
+            "no_errors_status": true,
+            "error_arguments": [],
+            "filename": "obj-0002416_0016-ENG_img-001_M.tif"
+        }
+```
+
+Volgende waarden kunnen worden gegeven:
+* True: test geslaagd op dit criterium
+* False: test niet geslaagd op dit criterium
+* null: criterium is niet relevant (None in Python)
+
+Uitleg per argument
+
+* "no_unknown_tag_stat": Controleert of er geen elementen aanwezig zijn die niet aan de regels voldoen.
+* "img_tag_stat": Controleert of de image tag aanwezig is
+* "end_tag_stat": Controleert of de end tag aanwezig is en tevens of dit het laatste element is
+* "con_tag_order": Controleert of de con tag voor de img-tag staat
+* "shot_tag_order": Controleert of de shot tag achter de img-tag staat
+* "shot_is_master": Controleert of de end tag in aanwezigheid van een shot tag ook een M is,
+* "crop_tag_order": Controleert of de cropt tag achter de img-tag staat
+* "crop_is_deriv": Controleert of de end tag in aanwezigheid van een crop tag ook een B is,
+* "crop_shot_exclusive": Controleert of shot en crop tags niet gelijktijdig aanwezig zijn in hetzelfde bestand,
+* "page_tag_order": Controleert of de pagina tag vlak na de img tag komt
+* "archive_code_stat": Controleert of de archiefcode aanwezig en correct is
+* "object_number_stat": Controleert of het objectnummer aanwezig en correct is (voor objecten)
+* "archive_file_code_stat": Controleert of het bestanddeelnummer aanwezig en correct is (voor archieven)
+* "no_errors_status": Algehele status. Als één criterium fout geeft, wordt dat hier aangeduid
+* "error_arguments": Lijst op op welke criteria een foutmelding wordt gegeven
+* "filename": Geeft de filename die niet goed scoort
