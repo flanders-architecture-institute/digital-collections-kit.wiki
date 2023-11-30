@@ -146,4 +146,4 @@ Uitleg per argument
 * `archive_file_code_stat`: Controleert of het bestanddeelnummer aanwezig en correct is (voor archieven)
 * `no_errors_status`: Algehele status. Als één criterium fout geeft, wordt dat hier aangeduid
 * `error_arguments`: Lijst op op welke criteria een foutmelding wordt gegeven
-* `filename`: Geeft de filename die niet goed scoort
+* `filename`: Geeft de filename van het bestand waarover dit rapport gaat
