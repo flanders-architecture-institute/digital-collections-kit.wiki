@@ -91,21 +91,27 @@ Algemene info over[regels voor bestandsnaamgeving in het VAi](https://github.com
 
 Voor de duidelijkheid: De bestanden die je maakt tijdens het digitaliseren krijgen __ALTIJD__ de aanduiding "M" mee!!
 
-### 4.3) Scannen met de Epsonscanner (tot A3)
+### 4.3) Scannen met de Epson Expression 12000XL (tot A3)
 
-Moet je door omstandigheden toch gebruik maken van een andere computer dan de Mac, download die dan van deze website: https://epson.com/usa
+!! Vraag aan de scanoperator van het VAi om de scan te maken. Hij/zij werkt met een gecontroleerde flow waarmee we een zo waarheidsgetrouw mogelijke reproductie kunnen maken. De scanoperator werkt ook met de correcte voorinstellingen.
 
-* Controleer of de software juist is ingesteld:
-	* Modus: Fotomodus (is de professionele modus op Windows, meer instelmogelijkheid dan documentmodus)
-	* Documentbron: Reflecterende of transparant (witte plaat uitnemen)
-	* PPI: Bij documenten groter dan A5: standaard 300 ppi. Kleinere formaten kunnen een hogere resolutie krijgen. Bespreek met de verantwoordelijke
-	* Scanmodus: Standaard of Hoog
-	* Kleurbeheer, Kleurcontrole: Continue automatische belichting uitzetten
-	* Kleurbeheer, ColorSync, Doel: Adobe RGB
-	* Beeldformaat: TIFF
-	* Geavanceerde instellingen: alles uit laten staan
-* Zet "Thumbnails" uit
-* Als je enkel bepaalde zones van het scanoppervlak wilt scannen, selecteer deze dan. Zorg dat je minstens een rand van een halve centimeter rond het document neemt. Op die manier hebben we steeds een bewijs dat het document in zijn volledigheid ingescand werd.
+We gebruiken de Silverfast software. Gebruik geen andere software, die heeft niet dezelfde kwaliteit. Zorg ervoor dat volgende instellingen correct zijn ingesteld (Voor Silverfast versie 8.8):
+* Auto Sharpening: Nee (Geef softwarematige verbeteringen!)
+* Internal colour profile: eciRGBv2 (Als dit niet correct is, zal de kleur niet correct worden opgeslagen)
+* Embed colour profile: Ja
+* Bestandsformaat: TIFF
+* Compressie: Nee (Geen compressie in de tiffs!)
+* Autofocus: Ja
+* Sample rate (resolutie): Minstens 300 ppi, maximaal 600 ppi (vanaf documenten kleiner dan A5)
+* Bitdiepte: 48 --> 24. 48 bij originelen met hoog dynamisch bereik, zoals dia's, foto's...
+* Schakel onder 'Special' de functie HiRePP® uit. (Doe je dit niet, dan krijg je multipage TIFFs) Meer info: https://forum.silverfast.com/about-silverfast-f1/silverfast-exporting-multi-page-tiff-t6438.html
+
+Andere afspraken:
+* Zorg dat je minstens een rand van een halve centimeter rond het document neemt. Op die manier hebben we steeds een bewijs dat het document in zijn volledigheid ingescand werd.
+* Voor transparante documenten of calques gebruik je een witte achtergrond (standaard het geval bij de Epson Expression 12000XL)
+* Als je enkel bepaalde zones van het scanoppervlak wilt scannen, selecteer deze dan.
+
+!! Scans die we maken met andere scansoftware zijn niet geschikt voor duurzaam gebruik. De gratis te downloaden software voor Epson laat bv. niet toe om het kleurprofiel te kiezen.
 
 ### 4.4) Scannen met de SMA scanner (tot A0)
 To do
