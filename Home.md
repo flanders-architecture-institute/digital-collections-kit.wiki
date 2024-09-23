@@ -34,6 +34,7 @@ This is the manual repository for operations on the (mainly) digital collections
 # Archives database automation
 1. [[Making excels ready for upload in ABS|Excels for upload in ABS]]
 1. [[Many to many relationships: uploading|Many to many relationships: uploading]]
+1. [[Upload to meemoo|Upload to meemoo]]
 
 # Automation general
 1. [[Tips for Open Refine|Tips for Open Refine]]
