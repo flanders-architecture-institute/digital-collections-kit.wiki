@@ -9,15 +9,19 @@
 	<CP>Vlaams Architectuurinstituut</CP>
 	<CP_id>OR-jq0st8z</CP_id>
 	<dc_title>Tekening GEBOUW 'Grote Markt Brussel' boek "LA GRAND' PLACE DE BRUXELLES"</dc_title>
+        <dc_titles type="list">
+		<Alternatief>Dessin BATIMENT 'Grand Place Bruxelles' livre "LA GRAND' PLACE DE BRUXELLES"</Alternatief>
+	</dc_titles>
 	<dc_description>Tekst uit veld 'content_remarks'</dc_description>
 	<dc_identifier_localid>unit-0006869</dc_identifier_localid>
 	<dc_identifier_localids type="list">
-		<Inventarisnummer>a84be406-38a5-4002-a20a-188abd83ff83</Inventarisnummer>
+		<Inventarisnummer>LDR-0154-0060</Inventarisnummer>
 	</dc_identifier_localids>
-	<dc_creators type="list">
+	<dcterms_created>1950/1950<dcterms_created>
+        <dc_creators type="list">
 		<Opdrachtgever>imprimerie SNOECK-DUCAJU & FILS, GAND</Opdrachtgever>
 	</dc_creators>
         <dc_rights_credit>(c) Fonds Lucien De Roeck, www.lucienderoeck.be</dc_rights_credit>
-	<dc_rights_comment>Tekst uit veld 'copyright_statement</dc_rights_comment>
+	<dc_rights_comment>Tekst uit veld 'copyright_statement'</dc_rights_comment>
 </VIAA>
 ```
