@@ -1,3 +1,5 @@
+# Docs
+Meemoo documentation: https://developer.meemoo.be/docs/metadata/viaa/algemeen.html
 # Mapping - general
 meemoo to VAi mapping. Bare minimum of fields. Can be extended along the case.
 
