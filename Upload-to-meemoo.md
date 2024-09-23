@@ -3,7 +3,7 @@
 
 ## Case: Lucien De Roeck
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <VIAA xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/"> <!--meemoo sidecar-->
 	<CP>Vlaams Architectuurinstituut</CP>
@@ -11,6 +11,7 @@
 	<dc_title>Tekening GEBOUW 'Grote Markt Brussel' boek "LA GRAND' PLACE DE BRUXELLES"</dc_title>
         <dc_titles type="list">
 		<Alternatief>Dessin BATIMENT 'Grand Place Bruxelles' livre "LA GRAND' PLACE DE BRUXELLES"</Alternatief>
+                <Archief>Archief van Lucien De Roeck</Archief>
 	</dc_titles>
 	<dc_description>Tekst uit veld 'content_remarks'</dc_description>
 	<dc_identifier_localid>unit-0006869</dc_identifier_localid>
