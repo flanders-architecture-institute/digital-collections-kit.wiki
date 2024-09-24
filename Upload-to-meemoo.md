@@ -31,9 +31,10 @@ meemoo to VAi mapping. Bare minimum of fields. Can be extended along the case.
                 <Archief>Archief van Lucien De Roeck</Archief>
 	</dc_titles>
 	<dc_description>Tekst uit veld 'content_remarks'</dc_description>
-	<dc_identifier_localid>unit-0006869</dc_identifier_localid>
+	<dc_identifier_localid>unit-0006869_r_img-001</dc_identifier_localid>
 	<dc_identifier_localids type="list">
-		<Inventarisnummer>LDR-0154-0060</Inventarisnummer>
+		<Alternative_number>unit-0006869</Alternative_number>
+                <Inventarisnummer>LDR-0154-0060</Inventarisnummer>
 	</dc_identifier_localids>
 	<dcterms_created>1950/1950<dcterms_created>
         <dc_creators type="list">
