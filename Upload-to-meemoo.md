@@ -18,7 +18,20 @@ meemoo to VAi mapping. Bare minimum of fields. Can be extended along the case.
 | dc_rights_comment                       | Bijkomende informatie rond de auteursrechten en voorwaarden mbt. (her)gebruik van jullie item.                                                                                                                                                                                        | Nee        | copyright_statement          | copyright_statement          | copyright_statement                    |
 # External archive
 
-## Case: Lucien De Roeck
+## Flow
+* TIFFs ontvangen
+* TIFFs hernoemen met het unit-id (mapping met het referentienummer van de bewaarinstelling)
+* Filename check
+* TIFFs converteren naar raadpleeg jpegs
+* JSONs genereren voor upload in ABS
+  * Linken met extern archief via het unit id
+* Beelden en metadata opladen in de image module
+* meemoo XML's genereren. Data komt uit twee bronnen
+  * imagerecord (id)
+  * extern archief (alle andere metadata)
+* TIFF + XMLs opladen via FTP in meemoo
+
+## Case: Archief Lucien De Roeck
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
