@@ -40,6 +40,7 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[Tips for Open Refine|Tips for Open Refine]]
 1. [[The power of Pandas in Python|Pandas in Python]]
 1. [[Handige Regex|Handige regex]]
+1. [[GeoJSON exporteren uit Openstreetmap|GeoJSON exporteren uit Openstreetmap]]
 
 # Wikidata
 1. [Examplequeries Wikidata for VAi data](https://github.com/flanders-architecture-institute/digital-collections-kit/blob/master/wikidata/examplequeries-for-vai.rq) (Verwijst naar code in de repository)
