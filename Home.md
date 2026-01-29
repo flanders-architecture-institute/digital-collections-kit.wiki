@@ -25,6 +25,7 @@ This is the manual repository for operations on the (mainly) digital collections
 1. [[Digitale dragers capteren met FTK Imager|Digitale dragers capteren met FTK Imager]]
 
 # File processing
+1. [[Windows - Using antivirus ClamAV|Clamav on Windows]]
 1. [[Windows - Working with robocopy|Working with robocopy]]
 1. Ubuntu (and Mac) - Working with Rsync
 1. [[Treesize as integrated file-analysis tool|Treesize manual for archivists]]
